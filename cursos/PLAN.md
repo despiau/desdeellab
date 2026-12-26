@@ -5,6 +5,13 @@ Basada en el libro "Péptidos, desde el lab". Tres cursos en orden. Cada lecció
 ## Curso 1 · Básico: qué son los péptidos (sin una sola dosis)
 - 0.0 Introducción: cómo funciona el curso (HECHA: video piloto, lección escrita, 5 preguntas)
 - Regla del curso: el corte péptido o proteína es 40 aminoácidos (definición de la FDA, 21 CFR 600.3(h)(6)). No usar 50.
+- Lección 1.1 (pedido de Luis, 26 dic): explicar a detalle por qué 40 y por qué 50, y el caso de la retatrutida y la tirzepatida. Datos verificados el 26 dic 2026:
+  - 50 es convención de libros de texto; la FDA fijó 40 en su regla final de 2020 (vigente 23 mar 2020) tras revisar la literatura, reconociendo que hay apoyo para 50.
+  - Tirzepatida: 39 aminoácidos, regulada como medicamento (péptido).
+  - Retatrutida: cadena principal de 39 alfa aminoácidos, más una cadena lateral con gamma-glutamato (alfa) y ADO (no alfa). La FDA cuenta 40 alfa, que no es "más de 40"; Lilly cuenta 41 y pidió que se clasifique como biológico.
+  - Cronología: carta de la FDA 18 mar 2024 (medicamento); demanda de Lilly 3 sep 2024 (S.D. Indiana); 30 sep 2025 la jueza Pratt apoya a la FDA en el conteo pero anula y devuelve la pregunta de "análogo a una proteína"; Lilly apela al 7.º Circuito (feb 2026), vista oral 24 sep 2026; 2 oct 2026 la FDA vuelve a decir que no es biológico. Sin fallo del 7.º Circuito al 26 dic 2026: volver a verificar antes de grabar.
+  - Por qué le importa a Lilly: un biológico va por BLA, tiene 12 años de exclusividad y queda fuera de las exenciones de compounding.
+  - Fuentes: 21 CFR 600.3(h)(6); Federal Register 85 FR 10057 (21 feb 2020); Eli Lilly & Co. v. Kennedy (S.D. Ind., 7th Cir.); carta de la FDA del 2 oct 2026.
 - Módulo 1 · Qué es un péptido, y qué no lo es: 1.1 ¿Qué es un péptido? · 1.2 Péptido, proteína, molécula pequeña y coenzima · 1.3 Por qué casi todos se inyectan · 1.4 Por qué un compuesto tiene cinco nombres
 - Módulo 2 · Cómo actúa en el cuerpo: 2.1 Receptores · 2.2 Vida media · 2.3 Agonista, antagonista y análogo
 - Módulo 3 · Las familias: 3.1 El mapa · 3.2 Metabólicos, crecimiento, reparación, mitocondrial · 3.3 Neuro, inmunes, melanocortinas, piel y biorreguladores
