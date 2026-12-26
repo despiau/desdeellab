@@ -1,0 +1,46 @@
+# Plataforma de cursos de péptidos · plan (26 dic 2026)
+
+Basada en el libro "Péptidos, desde el lab". Tres cursos en orden. Cada lección: video 16:9 de 5 minutos o más (muñequito de Luis con voz de ElevenLabs, laboratorio, máquinas y gráficas), lección escrita, fuentes y preguntas con respuestas barajadas. Cada curso cierra con examen y certificado de completación con nombre y código QR. No somos institución acreditada.
+
+## Curso 1 · Básico: qué son los péptidos (sin una sola dosis)
+- 0.0 Introducción: cómo funciona el curso (HECHA: video piloto, lección escrita, 5 preguntas)
+- Módulo 1 · Qué es un péptido, y qué no lo es: 1.1 ¿Qué es un péptido? · 1.2 Péptido, proteína, molécula pequeña y coenzima · 1.3 Por qué casi todos se inyectan · 1.4 Por qué un compuesto tiene cinco nombres
+- Módulo 2 · Cómo actúa en el cuerpo: 2.1 Receptores · 2.2 Vida media · 2.3 Agonista, antagonista y análogo
+- Módulo 3 · Las familias: 3.1 El mapa · 3.2 Metabólicos, crecimiento, reparación, mitocondrial · 3.3 Neuro, inmunes, melanocortinas, piel y biorreguladores
+- Módulo 4 · Cómo se estudia un péptido: 4.1 In vitro, animales y humanos · 4.2 Fases 1, 2 y 3 · 4.3 Qué significa aprobado por la FDA · 4.4 Por qué muchos nunca llegan a un ensayo
+- Módulo 5 · El mercado: 5.1 Research Use Only · 5.2 Compounding · 5.3 Por qué tu médico nunca estudió esto
+- Módulo 6 · Leer evidencia sin ser científico: 6.1 Niveles de evidencia · 6.2 Grupo control y placebo · 6.3 Medido cómo
+- Examen final (30 preguntas al azar de un banco de 60 o más) y certificado
+
+Estado: las 20 lecciones tienen guion de unos 70 segundos y 2 preguntas. Hay que llevar cada una a 5 minutos o más y a 4 o 5 preguntas.
+
+## Curso 2 · Intermedio: los usos
+- Módulo 1 · Metabólicos e incretinas: GLP-1, GIP, glucagón y amilina (semaglutida, tirzepatida, retatrutida, cagrilintida)
+- Módulo 2 · Hormona de crecimiento y secretagogos: tesamorelina, sermorelina, CJC-1295, ipamorelina
+- Módulo 3 · Reparación y tejido: BPC-157, TB-500, GHK-Cu y los blends (Wolverine, GLOW, KLOW)
+- Módulo 4 · Mitocondria y longevidad: MOTS-c, SS-31, NAD+, epitalón, biorreguladores
+- Módulo 5 · Neuro, sueño, inmune y piel: Semax, Selank, DSIP, timosina alfa-1, PT-141, melanotán
+- Módulo 6 · Seguridad y decisión con tu médico: contraindicaciones, laboratorios, COA, un compuesto a la vez
+- En cada compuesto: qué se midió en humanos, qué sigue en animales, y el nivel de evidencia
+- Examen final y certificado
+
+## Curso 3 · Avanzado: dosificación y manufactura (Luis con bata de laboratorio)
+- Módulo 1 · Matemática de la dosis: mg, mcg, unidades y concentración
+- Módulo 2 · Reconstitución y almacenamiento: agua bacteriostática, cuánto dura reconstituido
+- Módulo 3 · Administración: jeringuillas, vías, zonas y técnica
+- Módulo 4 · Protocolos: frecuencia, vida media, titulación y combinaciones
+- Módulo 5 · Cómo se manufactura un péptido: síntesis en fase sólida, corte de la resina, purificación por HPLC, liofilización, llenado y sellado (máquinas generadas con Higgsfield, vial en 3D)
+- Módulo 6 · Control de calidad: el certificado de análisis (pureza, masa, endotoxinas, esterilidad) y la cadena de frío
+- Examen final y certificado
+
+## Formato de video (piloto: introducción)
+- 1920x1080, 30 fps, voz clon "Luis" de ElevenLabs (eleven_v4, [calm], estabilidad 0.9), vocabulario de Puerto Rico.
+- Muñequito con camisa negra, cabeza fija (solo poses con el cuello en el mismo punto). Entra y sale: en el piloto está en pantalla cerca de la mitad del tiempo.
+- Fondo de laboratorio y máquinas generados con Higgsfield. Viales siempre del modelo 3D.
+- Fuente del piloto: `desde-el-lab-media/trabajo/curso/intro/` (voz, imágenes) y `render/curso_intro` en la PC.
+
+## Decisiones pendientes de Luis
+1. Certificado verificable: hace falta una base de datos (Supabase) y una función en el servidor que firme y guarde cada certificado. Un sitio estático no puede probar que un certificado es real.
+2. Dónde viven los videos: cada lección pesa decenas de MB. GitHub Pages no aguanta 60 lecciones. Opciones: Vercel Blob, Cloudflare R2 o Bunny Stream.
+3. Acceso: el curso se vende con el libro. Hace falta decidir si el básico es gratis y cómo se desbloquean intermedio y avanzado (código del libro o cuenta).
+4. Melany: en cuáles lecciones entra (propuesta: módulo 5 del intermedio y las partes de mujer).
