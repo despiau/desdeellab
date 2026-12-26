@@ -4,6 +4,7 @@ Basada en el libro "Péptidos, desde el lab". Tres cursos en orden. Cada lecció
 
 ## Curso 1 · Básico: qué son los péptidos (sin una sola dosis)
 - 0.0 Introducción: cómo funciona el curso (HECHA: video piloto, lección escrita, 5 preguntas)
+- Regla del curso: el corte péptido o proteína es 40 aminoácidos (definición de la FDA, 21 CFR 600.3(h)(6)). No usar 50.
 - Módulo 1 · Qué es un péptido, y qué no lo es: 1.1 ¿Qué es un péptido? · 1.2 Péptido, proteína, molécula pequeña y coenzima · 1.3 Por qué casi todos se inyectan · 1.4 Por qué un compuesto tiene cinco nombres
 - Módulo 2 · Cómo actúa en el cuerpo: 2.1 Receptores · 2.2 Vida media · 2.3 Agonista, antagonista y análogo
 - Módulo 3 · Las familias: 3.1 El mapa · 3.2 Metabólicos, crecimiento, reparación, mitocondrial · 3.3 Neuro, inmunes, melanocortinas, piel y biorreguladores
