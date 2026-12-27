@@ -52,3 +52,8 @@ Estado: las 20 lecciones tienen guion de unos 70 segundos y 2 preguntas. Hay que
 2. Dónde viven los videos: cada lección pesa decenas de MB. GitHub Pages no aguanta 60 lecciones. Opciones: Vercel Blob, Cloudflare R2 o Bunny Stream.
 3. Acceso: el curso se vende con el libro. Hace falta decidir si el básico es gratis y cómo se desbloquean intermedio y avanzado (código del libro o cuenta).
 4. Melany: en cuáles lecciones entra (propuesta: módulo 5 del intermedio y las partes de mujer).
+
+## Pedagogía (pedido de Luis, 27 dic): va en todas las lecciones
+- Video: tres objetivos al empezar, una analogía, notas amarillas "Apunta esto" en cada idea clave, una pausa con pregunta y contestación, y una hoja de apuntes al final.
+- Página: objetivos, lección escrita, hoja de apuntes imprimible con espacio para notas propias, glosario y 5 preguntas barajadas.
+- La introducción debe explicar el papel amarillo si se vuelve a renderizar; por ahora se explica en la 1.1.
