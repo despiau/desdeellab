@@ -57,3 +57,23 @@ Estado: las 20 lecciones tienen guion de unos 70 segundos y 2 preguntas. Hay que
 - Video: tres objetivos al empezar, una analogía, notas amarillas "Apunta esto" en cada idea clave, una pausa con pregunta y contestación, y una hoja de apuntes al final.
 - Página: objetivos, lección escrita, hoja de apuntes imprimible con espacio para notas propias, glosario y 5 preguntas barajadas.
 - La introducción debe explicar el papel amarillo si se vuelve a renderizar; por ahora se explica en la 1.1.
+
+## Pronunciación en ElevenLabs (regla de Luis): cómo se ESCRIBE en el guion de voz
+Los nombres en inglés se dicen en inglés. En pantalla, subtítulos y página va siempre el nombre real.
+
+| Nombre en pantalla | Texto para la voz | Estado |
+|---|---|---|
+| NAD+ | en ei di plos | aprobado (manual) |
+| 5-Amino-1MQ | faiv amino uan em kiu | aprobado (manual) |
+| MOTS-c | mots si | aprobado (manual) |
+| PT-141 | pi ti uan forti uan | aprobado (manual) |
+| DSIP | disip | aprobado (manual) |
+| Semax / Selank | símax / sílank | aprobado (manual) |
+| Mito Blend / Metabolic Blend | Mito Blend / Meta bolic Blend | aprobado (manual) |
+| BPC-157 | bi pi si uan fifti seven | sin aprobar por Luis |
+| Lipo-C | lipo si | sin aprobar por Luis |
+| FDA, VIH, GLP-1, IGF-1 | efe de a, uve i hache, ge ele pe uno, i ge efe uno | en español (manual) |
+
+- Nombre nuevo: prueba corta con 2 o 3 grafías y que Luis escoja, antes de grabar la lección.
+- Prohibido: "lo que casi nadie te dice" y variantes. Usar "Y aquí hay un detalle importante." o "Pero ojo con esto."
+- Para cambiar una frase: regrabar solo ese tramo, que quepa en su hueco, y renderizar solo ese pedazo.
