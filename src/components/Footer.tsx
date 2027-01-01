@@ -10,6 +10,7 @@ const COLS: { title: string; links: { href: string; label: string }[] }[] = [
     links: [
       { href: '/videos/', label: 'Todos los videos' },
       { href: '/peptidos/', label: 'Péptidos por tema' },
+      { href: '/protocolos/', label: 'Protocolos de etiqueta' },
       { href: '/estudios/', label: 'Explicaciones escritas' },
       { href: '/herramientas/', label: 'Herramientas' },
     ],

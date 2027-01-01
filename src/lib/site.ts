@@ -17,6 +17,7 @@ export const SB = {
 export const NAV = [
   { href: '/videos/', label: 'Videos' },
   { href: '/peptidos/', label: 'Péptidos' },
+  { href: '/protocolos/', label: 'Protocolos' },
   { href: '/cursos/', label: 'Curso' },
   { href: '/herramientas/', label: 'Herramientas' },
 ];

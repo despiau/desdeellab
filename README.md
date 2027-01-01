@@ -12,6 +12,7 @@ Se sirve desde GitHub Pages: la rama `main` del repositorio `despiau/desdeellab`
 | `/cursos/` | Landing del curso básico (anunciado como "Pronto"; sin precio) |
 | `/videos/` | Biblioteca con todos los videos de Instagram: buscador, categorías, temas y filtros. El estado vive en la URL |
 | `/peptidos/` y `/peptidos/<tema>/` | Índice y página de cada péptido o tema, con sus videos y lo que hay escrito |
+| `/protocolos/` y `/protocolos/<slug>/` | La dosis de etiqueta de los péptidos aprobados por la FDA, con su escalera interactiva. Los no aprobados salen con el punto en que están sus estudios |
 | `/estudios/`, `/noticias/`, `/fuentes/`, `/herramientas/` | Índices |
 | resto | Las páginas que ya existían (estudios, fuentes, noticias, guías, lecciones). Conservan su dirección |
 
@@ -48,7 +49,7 @@ npm install
 python3 scripts/build_data.py && python3 scripts/build_legacy_css.py   # solo si cambian los datos o las páginas existentes
 npx next build                                                           # deja el sitio en out/
 python3 tools/check.py     # direcciones viejas, enlaces rotos, SEO básico, palabras vetadas
-python3 tools/e2e.py       # 80 pruebas de comportamiento con el navegador (Supabase simulado)
+python3 tools/e2e.py       # 98 pruebas de comportamiento con el navegador (Supabase simulado)
 python3 tools/contrast.py  # contraste real de cada texto contra lo que tiene detrás (21 páginas, teléfono y computadora)
 python3 tools/snap.py salida.jpg "/@1440" "/cursos/@390"   # capturas
 python3 tools/shots.py     # recortes reales de las lecciones para el landing
@@ -84,6 +85,8 @@ cuenta, en las lecciones, con sesión iniciada ni mientras hay un formulario a l
 - El curso no es gratis: nunca escribir "gratis" junto al curso. Se anuncia como "Pronto" y no se muestra el precio.
 - Ninguna cifra inventada: seguidores y videos salen de las publicaciones de Luis; el temario, de las lecciones.
 - Las direcciones existentes no se rompen (ManyChat enlaza a ellas).
+- **Protocolos:** `src/data/protocolos.json`. Solo entran medicamentos aprobados, y cada número sale de la etiqueta enlazada en `src` (revisarla en DailyMed antes de cambiar nada).
+  Los que no están aprobados van en `sin`, sin miligramos, unidades, viales ni ciclos; `tools/e2e.py` lo comprueba.
 
 ## React Bits
 

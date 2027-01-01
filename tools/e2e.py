@@ -248,11 +248,35 @@ with sync_playwright() as p:
     ok('un enlace a una sección (#temario) llega a ella sin quedar bajo la cabecera', 60 <= top <= 140, str(top))
     ok('sin errores de JavaScript', not errs, str(errs)); ctx.close()
 
+    print('\n== Protocolos de etiqueta')
+    import re as _re
+    P = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'src/data/protocolos.json')))
+    ctx, pg, posts, errs = new(b, w=390, h=800, cookie='x')
+    pg.goto(BASE + '/protocolos/', wait_until='load'); pg.wait_for_timeout(700)
+    ok('el índice enlaza los 7 aprobados', pg.locator('main a[href^="/protocolos/"]').count() == len(P['aprobados']) == 7)
+    sin = pg.inner_text('#sin-protocolo')
+    ok('los que no tienen protocolo no llevan ninguna dosis', all(x['n'] in sin for x in P['sin']) and not _re.search(r'\d\s*(mg|mcg|ml|ui|unidades)\b', sin, _re.I), str(_re.findall(r'.{12}\d\s*(?:mg|mcg|ml|ui|unidades)\b', sin, _re.I)))
+    ok('sus enlaces existen', all(os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'out', x['href'].strip('/'), 'index.html')) for x in P['sin']))
+    # lo que tiene que salir de cada escalera, calculado aparte con 4 semanas por escalón
+    for slug, pick, sem, pl in [('tirzepatida', '15 mg', 'Semana 21', '20 plumas'), ('tirzepatida', '5 mg', 'Semana 5', '4 plumas'), ('semaglutida', '2.4 mg', 'Semana 17', '16 plumas'), ('semaglutida', '7.2 mg', 'Semana 21', '20 plumas'), ('glemway', '1.7 mg', 'Semana 13', '12 plumas')]:
+        pg.goto(BASE + f'/protocolos/{slug}/', wait_until='load'); pg.wait_for_timeout(400)
+        pg.click(f'fieldset button:text-is("{pick}")'); pg.wait_for_timeout(150)
+        dd = [x.strip() for x in pg.locator('dl dd').all_inner_texts()]; last = pg.locator('main ol li').last.inner_text()
+        ok(f'{slug} hasta {pick}: {sem}, {pl}', dd[0] == sem and dd[1] == pl and pick in last and sem.lower() in last.lower(), str(dd) + last)
+    for q in P['aprobados']:
+        pg.goto(BASE + f"/protocolos/{q['slug']}/", wait_until='load')
+        t = pg.inner_text('main')
+        ok(f"{q['brand']}: dice que lleva receta, quién no debe usarla y enlaza su etiqueta", 'con receta' in t.lower() and 'Quién no debe usarla' in t and pg.locator(f'main a[href="{q["src"]["url"]}"]').count() == 1)
+    ok('sin desborde horizontal', pg.evaluate('document.documentElement.scrollWidth') <= 390)
+    pg.goto(BASE + '/peptidos/tirzepatida/', wait_until='load')
+    ok('la página del tema enlaza su protocolo', pg.locator('main a[href="/protocolos/tirzepatida/"]').count() >= 1)
+    ok('sin errores de JavaScript', not errs, str(errs)); ctx.close()
+
     print('\n== Móvil')
     ctx, pg, posts, errs = new(b, w=390, h=780, cookie='x')
     pg.goto(BASE + '/', wait_until='load'); pg.wait_for_timeout(700)
     pg.click('button[aria-controls="del-menu"]'); pg.wait_for_timeout(300)
-    ok('el menú abre y tiene las cuatro secciones', pg.locator('#del-menu:visible nav a').count() == 4)
+    ok('el menú abre y tiene las cinco secciones', pg.locator('#del-menu:visible nav a').count() == 5)
     pg.click('#del-menu a[href="/cursos/"]'); pg.wait_for_url('**/cursos/'); pg.wait_for_timeout(700)
     ok('al navegar se cierra el menú', pg.locator('#del-menu:visible').count() == 0)
     pg.evaluate('window.scrollTo(0, 2600)'); pg.wait_for_timeout(700)

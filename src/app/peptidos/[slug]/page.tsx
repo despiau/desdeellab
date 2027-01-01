@@ -7,6 +7,7 @@ import VideoCard from '@/components/VideoCard';
 import * as I from '@/lib/icons';
 import { byLikes, catBySlug, temaBySlug, temas, videos } from '@/lib/data';
 import { fecha, legacyByPath } from '@/lib/legacy';
+import { protoByTema } from '@/lib/protocolos';
 import { SITE } from '@/lib/site';
 
 export const dynamicParams = false;
@@ -42,6 +43,7 @@ export default async function TopicPage({ params }: Props) {
     list.find(p => p.kind === 'Molécula') ?? list.find(p => p.kind === 'Estudio') ?? list.find(p => p.kind === 'Guía' || p.kind === 'Comparativa');
   const main = pick(exact) ?? pick(pages) ?? pages.find(p => p.kind === 'Herramienta');
   const rest = pages.filter(p => p !== main);
+  const proto = protoByTema.get(t.slug);
   const siblings = temas.filter(x => x.cat === t.cat && x.slug !== t.slug).sort((a, b) => b.videos - a.videos).slice(0, 12);
 
   const ld = {
@@ -84,6 +86,20 @@ export default async function TopicPage({ params }: Props) {
             <span className="btn btn-lime flex-none">
               {main.kind === 'Herramienta' ? 'Abrir la herramienta' : 'Leer la explicación'}
               <Icon icon={I.arrowRight} size={18} />
+            </span>
+          </Link>
+        )}
+        {proto && (
+          <Link href={`/protocolos/${proto.slug}/`} className="group mt-3 flex items-center gap-4 rounded-3xl border border-line bg-surface p-5 transition hover:border-lime/40 sm:px-7">
+            <span className="grid size-12 flex-none place-items-center rounded-2xl bg-lime/[0.12] text-lime">
+              <Icon icon={I.calendar} size={24} />
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-[17px] font-semibold leading-snug transition-colors group-hover:text-lime">Protocolo de {proto.brand}</span>
+              <span className="mt-0.5 block text-[15px] leading-snug text-mute">{proto.ladder ? 'Cómo se sube la dosis, semana por semana, según la etiqueta' : 'La dosis, para quién es y qué se vigila, según la etiqueta'}</span>
+            </span>
+            <span className="flex-none text-mute transition group-hover:translate-x-1 group-hover:text-lime">
+              <Icon icon={I.arrowRight} size={20} />
             </span>
           </Link>
         )}

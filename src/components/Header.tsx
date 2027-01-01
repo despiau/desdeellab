@@ -81,13 +81,13 @@ export default function Header() {
       )
     ) : null;
 
-  // En la barra, el botón se acorta en los teléfonos grandes y no sale en los pequeños: el nombre nunca se parte.
+  // En la barra, el botón se acorta donde falta sitio (teléfonos grandes y laptops pequeñas) y no sale en los teléfonos pequeños.
   const cta = (bar: boolean) => {
     const label = (long: string, short: string) =>
       bar ? (
         <>
-          <span className="min-[560px]:hidden">{short}</span>
-          <span className="max-[559px]:hidden">{long}</span>
+          <span className="min-[560px]:max-lg:hidden xl:hidden">{short}</span>
+          <span className="max-[559px]:hidden lg:max-xl:hidden">{long}</span>
         </>
       ) : (
         long
@@ -119,13 +119,13 @@ export default function Header() {
             <Logo width={60} />
           </Link>
 
-          <nav aria-label="Principal" className="ml-5 hidden items-center gap-0.5 lg:flex">
+          <nav aria-label="Principal" className="ml-3 hidden items-center gap-0.5 lg:flex xl:ml-5">
             {NAV.map(n => (
               <Link
                 key={n.href}
                 href={n.href}
                 aria-current={isOn(n.href) ? 'page' : undefined}
-                className="flex h-10 items-center gap-1.5 rounded-full px-3.5 text-[15px] font-medium leading-none text-soft transition-colors hover:bg-white/[0.07] hover:text-ink aria-[current=page]:bg-white/[0.09] aria-[current=page]:text-ink"
+                className="flex h-10 items-center gap-1.5 rounded-full px-3 text-[15px] font-medium xl:px-3.5 leading-none text-soft transition-colors hover:bg-white/[0.07] hover:text-ink aria-[current=page]:bg-white/[0.09] aria-[current=page]:text-ink"
               >
                 {n.label}
                 {n.href === '/cursos/' && (
@@ -142,12 +142,12 @@ export default function Header() {
             <button
               type="button"
               onClick={openSearch}
-              className="flex h-10 items-center gap-2.5 rounded-full bg-white/[0.06] pl-3.5 pr-3 text-[14.5px] text-mute transition hover:bg-white/[0.11] hover:text-ink max-md:size-10 max-md:justify-center max-md:p-0 lg:max-[1100px]:size-10 lg:max-[1100px]:justify-center lg:max-[1100px]:p-0"
+              className="flex h-10 items-center gap-2.5 rounded-full bg-white/[0.06] pl-3.5 pr-3 text-[14.5px] text-mute transition hover:bg-white/[0.11] hover:text-ink max-md:size-10 max-md:justify-center max-md:p-0 lg:max-xl:size-10 lg:max-xl:justify-center lg:max-xl:p-0"
               aria-label="Buscar"
             >
               <Icon icon={I.search} size={18} />
-              <span className="max-md:hidden lg:max-[1100px]:hidden">Buscar</span>
-              <span className="ml-3 flex gap-1 max-xl:hidden" aria-hidden="true">
+              <span className="max-md:hidden lg:max-xl:hidden">Buscar</span>
+              <span className={`ml-3 flex gap-1 max-xl:hidden ${inCourse ? 'hidden' : ''}`} aria-hidden="true">
                 <kbd className="kbd">{mac ? '⌘' : 'Ctrl'}</kbd>
                 <kbd className="kbd">K</kbd>
               </span>

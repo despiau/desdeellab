@@ -270,6 +270,11 @@ for t, u, k in [('Curso básico de péptidos', '/cursos/', 'Curso'), ('Todos los
                 ('Herramientas', '/herramientas/', 'Sección')]:
     search.append({'t': t, 'u': u, 'k': k, 'x': fold(t)})
 
+# protocolos de etiqueta (src/data/protocolos.json se escribe a mano: cada número sale de la etiqueta que lleva enlazada)
+search.append({'t': 'Protocolos según la etiqueta', 'u': '/protocolos/', 'k': 'Protocolo', 'x': fold('protocolos dosis etiqueta fda semana por semana plumas')})
+for q in json.load(open(os.path.join(OUT, 'protocolos.json')))['aprobados']:
+    search.append({'t': f"Protocolo de {q['brand']}: {q['name']}", 'u': f"/protocolos/{q['slug']}/", 'k': 'Protocolo', 'x': fold(f"protocolo dosis {q['brand']} {q['name']} etiqueta semana por semana")})
+
 json.dump(videos, open(os.path.join(OUT, 'videos.json'), 'w'), ensure_ascii=False)
 # para el navegador: la lista sin el texto completo del post, y los textos aparte (se cargan al abrir un video)
 json.dump([{k: x for k, x in v.items() if k != 'caption'} for v in videos], open(os.path.join(OUT, 'videos.lite.json'), 'w'), ensure_ascii=False)

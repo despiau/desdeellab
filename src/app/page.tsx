@@ -298,6 +298,25 @@ export default function Home() {
               </Reveal>
             ))}
           </ul>
+          <Reveal>
+            <Link href="/protocolos/" className="group mt-3.5 flex flex-col gap-6 rounded-3xl border border-line bg-surface p-6 transition duration-300 hover:border-lime/40 sm:flex-row sm:items-center sm:p-7">
+              <span aria-hidden="true" className="flex h-[76px] w-[172px] flex-none items-end gap-1.5">
+                {[16, 27, 38, 50, 63, 76].map((h, i) => (
+                  <span key={h} className="flex-1 rounded-md bg-lime" style={{ height: h, opacity: 0.4 + i * 0.12 }} />
+                ))}
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block font-display text-[25px] font-bold leading-[1.08] tracking-[-0.03em]">Protocolos de etiqueta</span>
+                <span className="mt-2 block text-[15.5px] leading-snug text-mute">Cómo se sube la dosis de Wegovy, Zepbound, Glemway y los demás péptidos aprobados, semana por semana. Y en qué punto van los que todavía no tienen protocolo.</span>
+              </span>
+              <span className="flex flex-none items-center gap-2 text-[15.5px] font-semibold text-lime">
+                Ver los protocolos
+                <span className="transition-transform group-hover:translate-x-1">
+                  <Icon icon={I.arrowRight} size={18} />
+                </span>
+              </span>
+            </Link>
+          </Reveal>
         </div>
       </section>
 
