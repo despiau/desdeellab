@@ -1,0 +1,103 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0pmb-_ezygq1y.js"
+4:"/_next/static/chunks/1_0jaay36og9j.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+15:"ViewportBoundary"
+16:I[97367,["$3","$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+b:Tb00,.legacy .es-tl{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 14px;margin:0 0 30px}
+.legacy .es-tl a{flex:0 0 150px;text-decoration:none;color:inherit;border:1px solid var(--line2);border-radius:20px;padding:14px 16px;background:var(--glass)}
+.legacy .es-tl a:hover{border-color:var(--cy)}
+.legacy .es-tl b{display:block;font:800 26px var(--d);letter-spacing:-.03em;color:#fff}
+.legacy .es-tl span{display:block;font:600 11px var(--m);letter-spacing:.08em;color:var(--cy);margin:4px 0 6px}
+.legacy .es-tl i{font-style:normal;font-size:14px;color:#b9cdd6}
+.legacy .es-tl a.pl{border-style:dashed}
+.legacy .es-card{border:1px solid var(--line2);border-radius:26px;padding:26px 26px 20px;margin:0 0 26px;background:var(--glass)}
+.legacy .es-card h2{margin:6px 0 4px}
+.legacy .es-card .mono{color:var(--cy)}
+.legacy .es-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0 18px}
+.legacy .es-facts div{border:1px solid var(--line2);border-radius:18px;padding:12px 14px}
+.legacy .es-facts b{display:block;font:800 26px var(--d);letter-spacing:-.03em;color:#fff}
+.legacy .es-facts span{font:600 11px var(--m);letter-spacing:.08em;color:var(--mute)}
+.legacy .es-ch{margin:18px 0 8px}
+.legacy .es-ch h3{font:600 12px var(--m);letter-spacing:.08em;color:var(--mute);margin:0 0 12px;text-transform:uppercase}
+.legacy .es-r{display:grid;grid-template-columns:104px 1fr 76px;gap:12px;align-items:center;margin:0 0 9px}
+.legacy .es-r .l{font:600 13px var(--m);letter-spacing:.06em;color:#d3e2e9}
+.legacy .es-r .t{height:22px;border-radius:11px;background:rgba(214,238,247,.08);overflow:hidden}
+.legacy .es-r .f{display:block;height:100%;border-radius:11px}
+.legacy .es-r .v{font:800 20px var(--d);letter-spacing:-.02em;color:#fff;text-align:right;white-space:nowrap}
+.legacy .es-lad{display:flex;align-items:flex-end;gap:18px;margin:18px 0 6px;padding:0 6px}
+.legacy .es-lad div{flex:1;text-align:center}
+.legacy .es-lad u{display:block;text-decoration:none;margin:0 auto;width:100%;max-width:84px;border-radius:8px;background:repeating-linear-gradient(0deg,var(--c) 0 15px,transparent 15px 18px)}
+.legacy .es-lad b{display:block;font:800 22px var(--d);color:#fff;margin-top:8px}
+.legacy .es-lad span{font:600 11px var(--m);letter-spacing:.08em;color:var(--mute)}
+.legacy .es-h{border-radius:18px;border:1px solid rgba(232,168,74,.45);background:rgba(232,168,74,.07);padding:12px 16px;margin:14px 0 6px;font-size:17px;color:#e9dcc6}
+.legacy .es-h b{color:#E8A84A}
+.legacy .es-src{font:600 12px var(--m);letter-spacing:.04em;color:var(--mute);margin:12px 0 0}
+.legacy .es-src a{color:var(--cy)}
+@media (max-width:560px){.legacy .es-r{grid-template-columns:78px 1fr 64px;gap:8px}
+.legacy .es-r .v{font-size:17px}
+.legacy .es-card{padding:20px 16px 16px}
+.legacy .es-lad{gap:8px}}c:T1128,<article><div class="mono">ESTUDIOS / GLP-1</div><h1 style="font-size:clamp(38px,6.4vw,76px)">GLP-1 y tus ojos</h1><img class="ahero fu" src="/img/lab/vena-sq.jpg" alt="Interior de una vena con glóbulos rojos" loading="lazy"><p class="lead">La advertencia de la FDA sobre NAION, con los números y sin pánico.</p><div class="btns" style="margin:0 0 34px"><a class="btn" href="#numeros">Ir a los números</a><a class="btn g" href="#senales">Las señales</a></div>
+<section class="es-card"><div class="mono">EL HECHO</div><h2>Qué cambió el 9 de noviembre de 2026</h2>
+<p>La FDA ordenó que todos los GLP-1 pongan una advertencia nueva en la sección de Warnings and Precautions de su etiqueta: semaglutida, tirzepatida, liraglutida, dulaglutida, exenatida y la presentación oral.</p></section>
+<section class="es-card"><div class="mono">QUÉ ES</div><h2>NAION, en palabras simples</h2>
+<p>Tu nervio óptico es el cable que lleva la imagen del ojo al cerebro. En NAION, la cabeza de ese nervio se queda sin suficiente sangre. Es como un infarto pequeño, pero en el nervio.</p>
+<ol class="guide"><li>Se nota de golpe, sin dolor, casi siempre en un solo ojo, y muchas veces al despertar.</li>
+<li>La pérdida de visión puede quedarse.</li></ol></section>
+<h2 id="numeros">Los números</h2>
+<section class="es-card"><div class="mono">LA REVISIÓN DE LA FDA</div><h2>126 ensayos, 134,253 pacientes</h2>
+<ol class="guide"><li>Aparecieron 15 casos de NAION probable en total.</li>
+<li>10 entre los que usaban GLP-1 y 5 entre los que usaban placebo.</li>
+<li>En tasa: 6.4 casos por cada 100,000 años de tratamiento, contra 3.8 con placebo.</li>
+<li>Para tener contexto: en personas mayores de 50 años, sin ningún medicamento, NAION ya aparece en 2 a 10 de cada 100,000 al año.</li></ol></section>
+<section class="es-card"><div class="mono">DE DÓNDE SALIÓ LA ALARMA</div><h2>El estudio de 2024 y a quién miró</h2>
+<p>Un estudio de 2024 habló de 4 y hasta 7 veces más riesgo. Ese estudio miraba pacientes que ya estaban en una clínica de neuro-oftalmología: gente que ya tenía problemas en los ojos.</p>
+<ol class="guide"><li>Cuando Dinamarca revisó a 424,000 personas con diabetes en su registro nacional, el riesgo salió del doble, no de 7 veces.</li>
+<li>La propia FDA, en su base de datos de la vida real (Sentinel), comparó los GLP-1 contra otros medicamentos de diabetes: contra un grupo la diferencia no fue significativa, contra el otro sí, pero apenas.</li></ol></section>
+<section class="es-card"><div class="mono">POR QUÉ ES DIFÍCIL</div><h2>Riesgo posible, no causa demostrada</h2>
+<p>La diabetes, la obesidad, la presión alta y la apnea del sueño ya son factores de riesgo de NAION, uses o no uses GLP-1. Y ni en los estudios con animales se encontró un mecanismo.</p>
+<p>Por eso la FDA usa la palabra posible.</p></section>
+<h2 id="senales">Qué dice la FDA que hagas</h2>
+<ol class="guide"><li><b>No lo dejes por tu cuenta por esta noticia.</b> Esa conversación es con tu médico.</li>
+<li><b>Atención médica ese mismo día</b> si un día pierdes visión de golpe en un ojo, ves una mancha oscura, se te cierra el campo visual o los colores se ven apagados. No la semana que viene.</li>
+<li><b>Si ya tuviste NAION antes</b>, háblalo con tu médico antes de seguir.</li></ol>
+<p class="lead" style="font-size:20px">Este es el tipo de advertencia que existe para que lo detectes rápido, no para que entres en pánico.</p>
+<h2 id="fuentes">Las fuentes</h2><p>Están en inglés. Arriba tienes todo explicado en español.</p>
+<ol class="guide">
+<li><a href="https://www.fda.gov/drugs/drug-safety-and-availability" target="_blank" rel="noopener">FDA, cambio de etiqueta en la clase GLP-1 (Warnings and Precautions), 9 de noviembre de 2026</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/38958939/" target="_blank" rel="noopener">Hathaway y col., JAMA Ophthalmology 2024: el estudio de la clínica de neuro-oftalmología</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=semaglutide+NAION+Denmark+cohort" target="_blank" rel="noopener">Cohorte nacional de Dinamarca, 424,000 personas con diabetes</a></li>
+<li><a href="https://www.sentinelinitiative.org/" target="_blank" rel="noopener">FDA Sentinel, base de datos de la vida real</a></li></ol>
+<p class="lead" style="font-size:18px">Información educativa, no indicación médica.</p>
+</article>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$b"}}],["$","div",null,{"className":"legacy s-estudios","dangerouslySetInnerHTML":{"__html":"$c"}}],"$Ld","$Le","$Lf","$L10","$L11"],["$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+1:[["children",{"s":{"n":"slug","t":"c","k":"estudios/glp1-y-naion","s":["cursos","estudios","fuentes","herramientas","moleculas","noticias","peptidos","recursos","videos"]},"h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#070808"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"GLP-1 y la vista: qué dice la advertencia de la FDA | Desde El Lab"}],["$","meta","1",{"name":"description","content":"Los números reales de la advertencia de NAION en los GLP-1: 126 ensayos, 134,253 pacientes, 15 casos, y qué dice la FDA que hagas, en español."}],["$","meta","2",{"name":"application-name","content":"Desde El Lab"}],["$","meta","3",{"name":"author","content":"Luis Despiau"}],["$","link","4",{"rel":"canonical","href":"https://desdeellab.com/estudios/glp1-y-naion/"}],["$","meta","5",{"name":"format-detection","content":"telephone=no"}],["$","meta","6",{"property":"og:title","content":"GLP-1 y la vista: qué dice la advertencia de la FDA"}],["$","meta","7",{"property":"og:description","content":"Los números reales de la advertencia de NAION en los GLP-1: 126 ensayos, 134,253 pacientes, 15 casos, y qué dice la FDA que hagas, en español."}],["$","meta","8",{"property":"og:url","content":"https://desdeellab.com/estudios/glp1-y-naion/"}],["$","meta","9",{"property":"og:image","content":"https://desdeellab.com/og.jpg"}],["$","meta","10",{"property":"og:type","content":"article"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"GLP-1 y la vista: qué dice la advertencia de la FDA"}],["$","meta","13",{"name":"twitter:description","content":"Los números reales de la advertencia de NAION en los GLP-1: 126 ensayos, 134,253 pacientes, 15 casos, y qué dice la FDA que hagas, en español."}],["$","meta","14",{"name":"twitter:image","content":"https://desdeellab.com/og.jpg"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.0r1icfypypk3m.svg","sizes":"any","type":"image/svg+xml"}],["$","link","16",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3awgogowla3dt.png","sizes":"180x180","type":"image/png"}],["$","$L1a","17",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"u":"$@1c","b":"403QMCWdbrsiSlebHYNHS"}
+1d:"/_next/static/chunks/15n6w98ec2kty.js"
+1e:I[22020,["$3","$4","$1d"],"default"]
+1f:I[22016,["$3","$4","$1d"],""]
+20:I[92824,["$3","$4","$1d"],"default"]
+21:I[96199,["$3","$4","$1d"],"default"]
+22:I[43400,["$3","$4","$1d"],"default"]
+23:I[97367,["$3","$4"],"OutletBoundary"]
+d:["$","$L1e",null,{"scripts":[],"course":false}]
+e:["$","div",null,{"className":"wrap max-w-[860px] pb-4","children":["$","div",null,{"className":"flex flex-wrap items-center gap-2 border-t border-line pt-6","children":[["$","span",null,{"className":"kicker mr-1","children":"Más sobre"}],[["$","$L1f","glp-1",{"href":"/peptidos/glp-1/","className":"chip","children":"GLP-1"}]]]}]}]
+f:["$","section",null,{"className":"sec-tight","children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"flex items-end justify-between gap-4","children":[["$","h2",null,{"className":"font-display text-[clamp(26px,3.4vw,38px)] font-bold leading-[1.05] tracking-[-0.03em]","children":"Videos sobre este tema"}],["$","$L1f",null,{"href":"/videos/","className":"btn btn-ghost btn-sm flex-none","children":["Todos",["$","svg",null,{"width":16,"height":16,"viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","focusable":"false","style":{"flex":"none"},"children":[["$","path","0",{"d":"M18.5 12L4.99997 12","stroke":"currentColor","strokeLinecap":"round","strokeLinejoin":"round","strokeWidth":"1.5"}],["$","path","1",{"d":"M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6","stroke":"currentColor","strokeLinecap":"round","strokeLinejoin":"round","strokeWidth":"1.5"}]]}]]}]]}],["$","div",null,{"className":"rail rail-5 mt-7 auto-cols-[62%] xs:auto-cols-[46%] sm:auto-cols-[31%]","children":[["$","$L20","DflP3oOx7Gw",{"video":{"id":"DflP3oOx7Gw","url":"https://www.instagram.com/reel/DflP3oOx7Gw/","date":"2026-11-11","dateLabel":"11 nov 2026","fmt":"reel","serie":"Noticias","cat":"noticias","title":"La advertencia nueva de la FDA para los GLP-1","summary":"15 casos en más de 134 mil pacientes. El riesgo es posible, no una causa demostrada.","temas":["glp-1","regulacion-y-fda"],"likes":257,"page":"/estudios/glp1-y-naion/","pageTitle":"GLP-1 y tus ojos"}}],["$","$L20","DfXIYy3tkGv",{"video":{"id":"DfXIYy3tkGv","url":"https://www.instagram.com/reel/DfXIYy3tkGv/","date":"2026-11-05","dateLabel":"5 nov 2026","fmt":"reel","serie":"Explicación","cat":"bajar-de-peso","title":"Retatrutida: lo que antes solo lograba una cirugía bariátrica","summary":"El video repasa el origen del GLP-1, la evolución de liraglutida a tirzepatida y nuevas moléculas como retatrutida.","temas":["retatrutida","glp-1","tirzepatida","semaglutida"],"likes":4386,"page":"/fuentes/reta1/","pageTitle":"Retatrutida, parte 1"}}],["$","$L20","Df04ZnCieyL",{"video":{"id":"Df04ZnCieyL","url":"https://www.instagram.com/reel/Df04ZnCieyL/","date":"2026-11-17","dateLabel":"17 nov 2026","fmt":"reel","serie":"Explicación","cat":"bajar-de-peso","title":"Retatrutida, parte 1: una llave, dos llaves, tres llaves","summary":"La retatrutida es una molécula de 39 aminoácidos con una vida media cercana a 6 días.","temas":["retatrutida","glp-1"],"likes":4107,"page":"/moleculas/retatrutida/","pageTitle":"Retatrutida"}}],["$","$L20","DgNLRSmxx0-",{"video":{"id":"DgNLRSmxx0-","url":"https://www.instagram.com/reel/DgNLRSmxx0-/","date":"2026-11-26","dateLabel":"26 nov 2026","fmt":"reel","serie":"Explicación","cat":"bajar-de-peso","title":"Las dosis de retatrutida, estudio por estudio","summary":"De 2019 a 2026, más de 6.000 personas participaron en los estudios de retatrutida mencionados.","temas":["retatrutida","glp-1"],"likes":1928,"page":"/estudios/retatrutida-dosis/","pageTitle":"Las dosis de retatrutida, estudio por estudio"}}],["$","$L20","Df-08wOgvUJ",{"video":{"id":"Df-08wOgvUJ","url":"https://www.instagram.com/reel/Df-08wOgvUJ/","date":"2026-11-20","dateLabel":"20 nov 2026","fmt":"reel","serie":"Mi experiencia","cat":"bajar-de-peso","title":"Retatrutida, parte 3: de 237 a 171 libras y mi hígado","summary":"En esta parte de su experiencia, habla de hígado graso, músculo, antojos y cómo armar el plato; la retatrutida no está aprobada.","temas":["retatrutida","glp-1"],"likes":666,"page":"/fuentes/reta3/","pageTitle":"Retatrutida, parte 3: lo práctico"}}]]}]]}]}]
+10:["$","section",null,{"className":"sec hairline relative isolate overflow-hidden","children":[["$","div",null,{"aria-hidden":"true","className":"absolute inset-0 -z-10","children":[["$","div",null,{"className":"grid-dots absolute inset-0"}],["$","div",null,{"className":"glow-lime absolute left-1/2 top-[18%] h-[520px] w-[900px] -translate-x-1/2"}]]}],["$","$L21",null,{"className":"wrap flex flex-col items-center text-center","children":[["$","p",null,{"className":"tag tag-lime","children":[["$","span",null,{"className":"dot-live"}],"Curso básico · Pronto"]}],["$","h2",null,{"className":"h-display mt-6 max-w-[16ch] text-[clamp(38px,6vw,76px)]","children":"¿Quieres entenderlo todo en orden?"}],["$","p",null,{"className":"lead mt-5 max-w-[50ch]","children":"Cada explicación contesta una duda. El curso básico lo ordena de principio a fin. Deja tu email y te aviso el día que abra."}],["$","$L22",null,{"origen":"estudios-final","className":"mt-9 w-full max-w-[540px] text-left"}]]}]]}]
+11:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"GLP-1 y tus ojos\",\"description\":\"Los números reales de la advertencia de NAION en los GLP-1: 126 ensayos, 134,253 pacientes, 15 casos, y qué dice la FDA que hagas, en español.\",\"inLanguage\":\"es\",\"datePublished\":\"2026-11-26\",\"mainEntityOfPage\":\"https://desdeellab.com/estudios/glp1-y-naion/\",\"author\":{\"@id\":\"https://desdeellab.com/#autor\"},\"publisher\":{\"@id\":\"https://desdeellab.com/#autor\"}}"}}]
+12:["$","script","script-0",{"src":"/_next/static/chunks/15n6w98ec2kty.js","async":true}]
+13:["$","$L23",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+1c:true
+9:300
+24:null
+9:C
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

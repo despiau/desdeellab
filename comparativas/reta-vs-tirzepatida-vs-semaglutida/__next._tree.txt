@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/06dvusbj8-95x.css","style"]
+:HL["/_next/static/media/bricolage-s.p.41bwhsf8omeeq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/geist-s.p.286tu13572po_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"c","k":"comparativas/reta-vs-tirzepatida-vs-semaglutida","s":["cursos","estudios","fuentes","herramientas","moleculas","noticias","peptidos","recursos","videos"]},"h":131136,"c":"$Q2"}]]
+0:{"b":"403QMCWdbrsiSlebHYNHS","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

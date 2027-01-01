@@ -1,0 +1,225 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0pmb-_ezygq1y.js"
+3:"/_next/static/chunks/1_0jaay36og9j.js"
+4:I[94539,["$2","$3"],"default"]
+5:I[2971,["$2","$3"],"default"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:"/_next/static/chunks/06kghifdlhi81.js"
+9:I[40996,["$2","$3","$8"],"SearchTrigger"]
+a:"/_next/static/chunks/15n6w98ec2kty.js"
+b:I[22016,["$2","$3","$a"],""]
+15:I[68027,["$2","$3"],"default",1]
+:HL["/_next/static/chunks/06dvusbj8-95x.css","style"]
+:HL["/_next/static/media/bricolage-s.p.41bwhsf8omeeq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/geist-s.p.286tu13572po_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+11:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L13","p":false,"v":null}}]]
+f:[["children",{"s":{"n":"slug","t":"c","k":"estudios/estradiol","s":["cursos","estudios","fuentes","herramientas","moleculas","noticias","peptidos","recursos","videos"]},"h":131584,"d":{"r":"$L10","p":false,"v":"$11"},"c":"$Q12"}]]
+0:{"P":null,"c":["","estudios","estradiol",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/06dvusbj8-95x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0pmb-_ezygq1y.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1_0jaay36og9j.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es","className":"KKFBkq_variable _8CsSUa_variable rwMNHa_variable","children":["$","body",null,{"children":[["$","a",null,{"href":"#contenido","className":"skip","children":"Saltar al contenido"}],["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"id":"contenido","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"wrap flex min-h-[86vh] flex-col items-center justify-center pb-20 pt-32 text-center","children":[["$","p",null,{"className":"kicker kicker-lime","children":"Error 404"}],["$","h1",null,{"className":"h-display mt-4 text-[clamp(40px,7vw,88px)]","children":"Esa página no está."}],["$","p",null,{"className":"lead mt-4 max-w-[46ch]","children":"Puede que el enlace esté viejo o mal escrito. Busca lo que querías o entra por una de estas puertas."}],["$","$L9",null,{"className":"mt-9 max-w-[620px]","examples":["retatrutida","BPC-157","reconstitución","tirzepatida"]}],["$","div",null,{"className":"mt-6 flex flex-wrap justify-center gap-2.5","children":[["$","$Lb",null,{"href":"/videos/","className":"btn btn-ghost","children":"Todos los videos"}],["$","$Lb",null,{"href":"/peptidos/","className":"btn btn-ghost","children":"Péptidos por tema"}],["$","$Lb",null,{"href":"/cursos/","className":"btn btn-lime","children":"El curso"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-line bg-[#050606]","children":[["$","div",null,{"className":"wrap grid gap-12 py-14 md:grid-cols-[1.3fr_2fr] md:py-20","children":[["$","div",null,{"children":[["$","$Lb",null,{"href":"/","aria-label":"Desde El Lab, inicio","className":"inline-block rounded-full","children":["$","span",null,{"className":"inline-flex items-center gap-2.5 ","children":[["$","svg",null,{"width":30,"height":30,"viewBox":"0 0 30 30","aria-hidden":"true","focusable":"false","style":{"flex":"none"},"children":[["$","rect",null,{"width":"30","height":"30","rx":"9","fill":"#c6f24e"}],["$","rect",null,{"x":"10.5","y":"5","width":"9","height":"3.6","rx":"1.2","fill":"#0b1000"}],["$","rect",null,{"x":"12","y":"8.2","width":"6","height":"2.4","fill":"#0b1000"}],["$","rect",null,{"x":"8.6","y":"10.2","width":"12.8","height":"15","rx":"3.4","fill":"#0b1000"}],["$","path",null,{"d":"M10.6 19.4h8.8v2.6a1.6 1.6 0 0 1-1.6 1.6h-5.6a1.6 1.6 0 0 1-1.6-1.6z","fill":"#c6f24e"}]]}],["$","span",null,{"className":"font-display text-[19px] font-bold leading-none tracking-[-0.03em] text-ink","children":"Desde El Lab"}]]}]}],["$","p",null,{"className":"mt-5 max-w-[34ch] text-[15.5px] leading-relaxed text-mute","children":["Péptidos explicados en español, con el estudio detrás de cada dato. Por ","Luis Despiau",", El Desarrollador."]}],["$","a",null,{"href":"https://www.instagram.com/eldesarrollador.ai/","target":"_blank","rel":"noopener","className":"btn btn-ghost btn-sm mt-6","children":[["$","svg",null,{"width":17,"height":17,"viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","focusable":"false","className":"$undefined","style":{"flex":"none"},"children":[["$","path","0",{"d":"M3 12C3 7.75736 3 5.63604 4.31802 4.31802C5.63604 3 7.75736 3 12 3C16.2426 3 18.364 3 19.682 4.31802C21 5.63604 21 7.75736 21 12C21 16.2426 21 18.364 19.682 19.682C18.364 21 16.2426 21 12 21C7.75736 21 5.63604 21 4.31802 19.682C3 18.364 3 16.2426 3 12Z","stroke":"currentColor","strokeLinecap":"round","strokeLinejoin":"round","strokeWidth":"1.5"}],["$","path","1",{"d":"M16 12C16 14.2091 14.2091 16 12 16C9.79086 16 8 14.2091 8 12C8 9.79086 9.79086 8 12 8C14.2091 8 16 9.79086 16 12Z","stroke":"currentColor","strokeLinecap":"round","strokeLinejoin":"round","strokeWidth":"1.5"}],["$","path","2",{"d":"M17.3748 6.75024H17.2498M17.4998 6.75024C17.4998 6.88832 17.3878 7.00024 17.2498 7.00024C17.1117 7.00024 16.9998 6.88832 16.9998 6.75024C16.9998 6.61217 17.1117 6.50024 17.2498 6.50024C17.3878 6.50024 17.4998 6.61217 17.4998 6.75024Z","stroke":"currentColor","strokeLinecap":"round","strokeLinejoin":"round","strokeWidth":"1.5"}]]}],"@","eldesarrollador.ai"]}]]}],"$Lc"]}],"$Ld"]}]]}],"$Le"]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":"$L14","p":false,"v":null}},"m":"$undefined","G":["$15",["$L16"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"403QMCWdbrsiSlebHYNHS"}
+18:I[97367,["$2","$3"],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[97367,["$2","$3"],"$1b"]
+1e:"MetadataBoundary"
+1f:I[97367,["$2","$3"],"$1e"]
+c:["$","div",null,{"className":"grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3","children":[["$","nav","Explorar",{"aria-label":"Explorar","children":[["$","p",null,{"className":"kicker","children":"Explorar"}],["$","ul",null,{"className":"mt-4 space-y-3","children":[["$","li","/videos/",{"children":["$","$Lb",null,{"href":"/videos/","className":"text-[15.5px] text-soft transition-colors hover:text-lime","children":"Todos los videos"}]}],["$","li","/peptidos/",{"children":["$","$Lb",null,{"href":"/peptidos/","className":"text-[15.5px] text-soft transition-colors hover:text-lime","children":"Péptidos por tema"}]}],["$","li","/estudios/",{"children":["$","$Lb",null,{"href":"/estudios/","className":"text-[15.5px] text-soft transition-colors hover:text-lime","children":"Explicaciones escritas"}]}],["$","li","/herramientas/",{"children":["$","$Lb",null,{"href":"/herramientas/","className":"text-[15.5px] text-soft transition-colors hover:text-lime","children":"Herramientas"}]}]]}]]}],["$","nav","Curso",{"aria-label":"Curso","children":[["$","p",null,{"className":"kicker","children":"Curso"}],["$","ul",null,{"className":"mt-4 space-y-3","children":[["$","li","/cursos/",{"children":["$","$Lb",null,{"href":"/cursos/","className":"text-[15.5px] text-soft transition-colors hover:text-lime","children":"Curso básico de péptidos"}]}],["$","li","/cursos/basico/",{"children":["$","$Lb",null,{"href":"/cursos/basico/","className":"text-[15.5px] text-soft transition-colors hover:text-lime","children":"Lecciones del preview"}]}],["$","li","/cursos/cuenta/",{"children":["$","$Lb",null,{"href":"/cursos/cuenta/","className":"text-[15.5px] text-soft transition-colors hover:text-lime","children":"Mi cuenta"}]}]]}]]}],["$","nav","Al día",{"aria-label":"Al día","children":[["$","p",null,{"className":"kicker","children":"Al día"}],["$","ul",null,{"className":"mt-4 space-y-3","children":[["$","li","/noticias/",{"children":["$","$Lb",null,{"href":"/noticias/","className":"text-[15.5px] text-soft transition-colors hover:text-lime","children":"Noticias"}]}],["$","li","/fuentes/",{"children":["$","$Lb",null,{"href":"/fuentes/","className":"text-[15.5px] text-soft transition-colors hover:text-lime","children":"Fuentes de cada video"}]}],["$","li","/podcast/maldonado/",{"children":["$","$Lb",null,{"href":"/podcast/maldonado/","className":"text-[15.5px] text-soft transition-colors hover:text-lime","children":"Podcast con el Dr. Maldonado"}]}]]}]]}]]}]
+d:["$","div",null,{"className":"border-t border-line","children":["$","div",null,{"className":"wrap flex flex-col gap-3 py-6 text-[13.5px] leading-relaxed text-mute md:flex-row md:items-center md:justify-between","children":[["$","p",null,{"className":"max-w-[70ch]","children":"Contenido educativo. No es indicación médica ni sustituye una consulta con tu médico."}],["$","p",null,{"className":"flex-none","children":["© ",2027," Desde El Lab"]}]]}]}]
+e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://desdeellab.com/#sitio\",\"url\":\"https://desdeellab.com\",\"name\":\"Desde El Lab\",\"inLanguage\":\"es\",\"description\":\"Péptidos explicados en español, con el estudio detrás de cada dato. Videos, explicaciones, herramientas y el curso básico, que abre pronto.\",\"publisher\":{\"@id\":\"https://desdeellab.com/#autor\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://desdeellab.com/videos/?q={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"Person\",\"@id\":\"https://desdeellab.com/#autor\",\"name\":\"Luis Despiau\",\"alternateName\":\"El Desarrollador\",\"url\":\"https://desdeellab.com\",\"sameAs\":[\"https://www.instagram.com/eldesarrollador.ai/\"]}]}"}}]
+10:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L17",[["$","script","script-0",{"src":"/_next/static/chunks/15n6w98ec2kty.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}]
+14:["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+16:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/06dvusbj8-95x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:C
+21:T8ce,.legacy .es-tl{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 14px;margin:0 0 30px}
+.legacy .es-tl a{flex:0 0 150px;text-decoration:none;color:inherit;border:1px solid var(--line2);border-radius:20px;padding:14px 16px;background:var(--glass)}
+.legacy .es-tl a:hover{border-color:var(--cy)}
+.legacy .es-tl b{display:block;font:800 26px var(--d);letter-spacing:-.03em;color:#fff}
+.legacy .es-tl span{display:block;font:600 11px var(--m);letter-spacing:.08em;color:var(--cy);margin:4px 0 6px}
+.legacy .es-tl i{font-style:normal;font-size:14px;color:#b9cdd6}
+.legacy .es-card{border:1px solid var(--line2);border-radius:26px;padding:26px 26px 20px;margin:0 0 26px;background:var(--glass)}
+.legacy .es-card h2{margin:6px 0 4px}
+.legacy .es-card .mono{color:var(--cy)}
+.legacy .es-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0 18px}
+.legacy .es-facts div{border:1px solid var(--line2);border-radius:18px;padding:12px 14px}
+.legacy .es-facts b{display:block;font:800 26px var(--d);letter-spacing:-.03em;color:#fff}
+.legacy .es-facts span{font:600 11px var(--m);letter-spacing:.08em;color:var(--mute)}
+.legacy .es-ch{margin:18px 0 8px}
+.legacy .es-ch h3{font:600 12px var(--m);letter-spacing:.08em;color:var(--mute);margin:0 0 12px;text-transform:uppercase}
+.legacy .es-r{display:grid;grid-template-columns:176px 1fr 92px;gap:12px;align-items:center;margin:0 0 9px}
+.legacy .es-r .l{font:600 13px var(--m);letter-spacing:.06em;color:#d3e2e9}
+.legacy .es-r .t{height:22px;border-radius:11px;background:rgba(214,238,247,.08);overflow:hidden}
+.legacy .es-r .f{display:block;height:100%;border-radius:11px}
+.legacy .es-r .v{font:800 20px var(--d);letter-spacing:-.02em;color:#fff;text-align:right;white-space:nowrap}
+.legacy .es-h{border-radius:18px;border:1px solid rgba(232,168,74,.45);background:rgba(232,168,74,.07);padding:12px 16px;margin:14px 0 6px;font-size:17px;color:#e9dcc6}
+.legacy .es-h b{color:#E8A84A}
+.legacy .es-src{font:600 12px var(--m);letter-spacing:.04em;color:var(--mute);margin:12px 0 0}
+.legacy .es-src a{color:var(--cy)}
+@media (max-width:560px){.legacy .es-r{grid-template-columns:104px 1fr 76px;gap:8px}
+.legacy .es-r .v{font-size:17px}
+.legacy .es-card{padding:20px 16px 16px}}22:T4aba,<article>
+<div class="mono">ESTUDIOS / ESTRADIOL</div>
+<h1>Estradiol: qué dice la etiqueta, qué dicen los estudios y qué cambió en 2026</h1><img class="ahero" src="/img/lab/tubos.webp" alt="Tubos de sangre en 3D" loading="lazy">
+<p class="lead">En Estados Unidos hay cerca de 41 millones de mujeres en la edad de la menopausia y solo cerca de 2 millones recibieron una receta de terapia hormonal. Esa diferencia no la explica la ciencia. Aquí están los estudios, con los números tal como salieron, y la parte honesta también.</p>
+<div class="btns" style="margin:0 0 34px"><a class="btn g" href="#fuentes">Ir a las fuentes</a></div>
+
+<h2>En un minuto</h2>
+<ol class="guide">
+<li>El estradiol es la misma hormona que produce el ovario. El folículo ovárico secreta entre 70 y 500 microgramos al día según la fase del ciclo, y el estradiol es el estrógeno más potente dentro de la célula, por encima de la estrona y el estriol.</li>
+<li>Está aprobado desde hace décadas. El parche de estradiol tiene aprobación de la FDA desde el 22 de diciembre de 1994, para los calorones moderados a severos, para la atrofia vulvar y vaginal, para el hipoestrogenismo y para prevenir la osteoporosis después de la menopausia.</li>
+<li>En el estudio que está en la etiqueta, los calorones semanales bajaron de 46 a 20, un 67% menos, mientras el placebo bajó 18.1%.</li>
+<li>El 12 de febrero de 2026 la FDA aprobó quitar del recuadro de advertencia las frases de riesgo de enfermedad cardiovascular, cáncer de seno y demencia probable en los primeros seis productos de terapia hormonal para la menopausia.</li>
+<li>El miedo venía del Women's Health Initiative. Con estrógeno más progestina el exceso real fueron 8 cánceres de seno más por cada 10,000 mujeres por año. En el brazo de estrógeno solo el cáncer de seno no subió, y a los 18 años la mortalidad fue prácticamente igual a la del placebo.</li>
+</ol>
+
+<h2>La línea de tiempo</h2>
+<div class="es-tl">
+<a href="#etiqueta"><b>1994</b><span>APROBACIÓN</span><i>El parche de estradiol entra al mercado de EE. UU.</i></a>
+<a href="#whi"><b>2002</b><span>WHI</span><i>Se detiene el brazo de estrógeno más progestina</i></a>
+<a href="#whi2"><b>2004</b><span>WHI SOLO</span><i>El brazo de estrógeno solo, 10,739 mujeres</i></a>
+<a href="#elite"><b>2016</b><span>ELITE</span><i>El momento de empezar, 643 mujeres</i></a>
+<a href="#mortalidad"><b>2017</b><span>18 AÑOS</span><i>La mortalidad de los dos ensayos juntos</i></a>
+<a href="#fda2026"><b>2026</b><span>LA ETIQUETA</span><i>La FDA quita tres frases del recuadro</i></a>
+</div>
+
+<h2>Qué es el estradiol</h2>
+<p>El estradiol no es un compuesto raro de laboratorio: es la hormona que tu propio ovario fabrica. La etiqueta aprobada lo dice con todas sus letras: el folículo ovárico secreta de 70 a 500 microgramos de estradiol al día, según la fase del ciclo menstrual, y el estradiol es el estrógeno humano principal dentro de la célula, bastante más potente que sus metabolitos, la estrona y el estriol.</p>
+<p>Después de la menopausia eso cambia. El ovario deja de producirlo y la mayor parte del estrógeno pasa a venir de otra ruta: la conversión de androstenediona, que secreta la corteza suprarrenal, en estrona en los tejidos periféricos. Por eso después de la menopausia el estrógeno que más circula es la estrona, que es una versión más débil.</p>
+<p>Y el estrógeno no trabaja solo en el aparato reproductor. Hay receptores de estrógeno en el hueso, en los vasos sanguíneos, en el cerebro y en la piel. Por eso los síntomas de la menopausia nunca son solo calorones.</p>
+
+<h2>Los estudios, uno por uno</h2>
+
+<section class="es-card" id="etiqueta">
+<div class="mono">1994 · LA ETIQUETA</div>
+<h2>Para qué está aprobado, y qué midieron para aprobarlo</h2>
+<p>El parche de estradiol tiene expediente NDA 020375 y su aprobación original es del 22 de diciembre de 1994. La etiqueta vigente lo indica para cuatro cosas: síntomas vasomotores moderados a severos por la menopausia, síntomas moderados a severos de atrofia vulvar y vaginal, hipoestrogenismo por hipogonadismo, castración o falla ovárica primaria, y prevención de la osteoporosis posmenopáusica.</p>
+<div class="es-facts"><div><b>22 dic 1994</b><span>APROBACIÓN ORIGINAL</span></div><div><b>NDA 020375</b><span>EXPEDIENTE FDA</span></div><div><b>4</b><span>INDICACIONES APROBADAS</span></div></div>
+<p>El estudio clínico que aparece en la propia etiqueta incluyó 214 mujeres de 25 a 74 años con síntomas vasomotores, en una fase de tratamiento de 11 semanas. Para entrar había que tener al menos cinco calorones moderados a severos por semana, o quince de cualquier intensidad, durante dos semanas seguidas.</p>
+<div class="es-ch"><h3>Calorones por semana: cuánto bajaron</h3>
+<div class="es-r"><div class="l">ESTRADIOL</div><div class="t"><span class="f" style="width:93%;background:#C6F24E"></span></div><div class="v">-67%</div></div>
+<div class="es-r"><div class="l">ESTRADIOL (dosis alta)</div><div class="t"><span class="f" style="width:100%;background:#C6F24E"></span></div><div class="v">-72%</div></div>
+<div class="es-r"><div class="l">PLACEBO</div><div class="t"><span class="f" style="width:25%;background:#5d6b78"></span></div><div class="v">-18.1%</div></div>
+</div>
+<p>En números absolutos: de 46 calorones por semana bajaron a 20 en un grupo, y de 52 a 16 en el otro. El placebo bajó de 53 a 46.</p>
+<p class="es-src">Fuente: etiqueta aprobada por la FDA, secciones 1, 12.1 y 14.1.</p>
+</section>
+
+<section class="es-card" id="whi">
+<div class="mono">2002 · WOMEN'S HEALTH INITIATIVE</div>
+<h2>El estudio del que salió todo el miedo</h2>
+<p>El Women's Health Initiative asignó al azar a 16,608 mujeres posmenopáusicas de 50 a 79 años con útero intacto a recibir estrógenos equinos conjugados más acetato de medroxiprogesterona, o placebo. El brazo se detuvo después de un promedio de 5.2 años porque el estadístico de cáncer de seno invasivo cruzó el límite preestablecido.</p>
+<div class="es-facts"><div><b>16,608</b><span>MUJERES</span></div><div><b>5.2 años</b><span>SEGUIMIENTO PROMEDIO</span></div><div><b>50 a 79</b><span>EDAD AL ENTRAR</span></div></div>
+<p>Esa es la frase que todo el mundo recuerda. Pero el tamaño real del riesgo casi nunca se cuenta. El propio artículo lo publicó en riesgo absoluto, por cada 10,000 mujeres por año:</p>
+<div class="es-ch"><h3>Eventos de más (o de menos) por cada 10,000 mujeres por año</h3>
+<div class="es-r"><div class="l">CÁNCER DE SENO</div><div class="t"><span class="f" style="width:100%;background:#c98c33"></span></div><div class="v">+8</div></div>
+<div class="es-r"><div class="l">EVENTO CORONARIO</div><div class="t"><span class="f" style="width:88%;background:#c98c33"></span></div><div class="v">+7</div></div>
+<div class="es-r"><div class="l">DERRAME</div><div class="t"><span class="f" style="width:100%;background:#c98c33"></span></div><div class="v">+8</div></div>
+<div class="es-r"><div class="l">EMBOLIA PULMONAR</div><div class="t"><span class="f" style="width:100%;background:#c98c33"></span></div><div class="v">+8</div></div>
+<div class="es-r"><div class="l">CÁNCER COLORRECTAL</div><div class="t"><span class="f" style="width:75%;background:#FFFFFF"></span></div><div class="v">-6</div></div>
+<div class="es-r"><div class="l">FRACTURA DE CADERA</div><div class="t"><span class="f" style="width:63%;background:#FFFFFF"></span></div><div class="v">-5</div></div>
+</div>
+<p>El riesgo relativo de cáncer de seno fue 1.26, con un intervalo de confianza de 1.00 a 1.59: el límite inferior toca exactamente el 1. La FDA, en su comunicado de noviembre de 2025, describió ese hallazgo como un aumento del riesgo de diagnóstico de cáncer de seno que no fue estadísticamente significativo. La mortalidad total en ese brazo fue 0.98, es decir, sin diferencia.</p>
+<div class="es-h"><b>El detalle que cambia la lectura:</b> la edad promedio de las mujeres del estudio era 63 años, más de una década por encima de la edad promedio de la menopausia, y la formulación que se usó ya no es la de uso común hoy.</div>
+<p class="es-src">Fuente: JAMA 2002;288:321-33.</p>
+</section>
+
+<section class="es-card" id="whi2">
+<div class="mono">2004 · EL OTRO BRAZO</div>
+<h2>Estrógeno solo: el cáncer de seno no subió</h2>
+<p>El mismo Women's Health Initiative tenía un segundo ensayo, menos citado: 10,739 mujeres de 50 a 79 años con histerectomía previa, que recibieron estrógenos equinos conjugados solos o placebo, con un seguimiento promedio de 6.8 años. Como no tenían útero, no necesitaban progestina.</p>
+<div class="es-facts"><div><b>10,739</b><span>MUJERES</span></div><div><b>6.8 años</b><span>SEGUIMIENTO PROMEDIO</span></div><div><b>0.77</b><span>RIESGO DE CÁNCER DE SENO</span></div></div>
+<p>El riesgo relativo de cáncer de seno invasivo fue 0.77, con intervalo de 0.59 a 1.01. No subió: la estimación apunta hacia abajo, aunque el intervalo todavía incluye el 1. El propio artículo lo dejó escrito así: una posible reducción del riesgo de cáncer de seno requiere más investigación.</p>
+<p>En ese brazo sí hubo más derrames, 12 de más por cada 10,000 mujeres por año, y menos fracturas de cadera. El índice global quedó en 1.01, prácticamente neutral.</p>
+<div class="es-h"><b>Por qué importa:</b> el titular de 2002 nació del brazo con progestina. Juntar los dos brazos en una sola frase, que es lo que pasó durante veinte años, no describe lo que midió el estudio.</div>
+<p class="es-src">Fuente: JAMA 2004;291:1701-12.</p>
+</section>
+
+<section class="es-card" id="mortalidad">
+<div class="mono">2017 · 18 AÑOS DESPUÉS</div>
+<h2>La mortalidad, que es la pregunta de fondo</h2>
+<p>En 2017 se publicó el seguimiento de mortalidad de los dos ensayos juntos: 27,347 mujeres, seguidas hasta el 31 de diciembre de 2014, con datos de mortalidad disponibles para más del 98%.</p>
+<div class="es-ch"><h3>Mortalidad por cualquier causa a 18 años</h3>
+<div class="es-r"><div class="l">TERAPIA HORMONAL</div><div class="t"><span class="f" style="width:98%;background:#FFFFFF"></span></div><div class="v">27.1%</div></div>
+<div class="es-r"><div class="l">PLACEBO</div><div class="t"><span class="f" style="width:100%;background:#5d6b78"></span></div><div class="v">27.6%</div></div>
+</div>
+<p>El riesgo relativo fue 0.99, con intervalo de 0.94 a 1.03. La mortalidad cardiovascular quedó en 1.00 y la mortalidad por cáncer en 1.03. Dicho simple: a 18 años no se vio diferencia en morir, ni en total, ni por corazón, ni por cáncer.</p>
+<p class="es-src">Fuente: JAMA 2017;318:927-38.</p>
+</section>
+
+<section class="es-card" id="bmj">
+<div class="mono">2019 · PARCHE O PASTILLA</div>
+<h2>La vía de administración sí cambia el riesgo de trombosis</h2>
+<p>Es la pregunta que más llega a los comentarios. El estudio más grande que la ha medido se publicó en el British Medical Journal en 2019: 80,396 mujeres de 40 a 79 años con un diagnóstico de trombosis venosa entre 1998 y 2017, comparadas con 391,494 controles.</p>
+<div class="es-ch"><h3>Riesgo de trombosis venosa frente a no usar nada</h3>
+<div class="es-r"><div class="l">ORAL COMBINADA</div><div class="t"><span class="f" style="width:100%;background:#c04452"></span></div><div class="v">1.73</div></div>
+<div class="es-r"><div class="l">ORAL, TODAS</div><div class="t"><span class="f" style="width:91%;background:#c04452"></span></div><div class="v">1.58</div></div>
+<div class="es-r"><div class="l">ORAL SOLO ESTRÓGENO</div><div class="t"><span class="f" style="width:81%;background:#c04452"></span></div><div class="v">1.40</div></div>
+<div class="es-r"><div class="l">TRANSDÉRMICA</div><div class="t"><span class="f" style="width:54%;background:#C6F24E"></span></div><div class="v">0.93</div></div>
+</div>
+<p>La vía oral se asoció a 58% más riesgo de trombosis venosa. Las presentaciones transdérmicas, parche y gel, no se asociaron a más riesgo: 0.93, con intervalo de 0.87 a 1.01. Dentro de las orales, el estradiol tuvo menos riesgo que los estrógenos equinos conjugados, y la combinación de estrógenos equinos con medroxiprogesterona fue la de más riesgo de todas, 2.10.</p>
+<div class="es-h"><b>Ojo con esto:</b> es un estudio observacional, no un ensayo aleatorizado. No existe un ensayo que compare parche contra pastilla en eventos duros. Lo que sí tiene es un tamaño enorme y resultados consistentes entre dos bases de datos distintas.</div>
+<p class="es-src">Fuente: BMJ 2019;364:k4810.</p>
+</section>
+
+<section class="es-card" id="elite">
+<div class="mono">2016 · ELITE</div>
+<h2>El momento de empezar sí pesa</h2>
+<p>ELITE fue diseñado justo para probar eso: si el efecto de la terapia hormonal sobre las arterias depende de cuándo se empieza. Incluyó 643 mujeres posmenopáusicas sanas, separadas en dos grupos según el tiempo desde la menopausia, y las asignó al azar a estradiol oral o placebo. La mediana de seguimiento fue de 5 años y lo que midieron cada 6 meses fue el grosor de la pared de la carótida.</p>
+<div class="es-ch"><h3>Crecimiento del grosor de la carótida, en milímetros por año</h3>
+<div class="es-r"><div class="l">&lt;6 AÑOS: ESTRADIOL</div><div class="t"><span class="f" style="width:44%;background:#C6F24E"></span></div><div class="v">0.0044</div></div>
+<div class="es-r"><div class="l">&lt;6 AÑOS: PLACEBO</div><div class="t"><span class="f" style="width:78%;background:#5d6b78"></span></div><div class="v">0.0078</div></div>
+<div class="es-r"><div class="l">10+ AÑOS: ESTRADIOL</div><div class="t"><span class="f" style="width:100%;background:#5d6b78"></span></div><div class="v">0.0100</div></div>
+<div class="es-r"><div class="l">10+ AÑOS: PLACEBO</div><div class="t"><span class="f" style="width:88%;background:#5d6b78"></span></div><div class="v">0.0088</div></div>
+</div>
+<p>En las mujeres que empezaron con menos de 6 años de menopausia, la carótida engrosó menos con estradiol que con placebo, con una p de 0.008. En las que empezaron con 10 años o más, no hubo diferencia, con una p de 0.29. La interacción entre los dos grupos dio una p de 0.007, que es lo que sostiene la hipótesis del momento.</p>
+<div class="es-h"><b>La parte honesta:</b> las medidas de aterosclerosis coronaria por tomografía no mostraron diferencia en ninguno de los dos grupos. El grosor de la carótida es un marcador, no un infarto evitado.</div>
+<p class="es-src">Fuente: New England Journal of Medicine 2016;374:1221-31 · NCT00114517.</p>
+</section>
+
+<section class="es-card" id="fda2026">
+<div class="mono">2026 · LO QUE CAMBIÓ</div>
+<h2>La FDA quitó tres frases del recuadro de advertencia</h2>
+<p>El 10 de noviembre de 2025, tras una revisión de la literatura, un panel de expertos en julio y un periodo de comentarios públicos, la FDA anunció que iniciaba la remoción de las advertencias de recuadro en los productos de terapia hormonal para la menopausia. El 12 de febrero de 2026 aprobó los primeros seis cambios de etiqueta, uno por cada una de las cuatro categorías de terapia hormonal.</p>
+<div class="es-facts"><div><b>12 feb 2026</b><span>PRIMEROS SEIS PRODUCTOS</span></div><div><b>29</b><span>COMPAÑÍAS CON CAMBIOS ENVIADOS</span></div><div><b>3</b><span>FRASES RETIRADAS DEL RECUADRO</span></div></div>
+<p>Lo que se quitó del recuadro: las frases de riesgo de enfermedad cardiovascular, cáncer de seno y demencia probable.</p>
+<div class="es-h"><b>Lo que no se quitó:</b> la advertencia de cáncer de endometrio para los productos sistémicos de estrógeno solo. Ese riesgo existe en la mujer con útero que usa estrógeno sin un progestágeno, y agregar un progestágeno es justamente lo que reduce la hiperplasia endometrial. Esa parte sigue en la etiqueta.</div>
+<p>En el mismo comunicado la FDA dejó dicho cuál va a ser su recomendación de etiqueta: empezar la terapia hormonal sistémica dentro de los 10 años del inicio de la menopausia o antes de los 60 años.</p>
+<p class="es-src">Fuentes: comunicados de la FDA del 10 de noviembre de 2025 y del 12 de febrero de 2026.</p>
+</section>
+
+<h2 id="honesta">La parte honesta</h2>
+<ol class="guide">
+<li><b>El exceso de cáncer de seno con estrógeno más progestina existió.</b> Fueron 8 casos más por cada 10,000 mujeres por año. Es un número pequeño en términos absolutos, pero no es cero, y quien te diga que el WHI no encontró nada tampoco te está contando el estudio.</li>
+<li><b>La advertencia de endometrio se queda.</b> Con útero, el estrógeno sistémico solo no es una opción sin progestágeno.</li>
+<li><b>Parche contra pastilla viene de estudios observacionales.</b> El tamaño es enorme y el resultado es consistente, pero no es un ensayo aleatorizado.</li>
+<li><b>ELITE midió el grosor de la carótida, no infartos.</b> Y en tomografía coronaria no vio diferencia en ninguno de los dos grupos.</li>
+<li><b>La etiqueta no fija la vía ni el tiempo de uso.</b> Eso se decide con el médico que receta, con laboratorios en la mano y con tu historia personal encima de la mesa.</li>
+</ol>
+
+<h2 id="fuentes">Fuentes originales (en inglés)</h2>
+<ol class="guide">
+<li><a href="https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&amp;ApplNo=020375" target="_blank" rel="noopener">Drugs@FDA: parche de estradiol, NDA 020375, aprobación original 22 dic 1994, con la etiqueta vigente</a></li>
+<li><a href="https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products" target="_blank" rel="noopener">FDA: cambios de etiqueta aprobados en seis productos de terapia hormonal, 12 de febrero de 2026</a></li>
+<li><a href="https://www.fda.gov/news-events/press-announcements/hhs-advances-womens-health-removes-misleading-fda-warnings-hormone-replacement-therapy" target="_blank" rel="noopener">HHS y FDA: inicio de la remoción de las advertencias de recuadro, 10 de noviembre de 2025</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/12117397/" target="_blank" rel="noopener">WHI, estrógeno más progestina: JAMA 2002;288:321-33</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/15082697/" target="_blank" rel="noopener">WHI, estrógeno solo: JAMA 2004;291:1701-12</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/28898378/" target="_blank" rel="noopener">WHI, mortalidad a 18 años: JAMA 2017;318:927-38</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/27028912/" target="_blank" rel="noopener">ELITE: New England Journal of Medicine 2016;374:1221-31</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/30626577/" target="_blank" rel="noopener">Trombosis venosa y vía de administración: BMJ 2019;364:k4810</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/25069991/" target="_blank" rel="noopener">KEEPS: Annals of Internal Medicine 2014;161:249-60</a></li>
+</ol>
+<p class="lead" style="font-size:18px">Información verificada contra la etiqueta aprobada y los estudios originales. No es indicación médica. La vía, la dosis y el tiempo de uso se hablan con tu médico, con laboratorios en mano.</p>
+</article>17:[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$21"}}],["$","div",null,{"className":"legacy s-estudios","dangerouslySetInnerHTML":{"__html":"$22"}}],"$L23","$L24","$L25","$L26","$L27"]
+28:I[22020,["$2","$3","$a"],"default"]
+29:I[92824,["$2","$3","$a"],"default"]
+2a:I[96199,["$2","$3","$a"],"default"]
+2b:I[43400,["$2","$3","$a"],"default"]
+23:["$","$L28",null,{"scripts":[],"course":false}]
+24:["$","div",null,{"className":"wrap max-w-[860px] pb-4","children":["$","div",null,{"className":"flex flex-wrap items-center gap-2 border-t border-line pt-6","children":[["$","span",null,{"className":"kicker mr-1","children":"Más sobre"}],[["$","$Lb","estradiol-y-menopausia",{"href":"/peptidos/estradiol-y-menopausia/","className":"chip","children":"Estradiol y menopausia"}]]]}]}]
+25:["$","section",null,{"className":"sec-tight","children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"flex items-end justify-between gap-4","children":[["$","h2",null,{"className":"font-display text-[clamp(26px,3.4vw,38px)] font-bold leading-[1.05] tracking-[-0.03em]","children":"Videos sobre este tema"}],["$","$Lb",null,{"href":"/videos/","className":"btn btn-ghost btn-sm flex-none","children":["Todos",["$","svg",null,{"width":16,"height":16,"viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","focusable":"false","className":"$undefined","style":{"flex":"none"},"children":[["$","path","0",{"d":"M18.5 12L4.99997 12","stroke":"currentColor","strokeLinecap":"round","strokeLinejoin":"round","strokeWidth":"1.5"}],["$","path","1",{"d":"M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6","stroke":"currentColor","strokeLinecap":"round","strokeLinejoin":"round","strokeWidth":"1.5"}]]}]]}]]}],["$","div",null,{"className":"rail rail-5 mt-7 auto-cols-[62%] xs:auto-cols-[46%] sm:auto-cols-[31%]","children":[["$","$L29","Dg3FRJZB6bZ",{"video":{"id":"Dg3FRJZB6bZ","url":"https://www.instagram.com/reel/Dg3FRJZB6bZ/","date":"2026-12-12","dateLabel":"12 dic 2026","fmt":"reel","serie":"Explicación","cat":"hormonas","title":"Estradiol y menopausia: lo que cambió en 2026","summary":"La FDA aprobó quitar ciertas frases de riesgo del recuadro de advertencia.","temas":["estradiol-y-menopausia","regulacion-y-fda"],"likes":177,"page":"/estudios/estradiol/","pageTitle":"Estradiol: qué dice la etiqueta, qué dicen los estudios y qué cambió en 2026"}}]]}]]}]}]
+26:["$","section",null,{"className":"sec hairline relative isolate overflow-hidden","children":[["$","div",null,{"aria-hidden":"true","className":"absolute inset-0 -z-10","children":[["$","div",null,{"className":"grid-dots absolute inset-0"}],["$","div",null,{"className":"glow-lime absolute left-1/2 top-[18%] h-[520px] w-[900px] -translate-x-1/2"}]]}],["$","$L2a",null,{"className":"wrap flex flex-col items-center text-center","children":[["$","p",null,{"className":"tag tag-lime","children":[["$","span",null,{"className":"dot-live"}],"Curso básico · Pronto"]}],["$","h2",null,{"className":"h-display mt-6 max-w-[16ch] text-[clamp(38px,6vw,76px)]","children":"¿Quieres entenderlo todo en orden?"}],["$","p",null,{"className":"lead mt-5 max-w-[50ch]","children":"Cada explicación contesta una duda. El curso básico lo ordena de principio a fin. Deja tu email y te aviso el día que abra."}],["$","$L2b",null,{"origen":"estudios-final","className":"mt-9 w-full max-w-[540px] text-left"}]]}]]}]
+27:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Estradiol: qué dice la etiqueta, qué dicen los estudios y qué cambió en 2026\",\"description\":\"El estradiol y la terapia hormonal de la menopausia explicados en español: para qué está aprobado, qué midió el estudio de la etiqueta, qué cambió la FDA el 12 de febrero de 2026, qué encontró de verdad el Women's Health Initiative, parche o pastilla y el momento de empezar. Con gráficas y las fuentes originales.\",\"inLanguage\":\"es\",\"datePublished\":\"2026-12-12\",\"mainEntityOfPage\":\"https://desdeellab.com/estudios/estradiol/\",\"author\":{\"@id\":\"https://desdeellab.com/#autor\"},\"publisher\":{\"@id\":\"https://desdeellab.com/#autor\"}}"}}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#070808"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+2c:I[27201,["$2","$3"],"IconMark"]
+1a:null
+20:[["$","title","0",{"children":"Estradiol: qué dicen la etiqueta y los estudios | Desde El Lab"}],["$","meta","1",{"name":"description","content":"El estradiol y la terapia hormonal de la menopausia explicados en español: para qué está aprobado, qué midió el estudio de la etiqueta, qué cambió la FDA el 12 de febrero de 2026, qué encontró de verdad el Women's Health Initiative, parche o pastilla y el momento de empezar. Con gráficas y las fuentes originales."}],["$","meta","2",{"name":"application-name","content":"Desde El Lab"}],["$","meta","3",{"name":"author","content":"Luis Despiau"}],["$","link","4",{"rel":"canonical","href":"https://desdeellab.com/estudios/estradiol/"}],["$","meta","5",{"name":"format-detection","content":"telephone=no"}],["$","meta","6",{"property":"og:title","content":"Estradiol: qué dicen la etiqueta y los estudios"}],["$","meta","7",{"property":"og:description","content":"El estradiol y la terapia hormonal de la menopausia explicados en español: para qué está aprobado, qué midió el estudio de la etiqueta, qué cambió la FDA el 12 de febrero de 2026, qué encontró de verdad el Women's Health Initiative, parche o pastilla y el momento de empezar. Con gráficas y las fuentes originales."}],["$","meta","8",{"property":"og:url","content":"https://desdeellab.com/estudios/estradiol/"}],["$","meta","9",{"property":"og:image","content":"https://desdeellab.com/og.jpg"}],["$","meta","10",{"property":"og:type","content":"article"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Estradiol: qué dicen la etiqueta y los estudios"}],["$","meta","13",{"name":"twitter:description","content":"El estradiol y la terapia hormonal de la menopausia explicados en español: para qué está aprobado, qué midió el estudio de la etiqueta, qué cambió la FDA el 12 de febrero de 2026, qué encontró de verdad el Women's Health Initiative, parche o pastilla y el momento de empezar. Con gráficas y las fuentes originales."}],["$","meta","14",{"name":"twitter:image","content":"https://desdeellab.com/og.jpg"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.0r1icfypypk3m.svg","sizes":"any","type":"image/svg+xml"}],["$","link","16",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3awgogowla3dt.png","sizes":"180x180","type":"image/png"}],["$","$L2c","17",{}]]
