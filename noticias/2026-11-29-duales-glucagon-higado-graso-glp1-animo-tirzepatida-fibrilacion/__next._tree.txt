@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/13fo-3i-jbcym.css","style"]
+:HL["/_next/static/chunks/2n7e4rdnslvjz.css","style"]
 :HL["/_next/static/media/bricolage-s.p.41bwhsf8omeeq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/geist-s.p.286tu13572po_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/logo/mol-s.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"noticias/2026-11-29-duales-glucagon-higado-graso-glp1-animo-tirzepatida-fibrilacion","s":["cursos","estudios","fuentes","herramientas","moleculas","noticias","peptidos","protocolos","recursos","videos"]},"h":131136,"c":"$Q2"}]]
-0:{"b":"pXezmq8E_7lSvitp0kog9","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"jpzJ2rSVPf1cIgjVRfDSY","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
