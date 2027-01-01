@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import FinalCTA from '@/components/FinalCTA';
-import Frecuencia from '@/components/Frecuencia';
 import Icon from '@/components/Icon';
 import Reveal from '@/components/Reveal';
 import SectionHead from '@/components/SectionHead';
@@ -78,14 +77,13 @@ export default function Page() {
                     <span className="mb-1.5 ml-2 font-sans text-[18px] font-medium tracking-normal text-soft">{p.unit}</span>
                   </span>
                 )}
-                <span className="mt-5 flex items-center justify-between gap-3 border-t border-line pt-4">
-                  <span className="text-[15px] text-soft">{FREC[p.kind]}</span>
-                  <Frecuencia kind={p.kind} />
-                </span>
-                <span className="mt-auto flex items-center gap-2 pt-5 text-[15.5px] font-semibold text-lime">
-                  Ver el protocolo
-                  <span className="transition-transform group-hover:translate-x-1">
-                    <Icon icon={I.arrowRight} size={18} />
+                <span className="mt-auto flex items-center justify-between gap-3 pt-5">
+                  <span className="text-[15.5px] text-soft">{FREC[p.kind]}</span>
+                  <span className="flex items-center gap-2 text-[15.5px] font-semibold text-lime">
+                    Ver
+                    <span className="transition-transform group-hover:translate-x-1">
+                      <Icon icon={I.arrowRight} size={18} />
+                    </span>
                   </span>
                 </span>
               </Link>

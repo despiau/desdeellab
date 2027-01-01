@@ -5,18 +5,6 @@ import { SEMANAS } from '@/lib/protocolos';
 
 const num = (n: number) => n.toLocaleString('en-US', { maximumFractionDigits: 2 });
 
-/** Una pluma de una sola dosis, dibujada. */
-function Pluma({ on = true }: { on?: boolean }) {
-  return (
-    <svg viewBox="0 0 12 34" aria-hidden="true" className={`h-[30px] w-[11px] flex-none ${on ? 'text-lime' : 'text-white/25'}`}>
-      <rect x="2" y="1" width="8" height="9" rx="2.4" fill="currentColor" opacity=".45" />
-      <rect x="1" y="10.6" width="10" height="17.4" rx="2.2" fill="currentColor" />
-      <rect x="3.6" y="14" width="4.8" height="8" rx="1.4" fill="#051520" opacity=".55" />
-      <path d="M3.4 28.6h5.2l-1 3.4H4.4z" fill="currentColor" opacity=".7" />
-    </svg>
-  );
-}
-
 /**
  * La escalera de la etiqueta: se elige hasta qué dosis va a subir la persona y se ve en qué semana llega,
  * por dónde pasa y cuántas plumas usa. Cada escalón dura 4 semanas como mínimo.
@@ -72,12 +60,10 @@ export default function Escalera({ ladder, targets, best, unit, each = false }: 
                     {each && <span className="ml-2 font-sans text-[14.5px] font-normal tracking-normal text-mute">de cada una</span>}
                   </p>
                 </div>
-                <div className="flex flex-none items-center gap-1.5">
-                  {[0, 1, 2, 3].map(k => (
-                    <Pluma key={k} />
-                  ))}
-                  <span className="sr-only">{last ? '4 plumas cada 4 semanas' : '4 plumas'}</span>
-                </div>
+                <p className="flex-none text-right text-[16px] font-semibold leading-tight text-ink">
+                  4 plumas
+                  {last && <span className="mt-0.5 block text-[14px] font-normal text-mute max-[419px]:hidden">cada 4 semanas</span>}
+                </p>
               </div>
               <div aria-hidden="true" className="mt-3 h-1.5 overflow-hidden rounded-full bg-white/[0.08]">
                 <div className="h-full rounded-full bg-lime transition-[width] duration-500" style={{ width: `${Math.max(5, (d / max) * 100)}%` }} />

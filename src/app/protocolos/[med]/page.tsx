@@ -3,7 +3,6 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Escalera from '@/components/Escalera';
 import FinalCTA from '@/components/FinalCTA';
-import Frecuencia from '@/components/Frecuencia';
 import Icon from '@/components/Icon';
 import VideoCard from '@/components/VideoCard';
 import * as I from '@/lib/icons';
@@ -76,10 +75,7 @@ export default async function Page({ params }: Props) {
           <span className="tag tag-lime">Aprobada por la FDA</span>
           <span className="tag">{`${p.brand} · ${p.maker}`}</span>
           <span className="tag">Con receta</span>
-          <span className="tag">
-            {FREC[p.kind]}
-            <Frecuencia kind={p.kind} />
-          </span>
+          <span className="tag">{FREC[p.kind]}</span>
         </div>
 
         <div className="mt-9 grid items-start gap-4 lg:grid-cols-[1.25fr_0.75fr]">
