@@ -5,7 +5,7 @@ import Reveal from '@/components/Reveal';
 import WaitlistForm from '@/components/WaitlistForm';
 import CourseSession from '@/components/CourseSession';
 import CourseCTA from '@/components/CourseCTA';
-import CourseLoop from '@/components/CourseLoop';
+import LoopVideo from '@/components/LoopVideo';
 import ModuleGrid from '@/components/ModuleGrid';
 import StickyCTA from '@/components/StickyCTA';
 import { WaitlistButton } from '@/components/Bits';
@@ -121,7 +121,7 @@ export default function CoursePage() {
             <div aria-hidden="true" className="pool absolute inset-[-14%]" />
             <figure className="relative">
               <div className="overflow-hidden rounded-[22px] border border-line-2 bg-panel shadow-[0_40px_90px_-30px_rgb(0_0_0/0.9)] sm:rounded-[28px]">
-                <CourseLoop className="block aspect-video w-full object-cover" />
+                <LoopVideo src="/img/curso/clases.mp4" poster="/img/curso/clases.webp" width={960} height={540} label="Momentos de las lecciones del curso" className="block aspect-video w-full object-cover" />
               </div>
               <figcaption className="mt-3 text-center text-[13.5px] text-mute">Momentos de las lecciones que ya están abiertas.</figcaption>
             </figure>

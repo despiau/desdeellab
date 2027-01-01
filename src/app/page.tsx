@@ -7,6 +7,7 @@ import VideoCard from '@/components/VideoCard';
 import WaitlistForm from '@/components/WaitlistForm';
 import HeroReels from '@/components/HeroReels';
 import FinalCTA from '@/components/FinalCTA';
+import LoopVideo from '@/components/LoopVideo';
 import { SearchTrigger } from '@/components/Bits';
 import HeroThreads from '@/components/HeroThreads';
 import HeroMolecule from '@/components/HeroMolecule';
@@ -227,6 +228,48 @@ export default function Home() {
                 </Link>
               ))}
             </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* ───────── El libro ───────── */}
+      <section id="libro" className="sec hairline relative isolate scroll-mt-16 overflow-hidden">
+        <div aria-hidden="true" className="pool absolute -left-48 top-0 -z-10 h-[620px] w-[820px]" />
+        <div className="wrap grid gap-x-14 gap-y-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
+          <Reveal className="mx-auto w-full max-w-[520px]">
+            <LoopVideo
+              src="/img/libro/libro.mp4"
+              poster="/img/libro/libro.webp"
+              width={720}
+              height={840}
+              label="El libro Péptidos, desde el lab, con una cadena de aminoácidos que gira alrededor"
+              className="book-loop block aspect-[6/7] w-full"
+            />
+          </Reveal>
+          <Reveal delay={80}>
+            <p className="tag tag-lime">
+              <span className="dot-live" />
+              El libro · Pronto
+            </p>
+            <h2 className="h-section mt-5">
+              Péptidos, <span className="text-lime">desde el lab.</span>
+            </h2>
+            <p className="lead mt-4 max-w-[52ch]">
+              Más de 300 páginas en español, para tenerlas a mano cuando te surja la duda. Cada cifra con su fuente.
+            </p>
+            <ul className="mt-8 grid gap-x-8 gap-y-3.5 sm:grid-cols-2">
+              {[
+                'Qué es un péptido, cómo se fabrica y cómo se estudia',
+                'Qué aprobó la FDA y qué sigue en investigación',
+                'Qué hablar con tu médico y qué análisis pedirle',
+                '48 compuestos, con sus estudios y contraindicaciones',
+              ].map(t => (
+                <li key={t} className="border-t border-line pt-3.5 text-[16px] font-medium leading-snug text-ink">
+                  {t}
+                </li>
+              ))}
+            </ul>
+            <WaitlistForm origen="inicio-libro" cta="Avísame cuando salga" done="Listo. Te aviso por email cuando salga." className="mt-9 max-w-[540px]" />
           </Reveal>
         </div>
       </section>

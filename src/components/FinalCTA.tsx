@@ -5,7 +5,7 @@ import WaitlistForm from './WaitlistForm';
 export default function FinalCTA({
   origen,
   title = 'Sé de los primeros en entrar.',
-  lead = 'Un email el día que abra el curso, y nada más. Mientras tanto, los videos y las explicaciones están aquí.',
+  lead = 'Un email el día que abra el curso y otro cuando salga el libro. Mientras tanto, los videos y las explicaciones están aquí.',
 }: {
   origen: string;
   title?: string;

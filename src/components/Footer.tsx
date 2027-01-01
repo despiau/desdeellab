@@ -20,6 +20,7 @@ const COLS: { title: string; links: { href: string; label: string }[] }[] = [
     links: [
       { href: '/cursos/', label: 'Curso básico de péptidos' },
       { href: '/cursos/basico/', label: 'Lecciones del preview' },
+      { href: '/#libro', label: 'El libro, pronto' },
       { href: '/cursos/cuenta/', label: 'Mi cuenta' },
     ],
   },

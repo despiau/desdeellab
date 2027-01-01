@@ -9,13 +9,14 @@ import { hasJoined, joinWaitlist, validEmail } from '@/lib/waitlist';
 type State = 'idle' | 'sending' | 'done' | 'joined';
 
 /**
- * El único formulario de conversión del sitio: un email para avisar cuando abra el curso.
+ * El único formulario de conversión del sitio: un email para avisar cuando abra el curso y cuando salga el libro.
  * `origen` queda guardado junto al email, para saber qué parte de la página convierte.
  */
 export default function WaitlistForm({
   origen,
   cta = 'Avísame cuando abra',
-  note = 'Solo avisos del curso. Te das de baja cuando quieras.',
+  note = 'Solo avisos del curso y del libro. Te das de baja cuando quieras.',
+  done = 'Listo. Te aviso por email cuando abra.',
   autoFocus = false,
   onDone,
   className = '',
@@ -23,6 +24,7 @@ export default function WaitlistForm({
   origen: string;
   cta?: string;
   note?: string | null;
+  done?: string;
   autoFocus?: boolean;
   onDone?: () => void;
   className?: string;
@@ -71,10 +73,10 @@ export default function WaitlistForm({
         </span>
         <div>
           <p className="font-display text-[19px] font-bold leading-tight tracking-[-0.02em]">
-            {state === 'done' ? 'Listo. Te aviso por email cuando abra.' : 'Ya estás en la lista.'}
+            {state === 'done' ? done : 'Ya estás en la lista.'}
           </p>
           <p className="mt-1 text-[15px] text-soft">
-            {state === 'done' ? 'Mientras tanto, ' : 'Te escribo cuando abra el curso. Mientras tanto, '}
+            {state === 'done' ? 'Mientras tanto, ' : 'Te escribo cuando abra el curso y cuando salga el libro. Mientras tanto, '}
             <Link href="/cursos/basico/intro/" className="link-u text-ink">
               mira el preview del curso
             </Link>

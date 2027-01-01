@@ -156,6 +156,14 @@
   .no-scrollbar { scrollbar-width: none; }
   .no-scrollbar::-webkit-scrollbar { display: none; }
 
+  /* El video del libro se funde con el negro de la página */
+  .book-loop {
+    object-fit: cover;
+    --x: linear-gradient(to right, transparent, #000 11%, #000 89%, transparent);
+    --y: linear-gradient(to bottom, transparent, #000 13%, #000 84%, transparent);
+    -webkit-mask-image: var(--x), var(--y); -webkit-mask-composite: source-in;
+    mask-image: var(--x), var(--y); mask-composite: intersect;
+  }
   .sec { padding-block: clamp(64px, 9vw, 120px); }
   .sec-tight { padding-block: clamp(44px, 6vw, 80px); }
   .hairline { border-top: 1px solid var(--color-line); }

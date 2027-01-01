@@ -265,7 +265,7 @@ for p in legacy:
     search.append({'t': p['h1'], 'u': p['path'], 'k': p['kind'], 'x': fold(p['h1'] + ' ' + p['desc'] + ' ' + ' '.join(p['temas']))})
 for t in temas_list:
     search.append({'t': t['name'], 'u': '/peptidos/' + t['slug'] + '/', 'k': 'Tema', 'x': fold(t['name'])})
-for t, u, k in [('Curso básico de péptidos', '/cursos/', 'Curso'), ('Todos los videos', '/videos/', 'Sección'), ('Péptidos por tema', '/peptidos/', 'Sección'),
+for t, u, k in [('Curso básico de péptidos', '/cursos/', 'Curso'), ('El libro: Péptidos, desde el lab', '/#libro', 'Sección'), ('Todos los videos', '/videos/', 'Sección'), ('Péptidos por tema', '/peptidos/', 'Sección'),
                 ('Explicaciones escritas', '/estudios/', 'Sección'), ('Noticias', '/noticias/', 'Sección'), ('Fuentes de cada video', '/fuentes/', 'Sección'),
                 ('Herramientas', '/herramientas/', 'Sección')]:
     search.append({'t': t, 'u': u, 'k': k, 'x': fold(t)})
