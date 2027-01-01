@@ -23,10 +23,17 @@ def serve():
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     return srv
 
-def route(pg, posts=None):
+# Cuenta simulada: reemplaza la librería de Supabase para ver el curso como lo ve alguien con sesión. No toca la base de datos real.
+SESION = """window.supabase={createClient:function(){var ses={user:{id:'demo',email:'tunombre@email.com'},access_token:'x'};
+return {auth:{getSession:function(){return Promise.resolve({data:{session:ses}});},onAuthStateChange:function(){return {data:{subscription:{unsubscribe:function(){}}}};},signOut:function(){return Promise.resolve({});}},
+storage:{from:function(){return {createSignedUrl:function(p){return Promise.resolve({data:{signedUrl:'/__video/'+p}});}};}}};}};"""
+
+def route(pg, posts=None, ses=False):
     def h(r):
         u = r.request.url
+        if '/__video/' in u: return r.abort()
         if '127.0.0.1' in u: return r.continue_()
+        if ses and 'supabase-js' in u: return r.fulfill(status=200, content_type='application/javascript', body=SESION)
         if 'supabase.co/rest/v1/avisos_curso' in u:
             if posts is not None: posts.append(r.request.post_data)
             return r.fulfill(status=201, body='')

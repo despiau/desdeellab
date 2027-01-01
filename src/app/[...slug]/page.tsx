@@ -12,8 +12,9 @@ import { SITE } from '@/lib/site';
 
 export const dynamicParams = false;
 
+// El curso básico y sus lecciones tienen su propia plantilla (app/cursos/basico).
 export function generateStaticParams() {
-  return legacy.map(p => ({ slug: p.path.split('/').filter(Boolean) }));
+  return legacy.filter(p => !p.path.startsWith('/cursos/basico/')).map(p => ({ slug: p.path.split('/').filter(Boolean) }));
 }
 
 type Props = { params: Promise<{ slug: string[] }> };

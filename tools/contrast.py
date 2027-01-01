@@ -8,9 +8,11 @@ Uso: python3 tools/contrast.py [/ruta/ ...]      Falla si algún texto normal ba
 import io, os, sys, threading, functools, http.server
 from PIL import Image
 from playwright.sync_api import sync_playwright
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from snap import route
 
 WEB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = sys.argv[1:] or ['/', '/cursos/', '/videos/', '/peptidos/', '/peptidos/retatrutida/', '/cursos/basico/introduccion/', '/cursos/basico/1-1/', '/cursos/basico/1-2/',
+PAGES = sys.argv[1:] or ['/', '/cursos/', '/videos/', '/peptidos/', '/peptidos/retatrutida/', '/cursos/basico/', '/cursos/basico/intro/', '/cursos/basico/1-1/', '/cursos/basico/1-2/',
                          '/cursos/basico/1-3/', '/cursos/basico/1-4/', '/estudios/panel-hormonal/', '/estudios/', '/noticias/', '/fuentes/', '/fuentes/vias/', '/fuentes/reta1/',
                          '/herramientas/', '/herramientas/reconstitucion/', '/comparativas/reta-vs-tirzepatida-vs-semaglutida/', '/guias/unidades-y-miligramos/', '/404.html']
 
@@ -53,9 +55,11 @@ with sync_playwright() as p:
         ctx = b.new_context(viewport={'width': width, 'height': height}, reduced_motion='reduce')
         ctx.add_cookies([{'name': 'del_pop', 'value': 'x', 'url': BASE}])
         pg = ctx.new_page(); cache = {}
+        route(pg, ses=True)   # las lecciones se miden como las ve alguien con cuenta
         for path in PAGES:
             pg.goto(BASE + path, wait_until='load'); pg.wait_for_timeout(500)
-            pg.evaluate("document.querySelectorAll('details').forEach(d => d.open = true)")
+            pg.evaluate("document.querySelectorAll('details').forEach(d => d.open = true); document.querySelectorAll('[role=tabpanel]').forEach(d => d.hidden = false)")
+            pg.wait_for_timeout(400)
             total = pg.evaluate('document.documentElement.scrollHeight'); y = 0
             while y < min(total, 14000):
                 pg.evaluate(f'window.scrollTo(0,{y})'); pg.wait_for_timeout(160)

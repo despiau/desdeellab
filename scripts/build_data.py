@@ -282,6 +282,10 @@ json.dump({v['id']: v['caption'] for v in videos if v.get('caption')}, open(os.p
 json.dump(temas_list, open(os.path.join(OUT, 'temas.json'), 'w'), ensure_ascii=False)
 json.dump([{'slug': s, 'name': n, 'desc': d, 'img': i} for s, n, d, i in CATS], open(os.path.join(OUT, 'cats.json'), 'w'), ensure_ascii=False)
 json.dump(legacy, open(os.path.join(OUT, 'legacy.json'), 'w'), ensure_ascii=False)
+from lecciones import lecciones
+les = lecciones(legacy)
+json.dump(les, open(os.path.join(OUT, 'lecciones.json'), 'w'), ensure_ascii=False)
+print('lecciones:', len(les), '| preguntas:', sum(len(l['quiz']) for l in les))
 json.dump(search, open(os.path.join(OUT, 'search.json'), 'w'), ensure_ascii=False)
 print('temas:', len(temas_list), '| buscador:', len(search), '| con pagina:', sum(1 for v in videos if v['page']))
 from collections import Counter

@@ -9,12 +9,14 @@ Se sirve desde GitHub Pages: la rama `main` del repositorio `despiau/desdeellab`
 | Ruta | Qué es |
 |---|---|
 | `/` | Portada: una sola acción (dejar el email para el curso), buscador y puertas por tema |
-| `/cursos/` | Landing del curso básico (anunciado como "Pronto"; sin precio) |
+| `/cursos/` | Página que presenta el curso básico ("Pronto", sin precio). Botón principal: crear la cuenta y ver el preview |
+| `/cursos/basico/` | El curso por dentro: los seis módulos en la primera pantalla y debajo todos los videos |
+| `/cursos/basico/<lección>/` | Video, lista de todos los módulos y videos, y pestañas: Datos, Preguntas (una a la vez), Apuntes y Texto |
 | `/videos/` | Biblioteca con todos los videos de Instagram: buscador, categorías, temas y filtros. El estado vive en la URL |
 | `/peptidos/` y `/peptidos/<tema>/` | Índice y página de cada péptido o tema, con sus videos y lo que hay escrito |
 | `/protocolos/` y `/protocolos/<slug>/` | La dosis de etiqueta de los péptidos aprobados por la FDA, con su escalera interactiva. Los no aprobados salen con el punto en que están sus estudios |
 | `/estudios/`, `/noticias/`, `/fuentes/`, `/herramientas/` | Índices |
-| resto | Las páginas que ya existían (estudios, fuentes, noticias, guías, lecciones). Conservan su dirección |
+| resto | Las páginas que ya existían (estudios, fuentes, noticias, guías). Conservan su dirección |
 
 ## Datos
 
@@ -71,6 +73,16 @@ tools/deploy.sh "mensaje"  # corre check.py y e2e.py, y publica solo si pasan
   sube 4 px y se ve torcido. `tools/e2e.py` lo mide en 14 anchos.
 - `tools/og.py` hace las imágenes para compartir y el icono de iPhone; `src/app/icon.svg` es el icono de la pestaña.
 
+## Lecciones del curso
+
+El contenido de cada lección sigue en `legacy/cursos/basico/<lección>/index.html`. `scripts/lecciones.py` (lo llama
+`build_data.py`) lo parte en piezas (`src/data/lecciones.json`) y se detiene si falta alguna. Para abrir una lección nueva:
+su HTML en `legacy/`, su ficha en `COURSE.preview` (`src/lib/cats.ts`), su nombre en `ORDEN` (`scripts/lecciones.py`) y el
+video en el bucket privado `curso` de Supabase. Las ilustraciones de los módulos son `public/img/curso/m1` a `m6.webp` y el
+video en bucle de la portada del curso, `public/img/curso/clases.mp4` (momentos de las lecciones, sin sonido).
+
+Para ver el curso como alguien con cuenta sin tocar la base de datos: `route(pg, ses=True)` de `tools/snap.py`.
+
 ## Lista de avisos del curso
 
 Todos los formularios guardan en la tabla `avisos_curso` de Supabase (`curso = 'todos'`).
@@ -83,6 +95,7 @@ cuenta, en las lecciones, con sesión iniciada ni mientras hay un formulario a l
 
 ## Reglas del contenido
 
+- En el curso, las preguntas van pequeñas y una a la vez, y siempre después de la lista de todos los módulos y videos (pedido de Luis).
 - El curso no es gratis: nunca escribir "gratis" junto al curso. Se anuncia como "Pronto" y no se muestra el precio.
 - Ninguna cifra inventada: seguidores y videos salen de las publicaciones de Luis; el temario, de las lecciones.
 - Las direcciones existentes no se rompen (ManyChat enlaza a ellas).

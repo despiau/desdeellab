@@ -7,9 +7,9 @@ from PIL import Image
 
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'public', 'img', 'curso')
 SHOTS = [
-    ('datos-1', '/cursos/basico/1-1/', 1120, "document.querySelectorAll('.legacy .cmp .kv')[0]"),
-    ('datos-2', '/cursos/basico/1-3/', 620, "[...document.querySelectorAll('.legacy .cmp .kv')].find(e=>/llega a la sangre/i.test(e.textContent))"),
-    ('datos-3', '/cursos/basico/1-2/', 620, "document.querySelector('.legacy .qz')"),
+    ('datos-1', '/cursos/basico/1-1/', 1120, "document.querySelectorAll('#panel-datos .kv')[0]"),
+    ('datos-2', '/cursos/basico/1-3/', 620, "[...document.querySelectorAll('#panel-datos .kv')].find(e=>/llega a la sangre/i.test(e.textContent))"),
+    ('datos-3', '/cursos/basico/1-2/#preguntas', 620, "document.querySelector('[data-quiz]')"),
 ]
 srv = serve()
 with sync_playwright() as p:

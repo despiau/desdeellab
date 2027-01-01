@@ -253,3 +253,49 @@ details.acc[open]::details-content { block-size: auto; }
 .mol { position: relative; display: block; flex: none; overflow: hidden; pointer-events: none; user-select: none; }
 .mol > img { position: absolute; left: 0; top: 0; width: 4500%; max-width: none; height: 100%; animation: mol-spin 3s steps(45) infinite; will-change: transform; }
 @keyframes mol-spin { to { transform: translate3d(-100%, 0, 0); } }
+
+/* lista de módulos al lado del video */
+details.tree { border-top: 1px solid var(--color-line); }
+details.tree > summary { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 8px; cursor: pointer; list-style: none; border-radius: 12px; -webkit-tap-highlight-color: transparent; transition: background-color 0.15s; }
+details.tree > summary::-webkit-details-marker { display: none; }
+details.tree > summary:hover { background: rgb(255 255 255 / 0.05); }
+.tree-x { flex: none; color: var(--color-mute); transition: transform 0.25s ease; }
+details.tree[open] > summary .tree-x { transform: rotate(180deg); }
+details.tree::details-content { block-size: 0; overflow: clip; transition: block-size 0.25s ease, content-visibility 0.25s allow-discrete; }
+details.tree[open]::details-content { block-size: auto; }
+
+/* el video de la lección: acceso.js pone aquí el candado o el reproductor */
+.cvid { position: relative; overflow: hidden; background: #000; aspect-ratio: 16 / 9; border: 1px solid var(--color-line-2); border-radius: 22px; }
+.cvid video { display: block; width: 100%; height: 100%; }
+.cvid .ph { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; font: 500 12.5px/1.4 var(--font-mono); letter-spacing: 0.1em; color: var(--color-soft); background: var(--color-panel); }
+.cvid .lockv { position: absolute; inset: 0; display: grid; place-items: center; align-content: center; gap: 10px; padding: 20px; text-align: center; color: var(--color-ink); background-size: cover; background-position: center; }
+.cvid .lockv .lkic { width: 30px; height: 35px; color: var(--color-lime); fill: currentColor; }
+.cvid .lockv b { font: 700 clamp(22px, 3.4vw, 36px)/1.05 var(--font-display); letter-spacing: -0.03em; }
+.cvid .lockv span { font: 600 15px/1 var(--font-sans); background: var(--color-lime); color: var(--color-lime-ink); border-radius: 999px; padding: 13px 20px; margin-top: 4px; transition: background-color 0.15s; }
+.cvid .lockv:hover span { background: var(--color-lime-2); }
+@media (max-width: 767px) { .cvid { margin-inline: -20px; border-inline: 0; border-radius: 0; } }
+
+/* piezas de las lecciones escritas antes: sin los márgenes de página completa */
+.legacy.lec { padding: 0; }
+.legacy.lec .ig { margin-top: 0; }
+.legacy.lec .hoja { margin: 0; }
+.legacy.lec .hoja .hk { color: #5e4900; }
+@media (max-width: 760px) { .legacy.lec .tiles > div:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (max-width: 760px) {
+  .legacy.lec .neq { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .legacy.lec .neq > i { display: none; }
+  .legacy.lec .neq > div { padding: 12px 6px 14px; }
+  .legacy.lec .neq b { font-size: 14px; }
+  .legacy.lec .neq span { font-size: 12.5px; line-height: 1.25; }
+}
+
+/* preguntas frecuentes del curso: pequeñas, dos columnas en computadora */
+details.faq { border-top: 1px solid var(--color-line); }
+details.faq > summary { display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 10px 2px; cursor: pointer; list-style: none; font-size: 15.5px; font-weight: 600; line-height: 1.3; color: var(--color-ink); -webkit-tap-highlight-color: transparent; }
+details.faq > summary::-webkit-details-marker { display: none; }
+details.faq > summary:hover { color: var(--color-lime); }
+details.faq > p { padding: 0 30px 14px 2px; font-size: 15px; line-height: 1.5; color: var(--color-soft); }
+details.faq .tree-x { margin-left: auto; }
+details.faq[open] > summary .tree-x { transform: rotate(180deg); }
+details.faq::details-content { block-size: 0; overflow: clip; transition: block-size 0.25s ease, content-visibility 0.25s allow-discrete; }
+details.faq[open]::details-content { block-size: auto; }

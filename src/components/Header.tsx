@@ -8,7 +8,7 @@ import Logo from './Logo';
 import { useUI } from './UI';
 import * as I from '@/lib/icons';
 import { NAV } from '@/lib/site';
-import { hasJoined } from '@/lib/waitlist';
+import { hasJoined, hasSession } from '@/lib/waitlist';
 
 declare global {
   interface Window {
@@ -25,6 +25,9 @@ export default function Header() {
   const [ses, setSes] = useState<boolean | null>(null);
   const [mac, setMac] = useState(false);
   const inCourse = pathname.startsWith('/cursos');
+  // Con sesión, "Curso" entra directo al curso; sin ella, a la página que lo presenta.
+  const [dentro, setDentro] = useState(false);
+  const to = (href: string) => (href === '/cursos/' && dentro ? '/cursos/basico/' : href);
 
   useEffect(() => {
     const on = () => setScrolled(window.scrollY > 10);
@@ -35,9 +38,14 @@ export default function Header() {
 
   useEffect(() => {
     setJoined(hasJoined());
+    setDentro(hasSession());
     setMac(/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent));
     const j = () => setJoined(true);
-    const s = (e: Event) => setSes(!!(e as CustomEvent).detail?.in);
+    const s = (e: Event) => {
+      const v = !!(e as CustomEvent).detail?.in;
+      setSes(v);
+      setDentro(v);
+    };
     window.addEventListener('del:joined', j);
     window.addEventListener('del:session', s);
     if (window.DEL && typeof window.DEL.ses === 'boolean') setSes(window.DEL.ses);
@@ -123,7 +131,7 @@ export default function Header() {
             {NAV.map(n => (
               <Link
                 key={n.href}
-                href={n.href}
+                href={to(n.href)}
                 aria-current={isOn(n.href) ? 'page' : undefined}
                 className="flex h-10 items-center gap-1.5 rounded-full px-3 text-[15px] font-medium xl:px-3.5 leading-none text-soft transition-colors hover:bg-white/[0.07] hover:text-ink aria-[current=page]:bg-white/[0.09] aria-[current=page]:text-ink"
               >
@@ -172,7 +180,7 @@ export default function Header() {
             {NAV.map(n => (
               <Link
                 key={n.href}
-                href={n.href}
+                href={to(n.href)}
                 aria-current={isOn(n.href) ? 'page' : undefined}
                 className="flex items-center justify-between rounded-2xl px-3 py-3.5 font-display text-[24px] font-bold tracking-[-0.03em] text-ink hover:bg-white/[0.06] aria-[current=page]:text-lime"
               >
