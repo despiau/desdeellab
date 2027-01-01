@@ -3,7 +3,7 @@
 import json, re, glob, os, html, unicodedata, subprocess
 
 WEB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LEGACY_DIR = os.environ.get('LEGACY_DIR', '/home/claude/legacy_site')
+LEGACY_DIR = os.environ.get('LEGACY_DIR', os.path.join(WEB, 'legacy'))
 OUT = os.path.join(WEB, 'src', 'data')
 os.makedirs(OUT, exist_ok=True)
 
@@ -193,14 +193,16 @@ for f in sorted(glob.glob(os.path.join(LEGACY_DIR, '**', 'index.html'), recursiv
                    'kind': KIND.get(sec, 'Página'), 'index': is_index, 'styles': styles, 'html': main.strip(), 'scripts': scripts, 'ext': ext, 'temas': temas})
 print('paginas existentes:', len(legacy))
 
-# fecha de cada pagina (primer commit) para ordenar
-def first_date(path):
-    try:
-        out = subprocess.check_output(['git', '-C', '/home/claude/site_main', 'log', '--diff-filter=A', '--format=%as', '--', path.strip('/') + '/index.html']).decode().split()
-        return out[-1] if out else ''
-    except Exception:
-        return ''
-for p in legacy: p['date'] = first_date(p['path'])
+# fecha de cada pagina: se guarda en data/legacy_dates.json. Una pagina nueva recibe la fecha del dia en que se compila por primera vez.
+import datetime
+DATES_FILE = os.path.join(WEB, 'data', 'legacy_dates.json')
+dates = json.load(open(DATES_FILE)) if os.path.exists(DATES_FILE) else {}
+nuevas = [p['path'] for p in legacy if p['path'] not in dates]
+for path in nuevas: dates[path] = datetime.date.today().isoformat()
+if nuevas:
+    json.dump(dict(sorted(dates.items())), open(DATES_FILE, 'w'), ensure_ascii=False, indent=0)
+    print('paginas nuevas con fecha de hoy:', nuevas)
+for p in legacy: p['date'] = dates[p['path']]
 
 # ---------------------------------------------------------------- temas
 temas = {}

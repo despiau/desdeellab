@@ -2,7 +2,7 @@
 # lo encierra bajo .legacy, cambia la tipografia y los tamaños al sistema nuevo y quita lo que ya no se usa.
 import re, os
 
-LEGACY_DIR = os.environ.get('LEGACY_DIR', '/home/claude/legacy_site')
+LEGACY_DIR = os.environ.get('LEGACY_DIR', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'legacy'))
 WEB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = open(os.path.join(LEGACY_DIR, 'style.css')).read() + '\n' + open(os.path.join(LEGACY_DIR, 'cursos', 'curso.css')).read()
 src = re.sub(r'/\*.*?\*/', '', src, flags=re.S)

@@ -17,14 +17,29 @@ Se sirve desde GitHub Pages: la rama `main` del repositorio `despiau/desdeellab`
 
 ## Datos
 
+- `legacy/`: las páginas que ya existían, tal como estaban (HTML). Son la fuente de todo lo que no es React.
 - `data/ig_raw.json`: inventario de Instagram (un registro por post, con título, resumen, temas y categoría).
   Las miniaturas van en `public/ig/t/<código>.webp`.
 - `scripts/build_data.py`: genera `src/data/*.json` a partir del inventario y de las páginas existentes
-  (`LEGACY_DIR`, por defecto `/home/claude/legacy_site`). Ahí están las tablas manuales: títulos corregidos,
+  (carpeta `legacy/`). Ahí están las tablas manuales: títulos corregidos,
   posts excluidos, qué página corresponde a cada video.
 - `scripts/build_legacy_css.py` y `scripts/legacy_css.py`: pasan los estilos de las páginas existentes al tema nuevo
   (todo queda bajo `.legacy`).
 - `scripts/build_icons.mjs`: copia a `src/lib/icons.ts` solo los iconos que se usan.
+
+## Cómo añadir contenido
+
+**Un video nuevo de Instagram.** Añadir su registro a `data/ig_raw.json` (código del post, fecha, tipo, likes, texto,
+título, resumen, temas, categoría y serie) y su miniatura a `public/ig/t/<código>.webp` (480 px de ancho).
+Si el video tiene página escrita, apuntarla en la tabla `PAGE` de `scripts/build_data.py`.
+
+**Una página nueva (estudio, fuentes, noticia, guía).** Crear `legacy/<sección>/<slug>/index.html` con el mismo
+marcado de las páginas que ya están ahí (`<main><article>…`): el sitio toma el `<title>`, la descripción, el
+contenido de `<main>` y los estilos propios, y lo muestra dentro del diseño nuevo. Las imágenes van en `public/img/`.
+
+Después de cualquiera de los dos: `python3 scripts/build_data.py && npx next build && python3 tools/check.py`
+y publicar con `tools/deploy.sh "mensaje"`. No escribir directo en la rama `main`: es el resultado compilado
+y se reemplaza entero en cada publicación.
 
 ## Comandos
 

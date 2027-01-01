@@ -1,7 +1,7 @@
 # Revisión del sitio compilado: direcciones viejas, enlaces internos, SEO básico y palabras vetadas.
 import os, re, sys, glob, html, collections
 WEB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(WEB, 'out'); OLD = os.environ.get('LEGACY_DIR', '/home/claude/legacy_site')
+OUT = os.path.join(WEB, 'out'); OLD = os.environ.get('LEGACY_DIR', os.path.join(WEB, 'legacy'))
 bad = 0
 def fail(msg):
     global bad; bad += 1; print('  FALLA', msg)
