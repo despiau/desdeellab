@@ -313,6 +313,45 @@ with sync_playwright() as p:
     ok('cuenta: cambia a crear cuenta', pg.locator('#f-crear:visible').count() == 1)
     ok('sin errores de JavaScript', not errs, str(errs)); ctx.close()
 
+    print('\n== Crear cuenta y entrar: por cualquier camino, con internet lento o con el código a medias')
+    # El 1 de enero de 2027 el formulario esperaba al evento `load`, que ya había pasado: nadie podía registrarse y la clave acababa en la dirección.
+    def cuenta(nombre, camino, tarda=0., cae=0, cpu=1, antes=False, entrar=False):
+        ctx = b.new_context(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True)
+        ctx.add_cookies([{'name': 'del_pop', 'value': 'x', 'url': BASE + '/'}]); pg = ctx.new_page(); urls = []; env = []; falla = {'n': 99 if cae else 0}; suelta = {'ya': not antes}
+        pg.on('framenavigated', lambda f: urls.append(f.url)); pg.on('request', lambda r: urls.append(r.url))
+        def red(r):
+            u = r.request.url
+            if 'supabase-js' in u:
+                if falla['n'] > 0: falla['n'] -= 1; return r.abort()
+                time.sleep(tarda); return r.fulfill(status=200, content_type='application/javascript', body=CUENTAS)
+            if '/_next/static/chunks/' in u and not suelta['ya']: time.sleep(.9); return r.continue_()
+            if '127.0.0.1' in u: return r.continue_()
+            return r.fulfill(status=201, body='') if 'avisos_curso' in u else r.abort()
+        pg.route('**/*', red); pg.expose_function('__envio', lambda x: env.append(x))
+        if cpu > 1: ctx.new_cdp_session(pg).send('Emulation.setCPUThrottlingRate', {'rate': cpu})
+        camino(pg); f = '#f-entrar' if entrar else '#f-crear'; pg.wait_for_selector(f, state='visible', timeout=20000)
+        pg.fill(f + ' [name=email]', 'persona@example.com'); pg.fill(f + ' [name=clave]', 'clave-de-prueba'); pg.click(f + ' button'); aviso = ''
+        if cae:
+            pg.wait_for_function("document.getElementById('er').textContent.length > 0", timeout=20000); aviso = pg.inner_text('#er'); falla['n'] = 0; pg.click(f + ' button')
+        try: pg.wait_for_url('**/cursos/basico/**', timeout=15000); llego = True
+        except Exception: llego = False
+        sucia = [u for u in urls if 'clave' in u or 'persona' in u]
+        ok(f'{nombre}: la cuenta se envía una vez, entra al curso y la clave nunca va en la dirección', env == [('entrar:' if entrar else 'crear:') + 'persona@example.com'] and llego and not sucia, f'{env} {llego} {len(sucia)}')
+        if cae: ok('si se cae la red avisa y el segundo intento funciona', 'internet' in aviso, aviso)
+        ctx.close()
+    CUENTAS = """window.supabase={createClient:function(){var bien=function(t,a){return window.__envio(t+':'+a.email).then(function(){return {data:{session:{user:{email:a.email}}},error:null}})};
+      return {auth:{getSession:function(){return Promise.resolve({data:{session:null}})},onAuthStateChange:function(){return {data:{subscription:{unsubscribe:function(){}}}}},signUp:function(a){return bien('crear',a)},signInWithPassword:function(a){return bien('entrar',a)}},
+      storage:{from:function(){return {createSignedUrl:function(p){return Promise.resolve({data:{signedUrl:'/__video/'+p}})}}}}}}};"""
+    directo = lambda pg: pg.goto(BASE + '/cursos/cuenta/?m=crear&utm_source=instagram', wait_until='load')
+    def landing(pg): pg.goto(BASE + '/cursos/', wait_until='load'); pg.wait_for_selector('main a[data-course-cta]'); pg.locator('main a[data-course-cta]').first.click()
+    def pie(pg): pg.goto(BASE + '/', wait_until='load'); pg.wait_for_timeout(600); pg.evaluate("document.querySelector('footer a[href=\"/cursos/cuenta/\"]').click()")
+    def leccion(pg): pg.goto(BASE + '/cursos/basico/1-1/', wait_until='load'); pg.wait_for_selector('a.lockv', timeout=20000); pg.evaluate("document.querySelector('a.lockv').click()")
+    cuenta('enlace directo', directo); cuenta('desde la página del curso', landing); cuenta('desde el pie de la portada', pie); cuenta('desde una lección', leccion)
+    cuenta('teléfono lento', directo, tarda=1.2, cpu=5); cuenta('toca el botón antes de que cargue el código', lambda pg: pg.goto(BASE + '/cursos/cuenta/?m=crear', wait_until='commit'), antes=True)
+    cuenta('se cae la red y vuelve', directo, cae=1); cuenta('entrar con una cuenta que ya existe', lambda pg: pg.goto(BASE + '/cursos/cuenta/?m=entrar', wait_until='load'), entrar=True)
+    ctx, pg, posts, errs = new(b, cookie='x'); pg.goto(BASE + '/cursos/cuenta/?nombre=&email=persona%40example.com&clave=abc&avisar=on', wait_until='load'); pg.wait_for_timeout(700)
+    ok('una dirección vieja con la clave se limpia sola', pg.url.endswith('/cursos/cuenta/?m=crear') and pg.locator('#f-crear:visible').count() == 1, pg.url); ctx.close()
+
     print('\n== Navegación y altura de la página')
     ctx, pg, posts, errs = new(b, w=1440, h=900, cookie='x')
     Y = lambda: pg.evaluate('Math.round(scrollY)')
