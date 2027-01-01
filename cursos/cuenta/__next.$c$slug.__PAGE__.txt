@@ -1,20 +1,21 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/0pmb-_ezygq1y.js"
-4:"/_next/static/chunks/450bj7ic64ow2.js"
-5:I[39756,["$3","$4"],"default"]
-6:I[37457,["$3","$4"],"default"]
-c:"/_next/static/chunks/40vay_76jil44.js"
-d:I[22020,["$3","$4","$c"],"default"]
-12:"ViewportBoundary"
-13:I[97367,["$3","$4"],"$12"]
-14:"MetadataBoundary"
-15:I[97367,["$3","$4"],"$14"]
-16:"$Sreact.suspense"
-17:I[27201,["$3","$4"],"IconMark"]
-8:X
-8:C
+3:"/_next/static/chunks/0_hem2-e6p0ip.js"
+4:"/_next/static/chunks/0pmb-_ezygq1y.js"
+5:"/_next/static/chunks/240b6h9u44w5m.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+d:"/_next/static/chunks/40vay_76jil44.js"
+e:I[22020,["$3","$4","$5","$d"],"default"]
+13:"ViewportBoundary"
+14:I[97367,["$3","$4","$5"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3","$4","$5"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$3","$4","$5"],"IconMark"]
 9:X
-b:T800,<div class="w"><section class="cu-hero" style="padding-bottom:26px"><div class="mono">CURSOS</div><h1 style="font-size:clamp(38px,6vw,72px)">Tu cuenta</h1><p class="sub">Con tu cuenta ves el preview: la introducción y el módulo 1 del curso básico. El curso completo llega pronto.</p></section><div class="acc"><div class="tabs" role="tablist"><button type="button" id="t-crear" aria-selected="true">CREAR CUENTA</button><button type="button" id="t-entrar" aria-selected="false">ENTRAR</button></div><form class="acf" id="f-crear" novalidate><input name="nombre" type="text" autocomplete="given-name" maxlength="80" placeholder="Tu nombre" aria-label="Tu nombre"><input name="email" type="email" autocomplete="email" placeholder="tu@email.com" required aria-label="Tu email"><input name="clave" type="password" autocomplete="new-password" minlength="8" placeholder="Contraseña (8 o más)" required aria-label="Contraseña"><label class="ck"><input name="avisar" type="checkbox" checked><span>Avísame por email cuando abran las demás lecciones.</span></label><button class="btn" type="submit">Crear mi cuenta</button></form><form class="acf" id="f-entrar" novalidate hidden><input name="email" type="email" autocomplete="email" placeholder="tu@email.com" required aria-label="Tu email"><input name="clave" type="password" autocomplete="current-password" placeholder="Contraseña" required aria-label="Contraseña"><button class="btn" type="submit">Entrar</button><a class="lnk" href="#" id="olvide">Olvidé mi contraseña</a></form><form class="acf" id="f-nueva" novalidate hidden><input name="clave" type="password" autocomplete="new-password" minlength="8" placeholder="Contraseña nueva (8 o más)" required aria-label="Contraseña nueva"><button class="btn" type="submit">Guardar contraseña</button></form><div class="okb" id="ya" hidden></div><p class="err" role="alert" id="er"></p><p class="fine">Tu email solo se usa para tu cuenta y, si lo marcas, para avisarte del curso. Esto es información, no indicación médica.</p></div></div>e:Tf74,(function(){var Q=new URLSearchParams(location.search),next=Q.get('next')||'/cursos/basico/';if(!/^\/[^\/]/.test(next))next='/cursos/basico/';
+9:C
+a:X
+c:T800,<div class="w"><section class="cu-hero" style="padding-bottom:26px"><div class="mono">CURSOS</div><h1 style="font-size:clamp(38px,6vw,72px)">Tu cuenta</h1><p class="sub">Con tu cuenta ves el preview: la introducción y el módulo 1 del curso básico. El curso completo llega pronto.</p></section><div class="acc"><div class="tabs" role="tablist"><button type="button" id="t-crear" aria-selected="true">CREAR CUENTA</button><button type="button" id="t-entrar" aria-selected="false">ENTRAR</button></div><form class="acf" id="f-crear" novalidate><input name="nombre" type="text" autocomplete="given-name" maxlength="80" placeholder="Tu nombre" aria-label="Tu nombre"><input name="email" type="email" autocomplete="email" placeholder="tu@email.com" required aria-label="Tu email"><input name="clave" type="password" autocomplete="new-password" minlength="8" placeholder="Contraseña (8 o más)" required aria-label="Contraseña"><label class="ck"><input name="avisar" type="checkbox" checked><span>Avísame por email cuando abran las demás lecciones.</span></label><button class="btn" type="submit">Crear mi cuenta</button></form><form class="acf" id="f-entrar" novalidate hidden><input name="email" type="email" autocomplete="email" placeholder="tu@email.com" required aria-label="Tu email"><input name="clave" type="password" autocomplete="current-password" placeholder="Contraseña" required aria-label="Contraseña"><button class="btn" type="submit">Entrar</button><a class="lnk" href="#" id="olvide">Olvidé mi contraseña</a></form><form class="acf" id="f-nueva" novalidate hidden><input name="clave" type="password" autocomplete="new-password" minlength="8" placeholder="Contraseña nueva (8 o más)" required aria-label="Contraseña nueva"><button class="btn" type="submit">Guardar contraseña</button></form><div class="okb" id="ya" hidden></div><p class="err" role="alert" id="er"></p><p class="fine">Tu email solo se usa para tu cuenta y, si lo marcas, para avisarte del curso. Esto es información, no indicación médica.</p></div></div>f:Tf74,(function(){var Q=new URLSearchParams(location.search),next=Q.get('next')||'/cursos/basico/';if(!/^\/[^\/]/.test(next))next='/cursos/basico/';
 var $=function(i){return document.getElementById(i)},er=$('er'),fc=$('f-crear'),fe=$('f-entrar'),fn=$('f-nueva'),ya=$('ya');
 function tab(m){var c=m!=='entrar';fc.hidden=!c;fe.hidden=c;fn.hidden=true;$('t-crear').setAttribute('aria-selected',c);$('t-entrar').setAttribute('aria-selected',!c);er.textContent='';}
 $('t-crear').onclick=function(){tab('crear')};$('t-entrar').onclick=function(){tab('entrar')};tab(Q.get('m'));
@@ -35,16 +36,16 @@ function start(){window.DEL.load().then(function(sb){
  fn.addEventListener('submit',function(ev){ev.preventDefault();var pw=fn.clave.value;if(pw.length<8){er.textContent='La contraseña necesita 8 caracteres o más.';return}busy(fn,true);
   sb.auth.updateUser({password:pw}).then(function(r){if(r.error){er.textContent=msg(r.error);busy(fn,false);return}location.href=next});});
 }).catch(function(){er.textContent='No se pudo cargar. Recarga la página.'});}
-if(window.DEL)start();else window.addEventListener('load',start);})();a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["",["$","div",null,{"className":"legacy s-cursos","dangerouslySetInnerHTML":{"__html":"$b"}}],["$","$Ld",null,{"scripts":["$e"],"course":true}],false,false,false,null],["$Lf"],"$L10"]}],"p":"$@11","v":null,"s":"$9"}}]]
-1:[["children",{"s":{"n":"slug","t":"c","k":"cursos/cuenta","s":["cursos","estudios","fuentes","herramientas","moleculas","noticias","peptidos","recursos","videos"]},"h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
-0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#082430"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tu cuenta | Cursos | Desde El Lab"}],["$","meta","1",{"name":"description","content":"Crea tu cuenta para ver los previews del curso de péptidos."}],["$","meta","2",{"name":"application-name","content":"Desde El Lab"}],["$","meta","3",{"name":"author","content":"Luis Despiau"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","link","5",{"rel":"canonical","href":"https://desdeellab.com/cursos/cuenta/"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"property":"og:title","content":"Tu cuenta | Cursos"}],["$","meta","8",{"property":"og:description","content":"Crea tu cuenta para ver los previews del curso de péptidos."}],["$","meta","9",{"property":"og:url","content":"https://desdeellab.com/cursos/cuenta/"}],["$","meta","10",{"property":"og:image","content":"https://desdeellab.com/og.jpg"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Tu cuenta | Cursos"}],["$","meta","14",{"name":"twitter:description","content":"Crea tu cuenta para ver los previews del curso de péptidos."}],["$","meta","15",{"name":"twitter:image","content":"https://desdeellab.com/og.jpg"}],["$","link","16",{"rel":"icon","href":"/icon.svg?icon.2sjopm2gn-4l-.svg","sizes":"any","type":"image/svg+xml"}],["$","link","17",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.00p53v0-llqt_.png","sizes":"180x180","type":"image/png"}],["$","$L17","18",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$9"}},"u":"$@19","b":"ah_jmy3P4Bc9qMepOzjMe"}
-1a:I[97367,["$3","$4"],"OutletBoundary"]
-f:["$","script","script-0",{"src":"/_next/static/chunks/40vay_76jil44.js","async":true}]
-10:["$","$L1a",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]
-19:true
-9:300
-1b:null
-9:C
-7:"$undefined"
-18:"$undefined"
-11:"$undefined"
+if(window.DEL)start();else window.addEventListener('load',start);})();b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["",["$","div",null,{"className":"legacy s-cursos","dangerouslySetInnerHTML":{"__html":"$c"}}],["$","$Le",null,{"scripts":["$f"],"course":true}],false,false,false,null],["$L10"],"$L11"]}],"p":"$@12","v":null,"s":"$a"}}]]
+1:[["children",{"s":{"n":"slug","t":"c","k":"cursos/cuenta","s":["cursos","estudios","fuentes","herramientas","moleculas","noticias","peptidos","protocolos","recursos","videos"]},"h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#082430"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tu cuenta | Cursos | Desde El Lab"}],["$","meta","1",{"name":"description","content":"Crea tu cuenta para ver los previews del curso de péptidos."}],["$","meta","2",{"name":"application-name","content":"Desde El Lab"}],["$","meta","3",{"name":"author","content":"Luis Despiau"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","link","5",{"rel":"canonical","href":"https://desdeellab.com/cursos/cuenta/"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"property":"og:title","content":"Tu cuenta | Cursos"}],["$","meta","8",{"property":"og:description","content":"Crea tu cuenta para ver los previews del curso de péptidos."}],["$","meta","9",{"property":"og:url","content":"https://desdeellab.com/cursos/cuenta/"}],["$","meta","10",{"property":"og:image","content":"https://desdeellab.com/og.jpg"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Tu cuenta | Cursos"}],["$","meta","14",{"name":"twitter:description","content":"Crea tu cuenta para ver los previews del curso de péptidos."}],["$","meta","15",{"name":"twitter:image","content":"https://desdeellab.com/og.jpg"}],["$","link","16",{"rel":"icon","href":"/icon.svg?icon.2sjopm2gn-4l-.svg","sizes":"any","type":"image/svg+xml"}],["$","link","17",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.00p53v0-llqt_.png","sizes":"180x180","type":"image/png"}],["$","$L18","18",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$a"}},"u":"$@1a","b":"pXezmq8E_7lSvitp0kog9"}
+1b:I[97367,["$3","$4","$5"],"OutletBoundary"]
+10:["$","script","script-0",{"src":"/_next/static/chunks/40vay_76jil44.js","async":true}]
+11:["$","$L1b",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+1a:true
+a:300
+1c:null
+a:C
+8:"$undefined"
+19:"$undefined"
+12:"$undefined"
