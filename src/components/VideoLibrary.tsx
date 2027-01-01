@@ -138,7 +138,7 @@ function View({ sp }: { sp: URLSearchParams | null }) {
       </header>
 
       {/* Barra que se queda arriba: buscar, ordenar y más filtros */}
-      <div className="sticky top-[78px] z-30 -mx-3 mt-9 rounded-[28px] border border-line bg-[rgb(7_30_41/0.88)] p-2.5 backdrop-blur-xl sm:mx-0">
+      <div className="sticky top-[78px] z-30 -mx-3 mt-9 rounded-[28px] border border-line bg-[rgb(8_14_18/0.9)] p-2.5 backdrop-blur-xl sm:mx-0">
         <div className="flex items-center gap-2">
           <label className="relative block min-w-0 flex-1">
             <span className="sr-only">Buscar en los videos</span>

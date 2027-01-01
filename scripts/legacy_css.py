@@ -71,8 +71,8 @@ def walk(css, in_print=False):
 
 
 # colores del tema anterior (rojo sangre) -> azul petroleo del canal
-COLORS = [('#2b0a10', '#062029'), ('#0c0103', '#04121b'), ('rgba(18,2,4,', 'rgba(5,21,32,'), ('rgba(255,222,224,.3)', 'rgba(214,238,247,.28)'),
-          ('#1a0407', '#08232f'), ('#3a1217', '#0d3340'), ('#3a0d14', '#0d3340')]
+COLORS = [('#2b0a10', '#0a161b'), ('#0c0103', '#05080a'), ('rgba(18,2,4,', 'rgba(5,8,10,'), ('rgba(255,222,224,.3)', 'rgba(132,198,222,.3)'),
+          ('#1a0407', '#0a1216'), ('#3a1217', '#12303c'), ('#3a0d14', '#12303c')]
 def recolor(css):
     for a, b in COLORS: css = css.replace(a, b).replace(a.upper(), b)
     return css

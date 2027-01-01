@@ -20,7 +20,7 @@ export default function LegacyScripts({ scripts, course }: { scripts: string[]; 
       if (window.DEL?.run) window.DEL.run();
       else if (!document.querySelector('script[data-del-acceso]')) {
         const s = document.createElement('script');
-        s.src = '/cursos/acceso.js?v=7';
+        s.src = '/cursos/acceso.js?v=8';
         s.async = true;
         s.dataset.delAcceso = '1';
         document.head.appendChild(s);

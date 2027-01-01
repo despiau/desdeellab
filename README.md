@@ -59,9 +59,10 @@ tools/deploy.sh "mensaje"  # corre check.py y e2e.py, y publica solo si pasan
 
 ## Aspecto
 
-- **Fondo:** el azul petróleo de los videos (`#051520` con el degradado de `body::before` en `globals.css`, el mismo del
-  sistema visual del canal). **Letras:** blanco y lima `#c6f24e`; gris azulado solo para el texto secundario.
-  Las tarjetas son "vidrio": el azul hielo con poca opacidad. El cian `#3ec3e8` es solo luz, nunca letra ni botón.
+- **Fondo:** negro (`#05080a`) con luz azul petróleo arriba a la derecha y una más suave abajo a la izquierda
+  (`body::before` en `globals.css`). Es el negro de la primera versión con la luz en azul, no en verde. **Letras:** blanco y
+  lima `#c6f24e`; gris azulado solo para el texto secundario. Las tarjetas son el azul del canal con poca opacidad.
+  El cian `#3ec3e8` es solo luz, nunca letra ni botón.
 - **Logo:** la molécula 3D del canal, girando. Sale de los 90 cuadros originales (en la PC: `STUDIO\logo\out_mark`) con
   `scripts/build_logo.py`, que arma hojas de cuadros en `public/img/logo/`. La cabecera y el pie usan una tira que avanza
   con CSS (`Logo.tsx`); la portada la pinta en un `canvas` (`HeroMolecule.tsx`). No usar AVIF animado con transparencia:

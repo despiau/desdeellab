@@ -110,8 +110,8 @@ export default function Header() {
           menu ? 'rounded-[28px]' : 'rounded-[999px]'
         } ${
           scrolled || menu
-            ? 'border-line-2 bg-[rgb(7_30_41/0.93)] shadow-[0_18px_50px_-18px_rgb(0_0_0/0.8)] backdrop-blur-xl'
-            : 'border-line bg-[rgb(7_30_41/0.45)] backdrop-blur-md'
+            ? 'border-line-2 bg-[rgb(8_14_18/0.93)] shadow-[0_18px_50px_-18px_rgb(0_0_0/0.8)] backdrop-blur-xl'
+            : 'border-line bg-[rgb(8_14_18/0.5)] backdrop-blur-md'
         }`}
       >
         <div className="flex h-[60px] items-center gap-2 pl-3 pr-[9px] sm:pl-4">

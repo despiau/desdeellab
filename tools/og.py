@@ -9,8 +9,8 @@ FONT = b64('src/fonts/bricolage.woff2'); MONO = b64('src/fonts/geist-mono.woff2'
 def img(path, mime='image/webp'): return f'data:{mime};base64,{b64(path)}'
 
 MOL = img('public/img/logo/mol-still.webp')
-# fondo azul petroleo del canal
-BG = 'radial-gradient(900px 760px at 50% 44%, #0d3340 0%, #082430 32%, #051520 64%, #03060a 100%)'
+# negro con la luz azul del canal
+BG = 'radial-gradient(760px 620px at 82% 4%, rgba(24,112,142,.62), rgba(16,78,100,.3) 46%, transparent 76%), radial-gradient(620px 480px at 0% 108%, rgba(18,86,110,.34), transparent 70%), #05080a'
 
 def page(tag, l1, l2, foot, reels):
     cards = ''.join(f'<img src="{img("public/ig/t/" + r + ".webp")}" style="--r:{rot}deg;left:{left}px;top:{top}px;width:{w}px;z-index:{z}">' for r, rot, left, top, w, z in reels)
@@ -44,6 +44,6 @@ with sync_playwright() as p:
         Image.open('/tmp/_og.png').convert('RGB').save(os.path.join(WEB, out), quality=86, optimize=True, progressive=True)
         print(out, os.path.getsize(os.path.join(WEB, out)))
     pg.set_viewport_size({'width': 180, 'height': 180})
-    pg.set_content(f'<body style="margin:0;background:radial-gradient(circle at 50% 42%,#14505f,#082430 62%,#051520);display:grid;place-items:center;height:180px"><img src="{MOL}" style="width:160px;display:block"></body>')
+    pg.set_content(f'<body style="margin:0;background:radial-gradient(circle at 50% 42%,#10485a,#08161c 64%,#05080a);display:grid;place-items:center;height:180px"><img src="{MOL}" style="width:160px;display:block"></body>')
     pg.wait_for_timeout(200); pg.screenshot(path=os.path.join(WEB, 'src/app/apple-icon.png')); print('apple-icon.png')
     b.close()
