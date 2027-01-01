@@ -46,13 +46,13 @@ export default function ScrollRestorer() {
         sessionStorage.setItem(KEY, JSON.stringify(pos.current));
       } catch {}
     };
+    const save = () => {
+      window.clearTimeout(timer);
+      timer = 0;
+      if (!pending.current) pos.current[here()] = Math.round(window.scrollY);
+    };
     const onScroll = () => {
-      if (timer) return;
-      timer = window.setTimeout(() => {
-        timer = 0;
-        if (pending.current) return;
-        pos.current[here()] = Math.round(window.scrollY);
-      }, 100);
+      if (!timer) timer = window.setTimeout(save, 100);
     };
     const onPop = () => {
       pending.current = here();
@@ -65,11 +65,15 @@ export default function ScrollRestorer() {
       restore();
     }
     window.addEventListener('scroll', onScroll, { passive: true });
+    // Al tocar un enlace se guarda la altura de ese instante, aunque la página todavía venga moviéndose.
+    window.addEventListener('click', save, true);
     window.addEventListener('popstate', onPop);
     window.addEventListener('pagehide', persist);
     document.addEventListener('visibilitychange', persist);
     return () => {
       window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('click', save, true);
+      window.clearTimeout(timer);
       window.removeEventListener('popstate', onPop);
       window.removeEventListener('pagehide', persist);
       document.removeEventListener('visibilitychange', persist);

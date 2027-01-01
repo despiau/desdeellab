@@ -53,6 +53,7 @@ python3 tools/contrast.py  # contraste real de cada texto contra lo que tiene de
 python3 tools/snap.py salida.jpg "/@1440" "/cursos/@390"   # capturas
 python3 tools/shots.py     # recortes reales de las lecciones para el landing
 python3 tools/og.py        # imágenes para compartir
+tools/deploy.sh "mensaje"  # corre check.py y e2e.py, y publica solo si pasan
 ```
 
 ## Aspecto
