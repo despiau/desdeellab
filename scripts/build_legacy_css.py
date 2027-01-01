@@ -13,7 +13,7 @@ from legacy_css import walk, recolor
 
 css = recolor(walk(src))
 head = '''/* Generado por scripts/build_legacy_css.py. No editar a mano. */
-.legacy{--bg:var(--color-bg);--bg2:var(--color-surface);--bg3:var(--color-surface-2);--glass:rgb(255 255 255/.04);--line:var(--color-line);--line2:var(--color-line-2);
+.legacy{--bg:var(--color-bg);--bg2:var(--color-surface);--bg3:var(--color-surface-2);--glass:rgb(214 238 247/.05);--line:var(--color-line);--line2:var(--color-line-2);
 --ink:var(--color-ink);--soft:var(--color-soft);--mute:var(--color-mute);--lime:var(--color-lime);--cy:var(--color-lime);--vio:var(--color-lime);--amb:#f2b455;--rose:#ff8a96;
 --h:var(--font-display);--c:var(--font-sans);--d:var(--font-sans);--s:var(--font-sans);--m:var(--font-sans);color:var(--color-ink);font-size:17.5px;line-height:1.62}
 .legacy p{margin:1em 0}.legacy ul,.legacy ol{margin:1em 0;padding-left:1.4em}.legacy ul{list-style:disc}.legacy ol{list-style:decimal}.legacy h1{margin:.67em 0}.legacy h2{margin:.83em 0}.legacy h3{margin:1em 0}.legacy b,.legacy strong{font-weight:700}.legacy dl,.legacy dd,.legacy figure{margin:0}.legacy table{border-collapse:collapse}.legacy button,.legacy input,.legacy select,.legacy textarea{font-family:inherit}.legacy video{max-width:100%}
@@ -75,6 +75,8 @@ tail = '''
 .legacy .navl{border-top:1px solid var(--color-line)}
 .legacy .hoja{color:#2a2205}
 .legacy .pop-on{overflow:auto}
+.legacy.s-cursos{padding-bottom:clamp(56px,7vw,88px)}
+.legacy p.mono[style*=opacity]{opacity:1!important}
 @media (max-width:760px){.legacy{font-size:16.5px;padding-top:92px}.legacy article{padding:10px 18px 30px}.legacy .w{padding:0 18px}}
 '''
 out = head + css + tail

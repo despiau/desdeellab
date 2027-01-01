@@ -81,15 +81,27 @@ export default function Header() {
       )
     ) : null;
 
-  const cta = joined ? (
-    <Link href="/cursos/basico/intro/" className="btn btn-lime btn-sm">
-      Ver el preview
-    </Link>
-  ) : (
-    <button type="button" onClick={() => openWaitlist('header')} className="btn btn-lime btn-sm">
-      Avísame del curso
-    </button>
-  );
+  // En la barra, el botón se acorta en los teléfonos grandes y no sale en los pequeños: el nombre nunca se parte.
+  const cta = (bar: boolean) => {
+    const label = (long: string, short: string) =>
+      bar ? (
+        <>
+          <span className="min-[560px]:hidden">{short}</span>
+          <span className="max-[559px]:hidden">{long}</span>
+        </>
+      ) : (
+        long
+      );
+    return joined ? (
+      <Link href="/cursos/basico/intro/" className="btn btn-lime btn-sm">
+        {label('Ver el preview', 'Preview')}
+      </Link>
+    ) : (
+      <button type="button" onClick={() => openWaitlist('header')} className="btn btn-lime btn-sm">
+        {label('Avísame del curso', 'Avísame')}
+      </button>
+    );
+  };
 
   return (
     <header className="pointer-events-none fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5">
@@ -98,13 +110,13 @@ export default function Header() {
           menu ? 'rounded-[28px]' : 'rounded-[999px]'
         } ${
           scrolled || menu
-            ? 'border-line-2 bg-[rgb(9_10_10/0.82)] shadow-[0_18px_50px_-18px_rgb(0_0_0/0.9)] backdrop-blur-xl'
-            : 'border-line bg-[rgb(9_10_10/0.5)] backdrop-blur-md'
+            ? 'border-line-2 bg-[rgb(7_30_41/0.93)] shadow-[0_18px_50px_-18px_rgb(0_0_0/0.8)] backdrop-blur-xl'
+            : 'border-line bg-[rgb(7_30_41/0.45)] backdrop-blur-md'
         }`}
       >
-        <div className="flex h-[58px] items-center gap-2 pl-4 pr-2 sm:pl-5 sm:pr-2.5">
-          <Link href="/" aria-label="Desde El Lab, inicio" className="rounded-full">
-            <Logo />
+        <div className="flex h-[60px] items-center gap-2 pl-3 pr-[9px] sm:pl-4">
+          <Link href="/" aria-label="Desde El Lab, inicio" className="flex flex-none items-center rounded-full">
+            <Logo width={60} />
           </Link>
 
           <nav aria-label="Principal" className="ml-5 hidden items-center gap-0.5 lg:flex">
@@ -113,13 +125,13 @@ export default function Header() {
                 key={n.href}
                 href={n.href}
                 aria-current={isOn(n.href) ? 'page' : undefined}
-                className="rounded-full px-3.5 py-2 text-[15px] font-medium text-soft transition-colors hover:bg-white/[0.07] hover:text-ink aria-[current=page]:bg-white/[0.09] aria-[current=page]:text-ink"
+                className="flex h-10 items-center gap-1.5 rounded-full px-3.5 text-[15px] font-medium leading-none text-soft transition-colors hover:bg-white/[0.07] hover:text-ink aria-[current=page]:bg-white/[0.09] aria-[current=page]:text-ink"
               >
                 {n.label}
                 {n.href === '/cursos/' && (
                   <>
                     {' '}
-                    <span className="ml-0.5 align-middle font-mono text-[10px] uppercase tracking-[0.1em] text-lime">Pronto</span>
+                    <span className="translate-y-px font-mono text-[10px] uppercase leading-none tracking-[0.1em] text-lime">Pronto</span>
                   </>
                 )}
               </Link>
@@ -130,18 +142,18 @@ export default function Header() {
             <button
               type="button"
               onClick={openSearch}
-              className="flex h-10 items-center gap-2.5 rounded-full bg-white/[0.06] pl-3.5 pr-3 text-[14.5px] text-mute transition hover:bg-white/[0.11] hover:text-ink max-md:size-10 max-md:justify-center max-md:p-0"
+              className="flex h-10 items-center gap-2.5 rounded-full bg-white/[0.06] pl-3.5 pr-3 text-[14.5px] text-mute transition hover:bg-white/[0.11] hover:text-ink max-md:size-10 max-md:justify-center max-md:p-0 lg:max-[1100px]:size-10 lg:max-[1100px]:justify-center lg:max-[1100px]:p-0"
               aria-label="Buscar"
             >
               <Icon icon={I.search} size={18} />
-              <span className="max-md:hidden">Buscar</span>
-              <span className="ml-3 flex gap-1 max-md:hidden" aria-hidden="true">
+              <span className="max-md:hidden lg:max-[1100px]:hidden">Buscar</span>
+              <span className="ml-3 flex gap-1 max-xl:hidden" aria-hidden="true">
                 <kbd className="kbd">{mac ? '⌘' : 'Ctrl'}</kbd>
                 <kbd className="kbd">K</kbd>
               </span>
             </button>
             <span className="hidden sm:contents">{account}</span>
-            <span className="hidden xs:contents">{cta}</span>
+            <span className="hidden min-[424px]:contents">{cta(true)}</span>
             <button
               type="button"
               onClick={() => setMenu(m => !m)}
@@ -180,7 +192,7 @@ export default function Header() {
             ))}
           </nav>
           <div className="mt-3 flex flex-wrap gap-2 px-1">
-            {cta}
+            {cta(false)}
             {account}
             <a href="https://www.instagram.com/eldesarrollador.ai/" target="_blank" rel="noopener" className="btn btn-ghost btn-sm">
               <Icon icon={I.instagram} size={17} />

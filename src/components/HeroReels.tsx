@@ -17,7 +17,7 @@ export default function HeroReels({ videos }: { videos: Video[] }) {
   const { openVideo } = useUI();
   return (
     <div className="relative mx-auto aspect-[100/88] w-full max-w-[600px]">
-      <div aria-hidden="true" className="glow-lime absolute left-1/2 top-1/2 h-[78%] w-[92%] -translate-x-1/2 -translate-y-1/2" />
+      <div aria-hidden="true" className="pool absolute left-1/2 top-1/2 h-[78%] w-[92%] -translate-x-1/2 -translate-y-1/2" />
       {videos.slice(0, 3).map((v, i) => (
         <div key={v.id} className={`absolute ${POS[i].cls}`}>
           <a

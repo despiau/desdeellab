@@ -105,7 +105,7 @@ export default function SearchPalette({ open, onClose }: { open: boolean; onClos
 
   return (
     <Modal open={open} onClose={onClose} label="Buscar en Desde El Lab" className="modal-top">
-      <div className="flex w-full flex-col overflow-hidden border-line-2 bg-surface shadow-[0_40px_120px_-20px_rgb(0_0_0/0.9)] max-sm:h-dvh sm:max-h-[74vh] sm:w-[640px] sm:rounded-[24px] sm:border">
+      <div className="flex w-full flex-col overflow-hidden border-line-2 bg-panel shadow-[0_40px_120px_-20px_rgb(0_0_0/0.9)] max-sm:h-dvh sm:max-h-[74vh] sm:w-[640px] sm:rounded-[24px] sm:border">
         <div className="flex items-center gap-3 border-b border-line px-4 sm:px-5">
           <span className="text-mute">
             <Icon icon={I.search} size={22} />
@@ -126,7 +126,7 @@ export default function SearchPalette({ open, onClose }: { open: boolean; onClos
             aria-expanded={results.length > 0}
             aria-controls="del-search-list"
             aria-activedescendant={results.length ? `del-sr-${active}` : undefined}
-            className="h-[62px] min-w-0 flex-1 bg-transparent text-[17.5px] text-ink placeholder:text-[#7c857f] focus:outline-none [&::-webkit-search-cancel-button]:hidden"
+            className="h-[62px] min-w-0 flex-1 bg-transparent text-[17.5px] text-ink placeholder:text-mute focus:outline-none [&::-webkit-search-cancel-button]:hidden"
           />
           <button type="button" onClick={onClose} className="btn btn-ghost btn-sm" aria-label="Cerrar el buscador">
             <span className="max-sm:hidden">Esc</span>

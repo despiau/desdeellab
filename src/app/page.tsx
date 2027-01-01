@@ -9,6 +9,7 @@ import HeroReels from '@/components/HeroReels';
 import FinalCTA from '@/components/FinalCTA';
 import { SearchTrigger } from '@/components/Bits';
 import HeroThreads from '@/components/HeroThreads';
+import HeroMolecule from '@/components/HeroMolecule';
 import BlurIn from '@/components/BlurIn';
 import { Count, Ticker } from '@/components/Lazy';
 import ShinyText from '@/rb/ShinyText';
@@ -40,16 +41,15 @@ export default function Home() {
       <section className="relative isolate overflow-hidden pb-14 pt-[118px] md:pb-24 md:pt-[168px]">
         <div aria-hidden="true" className="absolute inset-0 -z-10">
           <div className="grid-dots absolute inset-0" />
-          <div className="glow-lime absolute -top-[180px] left-[-6%] h-[620px] w-[820px]" />
           <HeroThreads />
-          <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-bg to-transparent" />
         </div>
 
         <div className="wrap grid items-center gap-x-10 gap-y-16 lg:grid-cols-[1.08fr_0.92fr]">
-          <div>
+          <div className="relative">
+            <HeroMolecule className="absolute -right-3 -top-[34px] -z-10 w-[164px] sm:right-0 sm:-top-[40px] sm:w-[250px] lg:-right-[206px] lg:-top-[58px] lg:w-[330px]" />
             <p className="tag tag-lime animate-rise">
               <span className="dot-live" />
-              <ShinyText text="Curso básico de péptidos · Pronto" color="#c6f24e" shineColor="#ffffff" speed={3.2} />
+              <ShinyText text="Curso básico · Pronto" color="#c6f24e" shineColor="#ffffff" speed={3.2} />
             </p>
             <h1 className="h-display mt-6 text-[clamp(46px,7.6vw,96px)]">
               <BlurIn text="Entiende los péptidos" />{' '}
@@ -112,7 +112,7 @@ export default function Home() {
                     intensity={0.2}
                     borderGlow={0.9}
                     className="flex h-full flex-col !p-4 transition-transform duration-300 group-hover:-translate-y-1 sm:!p-6"
-                    style={{ '--spotlight-card-surface': '#0d0f0e' } as React.CSSProperties}
+                    style={{ '--spotlight-card-surface': 'var(--color-surface)', '--spotlight-card-border': 'var(--color-line)' } as React.CSSProperties}
                   >
                     <span className="grid size-12 place-items-center rounded-2xl bg-lime/[0.12] text-lime transition-colors duration-300 group-hover:bg-lime group-hover:text-lime-ink">
                       <Icon icon={CAT_ICON[c.slug]} size={24} />
@@ -183,7 +183,7 @@ export default function Home() {
 
       {/* ───────── El curso ───────── */}
       <section className="sec hairline relative isolate overflow-hidden">
-        <div aria-hidden="true" className="glow-lime absolute -right-40 top-10 -z-10 h-[560px] w-[760px]" />
+        <div aria-hidden="true" className="pool absolute -right-40 top-10 -z-10 h-[560px] w-[760px]" />
         <div className="wrap grid gap-x-14 gap-y-12 lg:grid-cols-2 lg:items-center">
           <Reveal>
             <p className="tag tag-lime">
@@ -235,7 +235,7 @@ export default function Home() {
       <section className="sec hairline">
         <div className="wrap grid gap-x-14 gap-y-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
           <Reveal className="relative mx-auto w-full max-w-[380px]">
-            <div aria-hidden="true" className="glow-lime absolute inset-[-12%]" />
+            <div aria-hidden="true" className="pool absolute inset-[-12%]" />
             <div className="relative overflow-hidden rounded-[32px] border border-line-2 bg-gradient-to-b from-surface-2 to-surface">
               <img src="/img/lab/luis.webp" alt="Luis Despiau, El Desarrollador" width={843} height={900} loading="lazy" decoding="async" className="aspect-[5/6] w-full object-cover object-top" />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black via-black/80 to-transparent p-5 pt-16">

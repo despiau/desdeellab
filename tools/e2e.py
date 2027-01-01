@@ -28,6 +28,38 @@ def dialog_open(pg, label):
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
 
+    print('\n== Cabecera derecha y logo que gira')
+    HDR = """() => { const br = document.querySelector('header > div > div').getBoundingClientRect(), mid = br.top + br.height / 2;
+      const vis = e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(e).visibility === 'visible'; };
+      const els = [...document.querySelectorAll('header .mol, header a, header button, header nav a span')].filter(vis).filter(e => { const r = e.getBoundingClientRect(); return r.top < br.bottom; });
+      const name = [...document.querySelectorAll('header span')].find(e => e.children.length === 0 && e.textContent.trim() === 'Desde El Lab').getBoundingClientRect();
+      const off = els.filter(e => !(e.tagName === 'SPAN' && !e.classList.contains('mol'))).map(e => { const r = e.getBoundingClientRect(); return Math.abs(r.top + r.height / 2 - mid); });
+      const right = Math.max(...els.map(e => e.getBoundingClientRect().right));
+      return { n: els.length, off: Math.max(...off), name: Math.abs(name.top + name.height / 2 - mid), nameH: name.height, over: right - br.right, page: document.documentElement.scrollWidth - innerWidth }; }"""
+    for path in ('/', '/cursos/', '/videos/'):
+        bad = []
+        ctx, pg, posts, errs = new(b, cookie='x'); pg.goto(BASE + path, wait_until='load'); pg.wait_for_timeout(500)
+        for w in (320, 360, 390, 416, 430, 480, 560, 768, 1023, 1024, 1100, 1280, 1440, 1920):
+            pg.set_viewport_size({'width': w, 'height': 800}); pg.wait_for_timeout(120); r = pg.evaluate(HDR)
+            if r['off'] > .6 or r['name'] > 1 or r['nameH'] > 28 or r['over'] > 0 or r['page'] > 0 or r['n'] < 3: bad.append((w, r))
+        ok(f'{path} en 14 anchos: todo centrado en la barra, el nombre en una línea y nada se sale', not bad, str(bad[:2])); ctx.close()
+    ctx, pg, posts, errs = new(b, cookie='x'); pg.goto(BASE + '/', wait_until='load'); pg.wait_for_timeout(300)
+    T = "getComputedStyle(document.querySelector('header .mol img')).transform"
+    t = set()
+    for _ in range(6): t.add(pg.evaluate(T)); pg.wait_for_timeout(130)
+    ok('la molécula de la cabecera gira', len(t) >= 5, str(t))
+    try: pg.wait_for_selector('canvas[data-live]', timeout=8000); live = True
+    except Exception: live = False
+    SIG = "(() => { const c = document.querySelector('canvas[data-live]'); if (!c) return ''; const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let h = 0, n = 0; for (let i = 3; i < d.length; i += 52) { h = (h * 31 + d[i] + d[i - 1]) >>> 0; n += d[i] > 40; } return h + ':' + n; })()"
+    t = set()
+    for _ in range(6): t.add(pg.evaluate(SIG)); pg.wait_for_timeout(130)
+    ok('la molécula grande de la portada gira y nunca queda vacía', live and len(t) >= 5 and all(int(x.split(':')[1]) > 200 for x in t if x), str(t))
+    ok('sin errores de JavaScript', not errs, str(errs)); ctx.close()
+    ctx = b.new_context(viewport={'width': 390, 'height': 800}, reduced_motion='reduce'); ctx.add_cookies([{'name': 'del_pop', 'value': 'x', 'url': BASE + '/'}]); pg = ctx.new_page(); route(pg); reqs = []
+    pg.on('request', lambda r: reqs.append(r.url)); pg.goto(BASE + '/', wait_until='load'); pg.wait_for_timeout(1500)
+    a1 = pg.evaluate(T); pg.wait_for_timeout(400)
+    ok('con "reducir movimiento" se queda quieta y no descarga los cuadros', a1 == pg.evaluate(T) and pg.locator('canvas[data-live]').count() == 0 and not [u for u in reqs if 'mol-d' in u or 'mol-m' in u]); ctx.close()
+
     print('\n== Aviso del curso (reglas de aparición y cookies)')
     ctx, pg, posts, errs = new(b, clock=True)
     pg.goto(BASE + '/videos/', wait_until='load'); pg.wait_for_timeout(900); tick(pg, 400)

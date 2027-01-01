@@ -58,12 +58,12 @@ export function Ticker({ rows, className = '' }: { rows: string[]; className?: s
           numCopies={4}
           fadeEdges
           scrollerClassName="font-display! text-[clamp(26px,3.6vw,46px)]! font-bold! leading-[1.3]! tracking-[-0.03em]!"
-          className="text-white/[0.3]"
+          className="text-white/[0.42]"
         />
       ) : (
         <div>
           {rows.map((r, i) => (
-            <p key={i} className={`${font} overflow-hidden whitespace-nowrap text-white/[0.3] ${i % 2 ? '-ml-24' : ''}`}>
+            <p key={i} className={`${font} overflow-hidden whitespace-nowrap text-white/[0.42] ${i % 2 ? '-ml-24' : ''}`}>
               {r}
               {r}
             </p>

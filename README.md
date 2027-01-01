@@ -48,11 +48,25 @@ npm install
 python3 scripts/build_data.py && python3 scripts/build_legacy_css.py   # solo si cambian los datos o las páginas existentes
 npx next build                                                           # deja el sitio en out/
 python3 tools/check.py     # direcciones viejas, enlaces rotos, SEO básico, palabras vetadas
-python3 tools/e2e.py       # 73 pruebas de comportamiento con el navegador (Supabase simulado)
+python3 tools/e2e.py       # 80 pruebas de comportamiento con el navegador (Supabase simulado)
+python3 tools/contrast.py  # contraste real de cada texto contra lo que tiene detrás (21 páginas, teléfono y computadora)
 python3 tools/snap.py salida.jpg "/@1440" "/cursos/@390"   # capturas
 python3 tools/shots.py     # recortes reales de las lecciones para el landing
 python3 tools/og.py        # imágenes para compartir
 ```
+
+## Aspecto
+
+- **Fondo:** el azul petróleo de los videos (`#051520` con el degradado de `body::before` en `globals.css`, el mismo del
+  sistema visual del canal). **Letras:** blanco y lima `#c6f24e`; gris azulado solo para el texto secundario.
+  Las tarjetas son "vidrio": el azul hielo con poca opacidad. El cian `#3ec3e8` es solo luz, nunca letra ni botón.
+- **Logo:** la molécula 3D del canal, girando. Sale de los 90 cuadros originales (en la PC: `STUDIO\logo\out_mark`) con
+  `scripts/build_logo.py`, que arma hojas de cuadros en `public/img/logo/`. La cabecera y el pie usan una tira que avanza
+  con CSS (`Logo.tsx`); la portada la pinta en un `canvas` (`HeroMolecule.tsx`). No usar AVIF animado con transparencia:
+  Safari le pinta el fondo negro.
+- **Cabecera:** todo va centrado en una fila de 60 px. El enlace del logo tiene que ser `flex`: si queda en línea, el logo
+  sube 4 px y se ve torcido. `tools/e2e.py` lo mide en 14 anchos.
+- `tools/og.py` hace las imágenes para compartir y el icono de iPhone; `src/app/icon.svg` es el icono de la pestaña.
 
 ## Lista de avisos del curso
 

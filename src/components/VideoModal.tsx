@@ -37,7 +37,7 @@ export default function VideoModal({ video, onClose }: { video: Video | null; on
           ref={el => {
             if (el) el.setAttribute('autofocus', '');
           }}
-          className="relative flex w-full flex-col overflow-hidden border border-line-2 bg-surface outline-none shadow-[0_40px_120px_-20px_rgb(0_0_0/0.9)] max-sm:max-h-[92dvh] max-sm:rounded-t-[28px] sm:max-h-[88vh] sm:w-[min(920px,94vw)] sm:flex-row sm:rounded-[28px]"
+          className="relative flex w-full flex-col overflow-hidden border border-line-2 bg-panel outline-none shadow-[0_40px_120px_-20px_rgb(0_0_0/0.9)] max-sm:max-h-[92dvh] max-sm:rounded-t-[28px] sm:max-h-[88vh] sm:w-[min(920px,94vw)] sm:flex-row sm:rounded-[28px]"
         >
           <button
             type="button"

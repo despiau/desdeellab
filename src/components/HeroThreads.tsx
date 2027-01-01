@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 
 const Threads = dynamic(() => import('@/rb/Threads'), { ssr: false });
 
-/** Fondo del inicio: hilos en lima (React Bits, WebGL). Solo en pantallas grandes y después de que cargó lo importante. */
+/** Fondo del inicio: hilos en el cian del canal (React Bits, WebGL). Solo en pantallas grandes y después de que cargó lo importante. */
 export default function HeroThreads() {
   const [on, setOn] = useState(false);
   useEffect(() => {
@@ -21,7 +21,7 @@ export default function HeroThreads() {
   if (!on) return null;
   return (
     <div className="absolute inset-0 animate-fade [animation-duration:1.6s]">
-      <Threads color="#c6f24e" accentColor="#6f8f1f" lineCount={46} amplitude={1.25} distance={0.32} thickness={0.5} speed={0.35} opacity={0.5} brightness={1.1} fade={0.25} />
+      <Threads color="#9fe3f6" accentColor="#3ec3e8" lineCount={46} amplitude={1.25} distance={0.32} thickness={0.5} speed={0.35} opacity={0.42} brightness={1.1} fade={0.25} />
     </div>
   );
 }

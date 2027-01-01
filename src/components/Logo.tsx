@@ -1,23 +1,20 @@
-/** Marca: un vial con el polvo a un tercio, como en los videos. */
-export function LogoMark({ size = 30 }: { size?: number }) {
+/**
+ * El logo del canal: la molécula 3D que gira, con los mismos cuadros de los videos (scripts/build_logo.py).
+ * Es una tira de 45 cuadros que avanza con CSS: no necesita JavaScript y se queda quieta con "reducir movimiento".
+ */
+export function LogoMark({ width = 54, className = '' }: { width?: number; className?: string }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 30 30" aria-hidden="true" focusable="false" style={{ flex: 'none' }}>
-      <rect width="30" height="30" rx="9" fill="#c6f24e" />
-      <rect x="10.5" y="5" width="9" height="3.6" rx="1.2" fill="#0b1000" />
-      <rect x="12" y="8.2" width="6" height="2.4" fill="#0b1000" />
-      <rect x="8.6" y="10.2" width="12.8" height="15" rx="3.4" fill="#0b1000" />
-      <path d="M10.6 19.4h8.8v2.6a1.6 1.6 0 0 1-1.6 1.6h-5.6a1.6 1.6 0 0 1-1.6-1.6z" fill="#c6f24e" />
-    </svg>
+    <span aria-hidden="true" className={`mol ${className}`} style={{ width, height: Math.round((width * 118) / 144) }}>
+      <img src="/img/logo/mol-s.webp" alt="" width={6480} height={118} decoding="async" draggable={false} />
+    </span>
   );
 }
 
-export default function Logo({ className = '' }: { className?: string }) {
+export default function Logo({ className = '', width = 54 }: { className?: string; width?: number }) {
   return (
-    <span className={`inline-flex items-center gap-2.5 ${className}`}>
-      <LogoMark />
-      <span className="font-display text-[19px] font-bold leading-none tracking-[-0.03em] text-ink">
-        Desde El Lab
-      </span>
+    <span className={`flex items-center gap-2 ${className}`}>
+      <LogoMark width={width} />
+      <span className="whitespace-nowrap font-display text-[19px] font-bold leading-none tracking-[-0.03em] text-ink">Desde El Lab</span>
     </span>
   );
 }

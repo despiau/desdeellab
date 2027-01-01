@@ -1,15 +1,18 @@
 @import "tailwindcss";
 
 @theme static {
-  --color-bg: #070808;
-  --color-surface: #0d0f0e;
-  --color-surface-2: #141716;
-  --color-surface-3: #1b1f1d;
-  --color-line: rgb(255 255 255 / 0.09);
-  --color-line-2: rgb(255 255 255 / 0.18);
+  /* Fondo azul petróleo de los videos (sistema visual del canal). Las tarjetas son vidrio sobre ese fondo. */
+  --color-bg: #051520;
+  --color-panel: #08232f;
+  --color-surface: rgb(214 238 247 / 0.06);
+  --color-surface-2: rgb(214 238 247 / 0.1);
+  --color-surface-3: rgb(214 238 247 / 0.14);
+  --color-line: rgb(214 238 247 / 0.14);
+  --color-line-2: rgb(214 238 247 / 0.27);
   --color-ink: #f5f7f4;
-  --color-soft: #c9d0ca;
-  --color-mute: #98a19b;
+  --color-soft: #d0dde2;
+  --color-mute: #a6bac3;
+  --color-cy: #3ec3e8;
   --color-lime: #c6f24e;
   --color-lime-2: #d8ff6a;
   --color-lime-ink: #0b1000;
@@ -41,7 +44,7 @@
 
 @layer base {
   html {
-    background: var(--color-bg);
+    background: #04121b;
     color: var(--color-ink);
     color-scheme: dark;
     -webkit-text-size-adjust: 100%;
@@ -55,6 +58,11 @@
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
     overflow-x: clip;
+  }
+  /* El mismo degradado de los videos, quieto detrás de toda la página. */
+  body::before {
+    content: ""; position: fixed; inset: 0 0 auto; height: 100lvh; z-index: -1; pointer-events: none; transform: translateZ(0);
+    background: radial-gradient(max(1200px, 92vw) max(1500px, 150vh) at 50% 44%, #0d3340 0%, #082430 28%, #051520 58%, #03060a 100%);
   }
   ::selection { background: var(--color-lime); color: var(--color-lime-ink); }
   :focus-visible { outline: 2px solid var(--color-lime); outline-offset: 3px; border-radius: 6px; }
@@ -113,6 +121,7 @@
     font: 500 11.5px/1 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase;
     background: rgb(255 255 255 / 0.07); color: var(--color-soft);
   }
+  .tag:has(> .dot-live) { gap: 10px; padding-left: 12px; }
   .tag-lime { background: rgb(198 242 78 / 0.13); color: var(--color-lime); box-shadow: inset 0 0 0 1px rgb(198 242 78 / 0.28); }
   .tag-solid { background: var(--color-lime); color: var(--color-lime-ink); font-weight: 600; }
 
@@ -123,18 +132,19 @@
     background: rgb(255 255 255 / 0.05); color: var(--color-ink); border: 1px solid var(--color-line-2);
     transition: border-color 0.15s, background-color 0.15s, box-shadow 0.15s;
   }
-  .field::placeholder { color: #7c857f; }
+  .field::placeholder { color: #a6bac3; }
   .field:hover { border-color: rgb(255 255 255 / 0.3); }
   .field:focus { outline: none; border-color: var(--color-lime); background: rgb(255 255 255 / 0.07); box-shadow: 0 0 0 4px rgb(198 242 78 / 0.16); }
 
   /* rejilla de puntos y brillos del fondo */
   .grid-dots {
-    background-image: radial-gradient(rgb(255 255 255 / 0.11) 1px, transparent 1.2px);
+    background-image: radial-gradient(rgb(214 238 247 / 0.14) 1px, transparent 1.2px);
     background-size: 26px 26px;
     -webkit-mask-image: radial-gradient(ellipse 70% 62% at 50% 38%, #000 18%, transparent 78%);
     mask-image: radial-gradient(ellipse 70% 62% at 50% 38%, #000 18%, transparent 78%);
   }
-  .glow-lime { background: radial-gradient(closest-side, rgb(198 242 78 / 0.2), rgb(198 242 78 / 0.05) 55%, transparent 100%); filter: blur(10px); }
+  /* disco de luz cian detrás de lo importante, como en los videos */
+  .pool { background: radial-gradient(closest-side, rgb(62 195 232 / 0.2), rgb(62 195 232 / 0.06) 60%, transparent); }
 
   .link-u { text-decoration: underline; text-decoration-color: rgb(198 242 78 / 0.5); text-underline-offset: 4px; transition: color 0.15s, text-decoration-color 0.15s; }
   .link-u:hover { color: var(--color-lime); text-decoration-color: var(--color-lime); }
@@ -163,9 +173,9 @@ dialog.modal {
 }
 dialog.modal[open] { opacity: 1; transform: none; }
 @starting-style { dialog.modal[open] { opacity: 0; transform: translateY(10px) scale(0.985); } }
-dialog.modal::backdrop { background: rgb(3 4 4 / 0); backdrop-filter: blur(0); transition: background-color 0.22s ease, backdrop-filter 0.22s ease, overlay 0.22s allow-discrete, display 0.22s allow-discrete; }
-dialog.modal[open]::backdrop { background: rgb(3 4 4 / 0.78); backdrop-filter: blur(8px); }
-@starting-style { dialog.modal[open]::backdrop { background: rgb(3 4 4 / 0); backdrop-filter: blur(0); } }
+dialog.modal::backdrop { background: rgb(2 10 16 / 0); backdrop-filter: blur(0); transition: background-color 0.22s ease, backdrop-filter 0.22s ease, overlay 0.22s allow-discrete, display 0.22s allow-discrete; }
+dialog.modal[open]::backdrop { background: rgb(2 10 16 / 0.8); backdrop-filter: blur(8px); }
+@starting-style { dialog.modal[open]::backdrop { background: rgb(2 10 16 / 0); backdrop-filter: blur(0); } }
 dialog.modal.modal-top { margin-top: 9vh; }
 @media (max-width: 640px) {
   dialog.modal.modal-sheet { margin: auto 0 0; width: 100vw; transform: translateY(24px); }
@@ -182,7 +192,7 @@ dialog.modal.modal-top { margin-top: 9vh; }
 .wl-form:hover { border-color: rgb(255 255 255 / 0.3); }
 .wl-form:focus-within { border-color: var(--color-lime); box-shadow: 0 0 0 4px rgb(198 242 78 / 0.16); background: rgb(255 255 255 / 0.07); }
 .wl-input { flex: 1; min-width: 0; height: 50px; padding: 0 8px 0 18px; background: transparent; border: 0; color: var(--color-ink); font: 400 16.5px/1.2 var(--font-sans); border-radius: 999px; }
-.wl-input::placeholder { color: #7c857f; }
+.wl-input::placeholder { color: #a6bac3; }
 .wl-input:focus { outline: none; }
 .wl-btn { flex: none; }
 .wl-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
@@ -234,3 +244,8 @@ details.acc[open]::details-content { block-size: auto; }
 .blur-in { display: block; }
 .blur-in-w { display: inline-block; opacity: 0; filter: blur(12px); transform: translateY(0.32em); animation: blur-in 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) var(--bi, 0ms) forwards; will-change: transform, filter, opacity; }
 @keyframes blur-in { 55% { opacity: 1; filter: blur(3px); } 100% { opacity: 1; filter: blur(0); transform: none; } }
+
+/* la molécula del logo: 45 cuadros en fila, 3 s por tercio de vuelta, igual que en los videos */
+.mol { position: relative; display: block; flex: none; overflow: hidden; pointer-events: none; user-select: none; }
+.mol > img { position: absolute; left: 0; top: 0; width: 4500%; max-width: none; height: 100%; animation: mol-spin 3s steps(45) infinite; will-change: transform; }
+@keyframes mol-spin { to { transform: translate3d(-100%, 0, 0); } }

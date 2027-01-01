@@ -103,8 +103,7 @@ export default function CoursePage() {
       <section className="relative isolate overflow-hidden pb-14 pt-[118px] md:pb-20 md:pt-[160px]">
         <div aria-hidden="true" className="absolute inset-0 -z-10">
           <div className="grid-dots absolute inset-0" />
-          <div className="glow-lime absolute -top-[200px] left-1/2 h-[620px] w-[1100px] -translate-x-1/2" />
-          <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-bg to-transparent" />
+          <div className="pool absolute -top-[200px] left-1/2 h-[620px] w-[1100px] -translate-x-1/2" />
         </div>
 
         <div className="wrap grid items-center gap-x-12 gap-y-12 lg:grid-cols-[1.02fr_0.98fr]">
@@ -133,7 +132,7 @@ export default function CoursePage() {
 
           <div className="animate-rise [animation-delay:160ms]">
             <Link href="/cursos/basico/intro/" aria-label="Ver el preview del curso" className="group relative block">
-              <div aria-hidden="true" className="glow-lime absolute inset-[-14%]" />
+              <div aria-hidden="true" className="pool absolute inset-[-14%]" />
               <div className="relative aspect-[16/10] sm:aspect-[16/9.6]">
                 <TiltedCard
                   imageSrc={first.img}
@@ -202,7 +201,7 @@ export default function CoursePage() {
                   intensity={0.16}
                   borderGlow={0.8}
                   className="flex h-full flex-col !p-6"
-                  style={{ '--spotlight-card-surface': '#0d0f0e' } as React.CSSProperties}
+                  style={{ '--spotlight-card-surface': 'var(--color-surface)', '--spotlight-card-border': 'var(--color-line)' } as React.CSSProperties}
                 >
                   <span className="font-mono text-[12.5px] font-medium uppercase tracking-[0.1em] text-lime">Módulo {m.n}</span>
                   <span className="mt-4 block font-display text-[22px] font-bold leading-[1.12] tracking-[-0.03em]">{m.out}</span>
@@ -216,7 +215,7 @@ export default function CoursePage() {
 
       {/* ───────── Cómo es una lección ───────── */}
       <section className="sec hairline relative isolate overflow-hidden">
-        <div aria-hidden="true" className="glow-lime absolute -right-56 top-40 -z-10 h-[520px] w-[720px]" />
+        <div aria-hidden="true" className="pool absolute -right-56 top-40 -z-10 h-[520px] w-[720px]" />
         <div className="wrap">
           <Reveal>
             <SectionHead kicker="Cómo funciona" title="Cada lección, en cuatro pasos." lead="Pensada para que lo entiendas, lo compruebes y te lo lleves apuntado." />
@@ -240,13 +239,13 @@ export default function CoursePage() {
 
           <Reveal className="mt-3.5">
             <div className="rail auto-cols-[86%] sm:auto-cols-[60%] lg:mx-0 lg:grid-flow-row lg:grid-cols-[2fr_1fr_1fr] lg:overflow-visible lg:px-0 lg:pb-0">
-              <figure className="overflow-hidden rounded-3xl border border-line-2 bg-[#0d0f0e]">
+              <figure className="overflow-hidden rounded-3xl border border-line-2 bg-panel">
                 <img src="/img/curso/datos-1.webp" alt="Una gráfica de la lección 1.1: la regla del 40, con los aminoácidos de semaglutida, tirzepatida, una cadena de 45 e insulina" width={2160} height={746} loading="lazy" decoding="async" className="h-[250px] w-full object-cover object-left-top lg:h-[300px]" />
               </figure>
-              <figure className="overflow-hidden rounded-3xl border border-line-2 bg-[#0d0f0e]">
+              <figure className="overflow-hidden rounded-3xl border border-line-2 bg-panel">
                 <img src="/img/curso/datos-2.webp" alt="Un diagrama de la lección 1.3: el camino de un péptido hasta la sangre por boca, donde llega menos del 1 al 2 %" width={1168} height={1528} loading="lazy" decoding="async" className="h-[250px] w-full object-cover object-top lg:h-[300px]" />
               </figure>
-              <figure className="overflow-hidden rounded-3xl border border-line-2 bg-[#0d0f0e]">
+              <figure className="overflow-hidden rounded-3xl border border-line-2 bg-panel">
                 <img src="/img/curso/datos-3.webp" alt="Una pregunta de comprobación de la lección 1.2, con sus cuatro opciones" width={1168} height={782} loading="lazy" decoding="async" className="h-[250px] w-full object-cover object-left-top lg:h-[300px]" />
               </figure>
             </div>
@@ -257,7 +256,7 @@ export default function CoursePage() {
 
       {/* ───────── Preview ───────── */}
       <section id="preview" className="sec hairline relative isolate overflow-hidden">
-        <div aria-hidden="true" className="glow-lime absolute -left-52 top-24 -z-10 h-[560px] w-[760px]" />
+        <div aria-hidden="true" className="pool absolute -left-52 top-24 -z-10 h-[560px] w-[760px]" />
         <div className="wrap">
           <Reveal>
             <SectionHead
@@ -402,7 +401,7 @@ export default function CoursePage() {
       <section className="sec hairline">
         <div className="wrap grid gap-x-14 gap-y-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
           <Reveal className="relative mx-auto w-full max-w-[380px]">
-            <div aria-hidden="true" className="glow-lime absolute inset-[-12%]" />
+            <div aria-hidden="true" className="pool absolute inset-[-12%]" />
             <div className="relative overflow-hidden rounded-[32px] border border-line-2 bg-gradient-to-b from-surface-2 to-surface">
               <img src="/img/lab/luis.webp" alt="Luis Despiau, El Desarrollador" width={843} height={900} loading="lazy" decoding="async" className="aspect-[5/6] w-full object-cover object-top" />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black via-black/80 to-transparent p-5 pt-16">
@@ -491,7 +490,7 @@ export default function CoursePage() {
       <section className="sec hairline relative isolate overflow-hidden">
         <div aria-hidden="true" className="absolute inset-0 -z-10">
           <div className="grid-dots absolute inset-0" />
-          <div className="glow-lime absolute left-1/2 top-[18%] h-[520px] w-[900px] -translate-x-1/2" />
+          <div className="pool absolute left-1/2 top-[18%] h-[520px] w-[900px] -translate-x-1/2" />
         </div>
         <Reveal className="wrap flex flex-col items-center text-center">
           <p className="tag tag-lime">

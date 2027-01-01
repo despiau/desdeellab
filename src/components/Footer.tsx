@@ -34,11 +34,11 @@ const COLS: { title: string; links: { href: string; label: string }[] }[] = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-line bg-[#050606]">
+    <footer className="border-t border-line bg-[rgb(3_8_13/0.55)]">
       <div className="wrap grid gap-12 py-14 md:grid-cols-[1.3fr_2fr] md:py-20">
         <div>
-          <Link href="/" aria-label="Desde El Lab, inicio" className="inline-block rounded-full">
-            <Logo />
+          <Link href="/" aria-label="Desde El Lab, inicio" className="inline-flex rounded-full">
+            <Logo width={56} />
           </Link>
           <p className="mt-5 max-w-[34ch] text-[15.5px] leading-relaxed text-mute">
             Péptidos explicados en español, con el estudio detrás de cada dato. Por {SITE.author}, El Desarrollador.

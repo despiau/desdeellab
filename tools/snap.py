@@ -1,6 +1,6 @@
 # Capturas del sitio compilado (out/). Uso:
 #   python3 tools/snap.py salida.jpg "/ruta/@ancho[@y0-y1][@accion]" ...
-#   y0-y1: recorta la pagina completa a ese tramo vertical (px). accion: pop | menu | buscar:<texto> | video | vp (solo la ventana)
+#   y0-y1: recorta la pagina completa a ese tramo vertical (px). accion: y<px> (ventana a esa altura) | pop | menu | buscar:<texto> | video | vp (solo la ventana)
 # Sirve out/ en local, simula Supabase (avisos_curso) y bloquea el resto de la red.
 import sys, http.server, threading, os, json
 from playwright.sync_api import sync_playwright
@@ -75,6 +75,8 @@ if __name__ == '__main__':
                 pg.click('a.vcard >> nth=0'); pg.wait_for_timeout(1100); full = False
             elif act == 'vp':
                 full = False
+            elif act.startswith('y') and act[1:].isdigit():
+                pg.evaluate(f'window.scrollTo(0,{act[1:]})'); pg.wait_for_timeout(1100); full = False
             Ht = pg.evaluate('document.documentElement.scrollHeight'); ov = pg.evaluate('document.documentElement.scrollWidth')
             pg.screenshot(path='/tmp/_p.png', full_page=full); im = Image.open('/tmp/_p.png').convert('RGB')
             if crop: im = im.crop((0, crop[0], im.width, min(crop[1], im.height)))

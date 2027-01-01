@@ -86,8 +86,8 @@ export default function WaitlistPopup({
 
   return (
     <Modal open={open} onClose={dismiss} label="Aviso del curso" className="modal-sheet">
-      <div className="relative w-full overflow-hidden border border-line-2 bg-surface shadow-[0_40px_120px_-20px_rgb(0_0_0/0.9)] max-sm:rounded-t-[28px] sm:w-[460px] sm:rounded-[28px]">
-        <div aria-hidden="true" className="glow-lime pointer-events-none absolute -top-40 left-1/2 h-80 w-[560px] -translate-x-1/2" />
+      <div className="relative w-full overflow-hidden border border-line-2 bg-panel shadow-[0_40px_120px_-20px_rgb(0_0_0/0.9)] max-sm:rounded-t-[28px] sm:w-[460px] sm:rounded-[28px]">
+        <div aria-hidden="true" className="pool pointer-events-none absolute -top-40 left-1/2 h-80 w-[560px] -translate-x-1/2" />
         <button
           type="button"
           onClick={dismiss}

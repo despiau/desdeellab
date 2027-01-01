@@ -15,7 +15,7 @@ export default function FinalCTA({
     <section className="sec hairline relative isolate overflow-hidden">
       <div aria-hidden="true" className="absolute inset-0 -z-10">
         <div className="grid-dots absolute inset-0" />
-        <div className="glow-lime absolute left-1/2 top-[18%] h-[520px] w-[900px] -translate-x-1/2" />
+        <div className="pool absolute left-1/2 top-[18%] h-[520px] w-[900px] -translate-x-1/2" />
       </div>
       <Reveal className="wrap flex flex-col items-center text-center">
         <p className="tag tag-lime">
