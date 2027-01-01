@@ -173,7 +173,7 @@ export default async function Page({ params }: Props) {
         </section>
       )}
 
-      <FinalCTA origen="protocolo-final" title="¿Quieres entender por qué se sube así?" lead="Vida media, receptores y cómo se lee un estudio: eso es el curso básico. Deja tu email y te aviso el día que abra." />
+      <FinalCTA origen="protocolo-final" title={p.ladder ? '¿Quieres entender por qué se sube así?' : '¿Quieres entender cómo funciona?'} lead="Vida media, receptores y cómo se lee un estudio: eso es el curso básico. Deja tu email y te aviso el día que abra." />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
     </>
   );
