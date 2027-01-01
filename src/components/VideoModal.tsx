@@ -48,7 +48,8 @@ export default function VideoModal({ video, onClose }: { video: Video | null; on
             <Icon icon={I.close} size={20} />
           </button>
 
-          <div className={`relative flex-none bg-black sm:w-[360px] ${play ? 'max-sm:pt-[58px]' : ''}`}>
+          {/* la altura del reproductor: cabecera de Instagram + video 4:5 + la fila de me gusta, sin hueco en blanco */}
+          <div className={`relative flex-none sm:w-[360px] ${play ? 'max-sm:pt-[58px]' : 'bg-black'}`}>
             {play ? (
               <iframe
                 src={`https://www.instagram.com/p/${v.id}/embed/`}
@@ -56,7 +57,7 @@ export default function VideoModal({ video, onClose }: { video: Video | null; on
                 loading="lazy"
                 allow="autoplay; encrypted-media; picture-in-picture; clipboard-write"
                 allowFullScreen
-                className="h-[62dvh] w-full bg-white sm:h-[min(88vh,760px)]"
+                className="block h-[min(calc(125vw+56px),68dvh)] w-full bg-white sm:h-[min(88vh,664px)]"
               />
             ) : (
               <button
