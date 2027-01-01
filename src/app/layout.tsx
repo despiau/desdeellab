@@ -5,6 +5,7 @@ import './legacy.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import UIProvider from '@/components/UI';
+import ScrollRestorer from '@/components/ScrollRestorer';
 import { SITE } from '@/lib/site';
 
 const bricolage = localFont({ src: '../fonts/bricolage.woff2', variable: '--font-bricolage', weight: '200 800', display: 'swap' });
@@ -77,6 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="contenido">{children}</main>
           <Footer />
         </UIProvider>
+        <ScrollRestorer />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       </body>
     </html>

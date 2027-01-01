@@ -48,7 +48,7 @@ npm install
 python3 scripts/build_data.py && python3 scripts/build_legacy_css.py   # solo si cambian los datos o las páginas existentes
 npx next build                                                           # deja el sitio en out/
 python3 tools/check.py     # direcciones viejas, enlaces rotos, SEO básico, palabras vetadas
-python3 tools/e2e.py       # 65 pruebas de comportamiento con el navegador (Supabase simulado)
+python3 tools/e2e.py       # 73 pruebas de comportamiento con el navegador (Supabase simulado)
 python3 tools/snap.py salida.jpg "/@1440" "/cursos/@390"   # capturas
 python3 tools/shots.py     # recortes reales de las lecciones para el landing
 python3 tools/og.py        # imágenes para compartir

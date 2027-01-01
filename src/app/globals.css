@@ -44,8 +44,6 @@
     background: var(--color-bg);
     color: var(--color-ink);
     color-scheme: dark;
-    scroll-behavior: smooth;
-    scroll-padding-top: 88px;
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
   }
@@ -63,10 +61,10 @@
   h1, h2, h3, h4 { font-family: var(--font-display); text-wrap: balance; }
   p { text-wrap: pretty; }
   main { overflow-x: clip; }
+  main [id] { scroll-margin-top: 96px; }
   button { cursor: pointer; }
   [hidden] { display: none !important; }
   @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
     *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
   }
 }
