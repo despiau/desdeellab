@@ -4,4 +4,4 @@
 :HL["/img/logo/mol-s.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"noticias/2026-11-20-glp1-ninos-adolescentes-telemedicina","s":["cursos","estudios","fuentes","herramientas","moleculas","noticias","peptidos","recursos","videos"]},"h":131136,"c":"$Q2"}]]
-0:{"b":"B7sLY_RkBTOmYFQ8v2eL4","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"ah_jmy3P4Bc9qMepOzjMe","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
