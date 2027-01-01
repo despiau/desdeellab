@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react';
 import Modal from './Modal';
 import Icon from './Icon';
 import * as I from '@/lib/icons';
+import { medir } from '@/lib/medir';
 import { FMT_LABEL, thumb, type Video } from '@/lib/video';
 import temasRaw from '@/data/temas.json';
 
@@ -21,6 +22,8 @@ export default function VideoModal({ video, onClose }: { video: Video | null; on
   useEffect(() => {
     setPlay(false);
     setCaption(null);
+    if (video) medir('select_content', { content_type: 'video', content_id: video.title });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [video?.id]);
 
   async function loadCaption() {
@@ -62,7 +65,10 @@ export default function VideoModal({ video, onClose }: { video: Video | null; on
             ) : (
               <button
                 type="button"
-                onClick={() => setPlay(true)}
+                onClick={() => {
+                  setPlay(true);
+                  medir('video_start', { video_title: v.title, video_provider: 'instagram', video_url: v.url });
+                }}
                 className="group relative block w-full max-sm:h-[46dvh] sm:aspect-[9/16]"
                 aria-label={`Reproducir aquí: ${v.title}`}
               >

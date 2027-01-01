@@ -352,6 +352,60 @@ with sync_playwright() as p:
     ok('la página del tema enlaza su protocolo', pg.locator('main a[href="/protocolos/tirzepatida/"]').count() >= 1)
     ok('sin errores de JavaScript', not errs, str(errs)); ctx.close()
 
+    print('\n== Estadísticas (Google Analytics)')
+    EV = "(window.dataLayer||[]).map(a=>Array.from(a)).filter(a=>a[0]==='event').map(a=>[a[1],a[2]||{}])"
+    def ga(w=1280, h=800, tz=None, ua=None, prueba=True, ses=False, ls=None):
+        k = {'viewport': {'width': w, 'height': h}}
+        if tz: k['timezone_id'] = tz
+        if ua: k['user_agent'] = ua
+        ctx = b.new_context(**k); ctx.add_cookies([{'name': 'del_pop', 'value': 'x', 'url': BASE + '/'}])
+        if prueba: ctx.add_init_script("try{localStorage.setItem('del_ga_prueba','1')}catch(e){}")
+        for a_, v_ in (ls or {}).items(): ctx.add_init_script(f"try{{localStorage.getItem('{a_}')||localStorage.setItem('{a_}','{v_}')}}catch(e){{}}")
+        pg = ctx.new_page(); posts = []; errs = []; reqs = []; route(pg, posts, ses)
+        pg.on('pageerror', lambda e: errs.append(str(e)[:200])); pg.on('request', lambda r: reqs.append(r.url)); return ctx, pg, posts, errs, reqs
+    ctx, pg, posts, errs, reqs = ga(prueba=False); pg.goto(BASE + '/', wait_until='load'); pg.wait_for_timeout(500)
+    ok('fuera de desdeellab.com no se mide ni se carga nada', pg.evaluate('!window.gtag && !window.dataLayer') and not any('google' in u for u in reqs)); ctx.close()
+    ctx, pg, posts, errs, reqs = ga(); pg.goto(BASE + '/cursos/?utm_source=x&correo=ana@b.com#access_token=abc', wait_until='load'); pg.wait_for_timeout(500)
+    DL = pg.evaluate("JSON.parse(JSON.stringify((window.dataLayer||[]).map(a=>Array.from(a))))"); todo = json.dumps(DL, ensure_ascii=False)
+    ok('la primera página se cuenta una vez', sum(1 for a in DL if a[0] == 'event' and a[1] == 'page_view') == 1)
+    ok('la dirección que se manda va limpia: campaña sí, email y acceso no', '/cursos/?utm_source=x"' in todo and 'ana@' not in todo and 'ana%40' not in todo and 'access_token' not in todo, todo[:300])
+    ok('publicidad apagada', all(x in todo for x in ('"ad_storage": "denied"', '"ad_personalization": "denied"', '"allow_google_signals": false', '"allow_ad_personalization_signals": false')))
+    pg.click('header a[href="/videos/"]'); pg.wait_for_url('**/videos/'); pg.wait_for_timeout(900)
+    ev = pg.evaluate(EV); st = [a for a in pg.evaluate("(window.dataLayer||[]).map(a=>Array.from(a))") if a[0] == 'set' and isinstance(a[1], dict)][-1][1]
+    ok('al navegar se cuenta la página nueva, con su título', sum(1 for e in ev if e[0] == 'page_view') == 2 and st['page_location'].endswith('/videos/') and 'ideos' in st['page_title'], str(st))
+    pg.click('main button.chip >> nth=1'); pg.wait_for_timeout(700)
+    ok('filtrar la biblioteca no cuenta como otra página', sum(1 for e in pg.evaluate(EV) if e[0] == 'page_view') == 2)
+    pg.click('header button[aria-label="Buscar"]'); pg.wait_for_timeout(500); pg.keyboard.type('retatrutida', delay=15); pg.wait_for_timeout(1500)
+    pg.fill('dialog[open] input[type=search]', 'zzqxw'); pg.wait_for_timeout(1500); pg.fill('dialog[open] input[type=search]', 'ana@b.com'); pg.wait_for_timeout(1500); ev = pg.evaluate(EV)
+    ok('el buscador anota lo buscado, lo que no encontró y nunca un email', ['search', {'search_term': 'retatrutida'}] in ev and ['busqueda_sin_resultado', {'search_term': 'zzqxw'}] in ev and 'ana@' not in json.dumps(ev), str(ev[-4:]))
+    ok('sin errores de JavaScript', not errs, str(errs)); ctx.close()
+    ctx, pg, posts, errs, reqs = ga(); pg.goto(BASE + '/', wait_until='load'); pg.wait_for_timeout(500)
+    pg.fill('main form.wl-form input[type=email] >> nth=0', 'ana@ejemplo.com'); pg.click('main form.wl-form button >> nth=0'); pg.wait_for_timeout(700); ev = pg.evaluate(EV)
+    ok('dejar el email cuenta como registro, con la parte de la página y sin el email', ['generate_lead', {'origen': 'inicio-hero'}] in ev and 'ana@' not in pg.evaluate("JSON.stringify((window.dataLayer||[]).map(a=>Array.from(a)))") and len(posts) == 1, str(ev)); ctx.close()
+    ctx, pg, posts, errs, reqs = ga(); pg.goto(BASE + '/herramientas/vida-media/', wait_until='load'); pg.wait_for_timeout(600)
+    pg.evaluate("(()=>{const e=document.querySelector('main input, main select');e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}))})()"); pg.wait_for_timeout(200)
+    ok('usar una herramienta se cuenta una sola vez', [e for e in pg.evaluate(EV) if e[0] == 'herramienta_usada'] == [['herramienta_usada', {'herramienta': 'vida-media'}]]); ctx.close()
+    ctx, pg, posts, errs, reqs = ga(ses=True); pg.goto(BASE + '/cursos/basico/1-1/', wait_until='load'); pg.wait_for_timeout(1500)
+    pg.evaluate("(()=>{const v=document.querySelector('[data-video] video');Object.defineProperty(v,'duration',{value:100});let c=0;Object.defineProperty(v,'currentTime',{get:()=>c,set:x=>{c=x}});for(const [t,e] of [[0,'play'],[0,'play'],[30,'timeupdate'],[31,'timeupdate'],[60,'timeupdate'],[100,'ended']]){c=t;v.dispatchEvent(new Event(e))}})()")
+    vi = [(e[0], e[1].get('video_percent'), e[1].get('video_title')) for e in pg.evaluate(EV) if e[0].startswith('video')]
+    ok('el video de la lección cuenta inicio, avance y final, una vez cada uno', vi == [('video_start', 0, 'Lección 1-1'), ('video_progress', 25, 'Lección 1-1'), ('video_progress', 50, 'Lección 1-1'), ('video_complete', 100, 'Lección 1-1')], str(vi)); ctx.close()
+    IG = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Instagram 390.0.0.28.85'
+    ctx, pg, posts, errs, reqs = ga(390, 780, ua=IG); pg.goto(BASE + '/cursos/', wait_until='load'); pg.wait_for_timeout(300)
+    U = "(window.dataLayer||[]).map(a=>Array.from(a)).filter(a=>a[0]==='set'&&a[1].page_location).pop()[1].page_location"
+    ok('dentro de la app de Instagram se anota que viene de Instagram', pg.evaluate(U).endswith('/cursos/?utm_source=instagram&utm_medium=social&utm_campaign=app'), pg.evaluate(U))
+    pg.goto(BASE + '/cursos/?utm_source=dm&utm_medium=manychat', wait_until='load'); pg.wait_for_timeout(300)
+    ok('una campaña propia manda sobre eso', pg.evaluate(U).endswith('/cursos/?utm_source=dm&utm_medium=manychat'), pg.evaluate(U)); ctx.close()
+    ctx, pg, posts, errs, reqs = ga(390, 780, tz='Europe/Madrid'); pg.goto(BASE + '/', wait_until='load'); pg.wait_for_timeout(700)
+    ok('en Europa no se mide hasta preguntar', pg.evaluate('!window.gtag') and pg.locator('[data-permiso]:visible').count() == 1 and pg.evaluate('document.documentElement.scrollWidth') <= 390)
+    pg.click('[data-permiso] button:has-text("Sí")'); pg.wait_for_timeout(300)
+    ok('en Europa, al decir que sí, empieza a contar', pg.evaluate('!!window.gtag') and any(e[0] == 'page_view' for e in pg.evaluate(EV)) and pg.locator('[data-permiso]').count() == 0)
+    pg.reload(wait_until='load'); pg.wait_for_timeout(500); ok('y no vuelve a preguntar', pg.evaluate('!!window.gtag') and pg.locator('[data-permiso]').count() == 0); ctx.close()
+    ctx, pg, posts, errs, reqs = ga(390, 780, tz='Europe/Madrid'); pg.goto(BASE + '/', wait_until='load'); pg.wait_for_timeout(600); pg.click('[data-permiso] button:has-text("No")'); pg.reload(wait_until='load'); pg.wait_for_timeout(500)
+    ok('en Europa, al decir que no, no se mide ni se vuelve a preguntar', pg.evaluate('!window.gtag') and pg.locator('[data-permiso]').count() == 0); ctx.close()
+    ctx, pg, posts, errs, reqs = ga(); pg.goto(BASE + '/privacidad/', wait_until='load'); pg.wait_for_timeout(500); pg.click('button:has-text("No contar mis visitas")'); pg.wait_for_timeout(200); t1 = pg.inner_text('main')
+    pg.goto(BASE + '/', wait_until='load'); pg.wait_for_timeout(300); off = pg.evaluate('!window.gtag'); pg.goto(BASE + '/privacidad/', wait_until='load'); pg.wait_for_timeout(300); pg.click('button:has-text("Volver a contarlas")'); pg.wait_for_timeout(200)
+    ok('en Privacidad se puede dejar de contar y volver', 'Tus visitas no se cuentan' in t1 and off and pg.evaluate('!!window.gtag')); ok('sin errores de JavaScript', not errs, str(errs)); ctx.close()
+
     print('\n== Móvil')
     ctx, pg, posts, errs = new(b, w=390, h=780, cookie='x')
     pg.goto(BASE + '/', wait_until='load'); pg.wait_for_timeout(700)

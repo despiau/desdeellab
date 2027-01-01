@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     u('/herramientas/', 0.7),
     u('/noticias/', 0.6),
     u('/fuentes/', 0.5),
+    u('/privacidad/', 0.2),
     ...temas.map(t => u(`/peptidos/${t.slug}/`, 0.7)),
     ...protocolos.map(p => u(`/protocolos/${p.slug}/`, 0.8)),
     ...legacy.filter(listed).map(p => u(p.path, p.section === 'estudios' || p.section === 'guias' ? 0.7 : 0.5, p.date || today)),

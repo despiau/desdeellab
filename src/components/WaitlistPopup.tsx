@@ -5,6 +5,7 @@ import Modal from './Modal';
 import Icon from './Icon';
 import WaitlistForm from './WaitlistForm';
 import { close as closeIcon } from '@/lib/icons';
+import { medir } from '@/lib/medir';
 import { getCookie, hasJoined, hasSession, setCookie } from '@/lib/waitlist';
 
 /** En estas páginas el aviso nunca sale solo: la persona está creando su cuenta o viendo una lección. */
@@ -77,6 +78,10 @@ export default function WaitlistPopup({
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  useEffect(() => {
+    if (open) medir('popup_visto', { origen });
+  }, [open, origen]);
 
   const dismiss = () => {
     if (!hasJoined()) setCookie('del_pop', 'x', 14);

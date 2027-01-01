@@ -7,6 +7,8 @@ import Footer from '@/components/Footer';
 import UIProvider from '@/components/UI';
 import ScrollRestorer from '@/components/ScrollRestorer';
 import { SITE } from '@/lib/site';
+import { GA_INICIO } from '@/lib/medir';
+import Analytics from '@/components/Analytics';
 
 const bricolage = localFont({ src: '../fonts/bricolage.woff2', variable: '--font-bricolage', weight: '200 800', display: 'swap' });
 const geist = localFont({ src: '../fonts/geist.woff2', variable: '--font-geist', weight: '100 900', display: 'swap' });
@@ -70,6 +72,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="es" className={`${bricolage.variable} ${geist.variable} ${geistMono.variable}`}>
       <body>
+        <script dangerouslySetInnerHTML={{ __html: GA_INICIO }} />
         <a href="#contenido" className="skip">
           Saltar al contenido
         </a>
@@ -79,6 +82,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Footer />
         </UIProvider>
         <ScrollRestorer />
+        <Analytics />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       </body>
     </html>

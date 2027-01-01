@@ -16,7 +16,7 @@ export default function CourseSession() {
     let s = document.querySelector<HTMLScriptElement>('script[data-del-acceso]');
     if (!s) {
       s = document.createElement('script');
-      s.src = '/cursos/acceso.js?v=8';
+      s.src = '/cursos/acceso.js?v=9';
       s.async = true;
       s.dataset.delAcceso = '1';
       document.head.appendChild(s);

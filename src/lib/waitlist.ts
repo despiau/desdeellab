@@ -1,3 +1,4 @@
+import { medir } from './medir';
 import { SB } from './site';
 
 const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
@@ -22,6 +23,7 @@ export async function joinWaitlist(email: string, origen: string) {
   });
   // 409: ese email ya estaba en la lista. Para la persona es lo mismo: quedó apuntada.
   if (!res.ok && res.status !== 409) throw new Error('waitlist');
+  if (res.ok) medir('generate_lead', { origen });
   markJoined();
 }
 

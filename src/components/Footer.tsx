@@ -70,7 +70,12 @@ export default function Footer() {
           <p className="max-w-[70ch]">
             Contenido educativo. No es indicación médica ni sustituye una consulta con tu médico.
           </p>
-          <p className="flex-none">© {new Date().getFullYear()} Desde El Lab</p>
+          <p className="flex flex-none gap-5">
+            <Link href="/privacidad/" className="transition-colors hover:text-lime">
+              Privacidad
+            </Link>
+            <span>© {new Date().getFullYear()} Desde El Lab</span>
+          </p>
         </div>
       </div>
     </footer>

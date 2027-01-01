@@ -6,6 +6,7 @@ import Modal from './Modal';
 import Icon from './Icon';
 import { useUI } from './UI';
 import * as I from '@/lib/icons';
+import { medir } from '@/lib/medir';
 import { fold } from '@/lib/site';
 import type { Video } from '@/lib/video';
 import entriesRaw from '@/data/search.json';
@@ -66,6 +67,21 @@ export default function SearchPalette({ open, onClose }: { open: boolean; onClos
   const [active, setActive] = useState(0);
   const list = useRef<HTMLUListElement>(null);
   const results = useMemo(() => rank(q), [q]);
+  const anotada = useRef('');
+
+  /** Anota lo que se buscó, una vez por palabra, y aparte lo que no encontró nada. Un email o un número largo no se guarda. */
+  const anotar = () => {
+    const s = q.trim().toLowerCase().slice(0, 60);
+    if (s.length < 3 || s === anotada.current || s.includes('@') || /\d{6}/.test(s)) return;
+    anotada.current = s;
+    medir(results.length ? 'search' : 'busqueda_sin_resultado', { search_term: s });
+  };
+  useEffect(() => {
+    if (!open) return;
+    const t = window.setTimeout(anotar, 1200);
+    return () => window.clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [q, open]);
 
   useEffect(() => {
     if (open) {
@@ -79,6 +95,8 @@ export default function SearchPalette({ open, onClose }: { open: boolean; onClos
   }, [active]);
 
   async function go(e: Entry) {
+    anotar();
+    medir('select_content', { content_type: 'buscador', content_id: e.t });
     onClose();
     const m = e.u.match(/^\/videos\/\?v=(.+)$/);
     if (m) {

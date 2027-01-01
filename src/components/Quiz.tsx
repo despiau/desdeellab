@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from 'react';
 import Icon from './Icon';
 import * as I from '@/lib/icons';
 import type { Pregunta } from '@/lib/lecciones';
+import { medir } from '@/lib/medir';
 
 const shuffle = <T,>(a: T[]) => {
   const b = [...a];
@@ -53,6 +54,11 @@ export default function Quiz({ preguntas, next }: { preguntas: Pregunta[]; next?
   const q = preguntas[i];
   const a = q ? resp[i] : undefined;
   const aciertos = preguntas.filter((p, k) => resp[k] === p.c).length;
+
+  useEffect(() => {
+    if (i === n && Object.keys(resp).length === n) medir('preguntas_completas', { aciertos });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [i]);
 
   return (
     <div className="max-w-[620px] rounded-[20px] border border-line bg-surface p-4 sm:p-5" data-quiz>
