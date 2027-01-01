@@ -46,7 +46,7 @@ export default function Home() {
 
         <div className="wrap grid items-center gap-x-10 gap-y-16 lg:grid-cols-[1.08fr_0.92fr]">
           <div className="relative">
-            <HeroMolecule className="absolute -right-3 -top-[34px] -z-10 w-[164px] sm:right-0 sm:-top-[40px] sm:w-[250px] lg:-right-[206px] lg:-top-[58px] lg:w-[330px]" />
+            <HeroMolecule className="absolute -right-4 -top-[32px] -z-10 w-[clamp(112px,39vw,152px)] md:-right-5 md:-top-[46px] lg:-right-[212px] lg:-top-[60px] lg:w-[330px]" />
             <p className="tag tag-lime animate-rise">
               <span className="dot-live" />
               <ShinyText text="Curso básico · Pronto" color="#c6f24e" shineColor="#ffffff" speed={3.2} />
