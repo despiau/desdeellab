@@ -1,7 +1,8 @@
-:HL["/_next/static/chunks/2hi-q2casom4e.css","style"]
+:HL["/_next/static/chunks/0zj71mq8cy9g7.css","style"]
 :HL["/_next/static/media/bricolage-s.p.41bwhsf8omeeq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/geist-s.p.286tu13572po_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/img/logo/mol-s.webp","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"retatrutida","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"peptidos","h":262208,"c":"$Q2"}]]
-0:{"b":"zCL3hg9U4xBeI37-bVaYl","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"IYJO-jgs6XBQGzU-f8-WV","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
