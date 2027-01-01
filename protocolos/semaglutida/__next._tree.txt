@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/459ktw2a3p7ia.css","style"]
+:HL["/_next/static/chunks/2ep1p7rvcjp9s.css","style"]
 :HL["/_next/static/media/bricolage-s.p.41bwhsf8omeeq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/geist-s.p.286tu13572po_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/logo/mol-s.webp","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"med","t":"d","k":"semaglutida","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"protocolos","h":262208,"c":"$Q2"}]]
-0:{"b":"5kqZ-Cq4e1VBk9PEc9CMT","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"vnEAwgjALTx_ZMdt1iqq_","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

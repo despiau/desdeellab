@@ -1,18 +1,19 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/0a659nfkl_g4a.js"
-4:"/_next/static/chunks/2y0gty7xtms7o.js"
-5:I[39756,["$3","$4"],"default"]
-6:I[37457,["$3","$4"],"default"]
-14:"ViewportBoundary"
-15:I[97367,["$3","$4"],"$14"]
-16:"MetadataBoundary"
-17:I[97367,["$3","$4"],"$16"]
-18:"$Sreact.suspense"
-19:I[27201,["$3","$4"],"IconMark"]
-8:X
-8:C
+3:"/_next/static/chunks/1hp3x33xlbldj.js"
+4:"/_next/static/chunks/3520umgige4rs.js"
+5:"/_next/static/chunks/28tzs7h31r284.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+15:"ViewportBoundary"
+16:I[97367,["$3","$4","$5"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4","$5"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$3","$4","$5"],"IconMark"]
 9:X
-b:T69c,.legacy .es-card{border:1px solid var(--line2);border-radius:26px;padding:26px 26px 20px;margin:0 0 26px;background:var(--glass)}
+9:C
+a:X
+c:T69c,.legacy .es-card{border:1px solid var(--line2);border-radius:26px;padding:26px 26px 20px;margin:0 0 26px;background:var(--glass)}
 .legacy .es-card h2{margin:6px 0 4px}
 .legacy .es-card .mono{color:var(--cy)}
 .legacy .es-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0 18px}
@@ -32,7 +33,7 @@ b:T69c,.legacy .es-card{border:1px solid var(--line2);border-radius:26px;padding
 .legacy .es-src a{color:var(--cy)}
 @media (max-width:560px){.legacy .es-r{grid-template-columns:104px 1fr 70px;gap:8px}
 .legacy .es-r .v{font-size:17px}
-.legacy .es-card{padding:20px 16px 16px}}c:T39c5,<article><div class="mono">ESTUDIOS / SERMORELINA</div><h1 style="font-size:clamp(38px,6.4vw,76px)">Sermorelina</h1><img class="ahero" src="/img/lab/cerebro.webp" alt="Modelo 3D del cerebro con la hipófisis en verde" loading="lazy"><p class="lead">Todo lo del video, explicado con más calma, estudio por estudio, y con cada fuente original abajo.</p><div class="btns" style="margin:0 0 34px"><a class="btn" href="https://www.instagram.com/eldesarrollador.ai/" target="_blank" rel="noopener">Ver el video</a><a class="btn g" href="#fuentes">Ir a las fuentes</a></div>
+.legacy .es-card{padding:20px 16px 16px}}d:T39c5,<article><div class="mono">ESTUDIOS / SERMORELINA</div><h1 style="font-size:clamp(38px,6.4vw,76px)">Sermorelina</h1><img class="ahero" src="/img/lab/cerebro.webp" alt="Modelo 3D del cerebro con la hipófisis en verde" loading="lazy"><p class="lead">Todo lo del video, explicado con más calma, estudio por estudio, y con cada fuente original abajo.</p><div class="btns" style="margin:0 0 34px"><a class="btn" href="https://www.instagram.com/eldesarrollador.ai/" target="_blank" rel="noopener">Ver el video</a><a class="btn g" href="#fuentes">Ir a las fuentes</a></div>
 
 <h2>En un minuto</h2><ol class="guide"><li>La Sermorelina son los primeros 29 aminoácidos de la GHRH, la hormona que tu hipotálamo manda para que la hipófisis suelte hormona de crecimiento. La GHRH completa tiene 44.</li><li>No es hormona de crecimiento. Le da la orden a tu hipófisis para que suelte la tuya, en pulsos, así que el freno natural del cuerpo sigue funcionando.</li><li>La FDA la aprobó dos veces: el 28 de diciembre de 1990 como prueba de hipófisis y el 26 de septiembre de 1997 para tratar a niños con deficiencia de hormona de crecimiento.</li><li>En el único ensayo que la puso frente a frente con hormona de crecimiento, los niños con hormona de crecimiento crecieron 14.6 cm por año y los de Sermorelina 9.2 y 9.3. Funciona, pero no es más potente.</li><li>La compañía la descontinuó en 2008 y la FDA retiró las dos aprobaciones en 2009. Años después la propia FDA dejó por escrito que no se retiró por razones de seguridad ni de eficacia.</li></ol>
 
@@ -66,25 +67,25 @@ b:T69c,.legacy .es-card{border:1px solid var(--line2);border-radius:26px;padding
 <li><a href="https://www.federalregister.gov/documents/2026/12/15/2026-25439/amendments-to-the-final-rule-regarding-the-list-of-bulk-drug-substances-that-can-be-used-to-compound" target="_blank" rel="noopener">FDA, 91 FR 82916: regla propuesta sobre la lista 503A, 15 de diciembre de 2026</a></li>
 <li><a href="https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&amp;ApplNo=022505" target="_blank" rel="noopener">Drugs@FDA: BLA 022505, EGRIFTA (Tesamorelina), usada aquí como comparación</a></li>
 </ol></section>
-<p class="lead" style="font-size:18px">Información verificada contra la etiqueta y los estudios originales. No es indicación médica.</p></article>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$b"}}],["$","div",null,{"className":"legacy s-estudios","dangerouslySetInnerHTML":{"__html":"$c"}}],"$Ld","$Le",false,"$Lf","$L10"],["$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$9"}}]]
-1:[["children",{"s":{"n":"slug","t":"c","k":"estudios/sermorelina","s":["cursos","estudios","fuentes","herramientas","moleculas","noticias","peptidos","protocolos","recursos","videos"]},"h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
-0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#05080a"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sermorelina: la FDA la aprobó dos veces y después la sacó del mercado | Desde El Lab"}],["$","meta","1",{"name":"description","content":"La Sermorelina explicada en español: los primeros 29 aminoácidos de la GHRH, sus dos aprobaciones de la FDA en 1990 y 1997, el ensayo que la comparó con hormona de crecimiento en 60 niños y por qué salió del mercado. Con sus fuentes originales."}],["$","meta","2",{"name":"application-name","content":"Desde El Lab"}],["$","meta","3",{"name":"author","content":"Luis Despiau"}],["$","link","4",{"rel":"canonical","href":"https://desdeellab.com/estudios/sermorelina/"}],["$","meta","5",{"name":"format-detection","content":"telephone=no"}],["$","meta","6",{"property":"og:title","content":"Sermorelina: la FDA la aprobó dos veces y después la sacó del mercado"}],["$","meta","7",{"property":"og:description","content":"La Sermorelina explicada en español: los primeros 29 aminoácidos de la GHRH, sus dos aprobaciones de la FDA en 1990 y 1997, el ensayo que la comparó con hormona de crecimiento en 60 niños y por qué salió del mercado. Con sus fuentes originales."}],["$","meta","8",{"property":"og:url","content":"https://desdeellab.com/estudios/sermorelina/"}],["$","meta","9",{"property":"og:image","content":"https://desdeellab.com/og.jpg"}],["$","meta","10",{"property":"og:type","content":"article"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Sermorelina: la FDA la aprobó dos veces y después la sacó del mercado"}],["$","meta","13",{"name":"twitter:description","content":"La Sermorelina explicada en español: los primeros 29 aminoácidos de la GHRH, sus dos aprobaciones de la FDA en 1990 y 1997, el ensayo que la comparó con hormona de crecimiento en 60 niños y por qué salió del mercado. Con sus fuentes originales."}],["$","meta","14",{"name":"twitter:image","content":"https://desdeellab.com/og.jpg"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.2n82dck3fyu5x.svg","sizes":"any","type":"image/svg+xml"}],["$","link","16",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0in1rpbh296xa.png","sizes":"180x180","type":"image/png"}],["$","$L19","17",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"5kqZ-Cq4e1VBk9PEc9CMT"}
-1c:"/_next/static/chunks/3mr64vzveeoyv.js"
-1d:I[22020,["$3","$4","$1c"],"default"]
-1e:I[22016,["$3","$4","$1c"],""]
-1f:I[96199,["$3","$4","$1c"],"default"]
-20:I[43400,["$3","$4","$1c"],"default"]
-21:I[97367,["$3","$4"],"OutletBoundary"]
-d:["$","$L1d",null,{"scripts":[],"course":false}]
-e:["$","div",null,{"className":"wrap max-w-[860px] pb-4","children":["$","div",null,{"className":"flex flex-wrap items-center gap-2 border-t border-line pt-6","children":[["$","span",null,{"className":"kicker mr-1","children":"Más sobre"}],[["$","$L1e","sermorelina",{"href":"/peptidos/sermorelina/","className":"chip","children":"Sermorelina"}]]]}]}]
-f:["$","section",null,{"className":"sec hairline relative isolate overflow-hidden","children":[["$","div",null,{"aria-hidden":"true","className":"absolute inset-0 -z-10","children":[["$","div",null,{"className":"grid-dots absolute inset-0"}],["$","div",null,{"className":"pool absolute left-1/2 top-[18%] h-[520px] w-[900px] -translate-x-1/2"}]]}],["$","$L1f",null,{"className":"wrap flex flex-col items-center text-center","children":[["$","p",null,{"className":"tag tag-lime","children":[["$","span",null,{"className":"dot-live"}],"Curso básico · Pronto"]}],["$","h2",null,{"className":"h-display mt-6 max-w-[16ch] text-[clamp(38px,6vw,76px)]","children":"¿Quieres entenderlo todo en orden?"}],["$","p",null,{"className":"lead mt-5 max-w-[50ch]","children":"Cada explicación contesta una duda. El curso básico lo ordena de principio a fin. Deja tu email y te aviso el día que abra."}],["$","$L20",null,{"origen":"estudios-final","className":"mt-9 w-full max-w-[540px] text-left"}]]}]]}]
-10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Sermorelina\",\"description\":\"La Sermorelina explicada en español: los primeros 29 aminoácidos de la GHRH, sus dos aprobaciones de la FDA en 1990 y 1997, el ensayo que la comparó con hormona de crecimiento en 60 niños y por qué salió del mercado. Con sus fuentes originales.\",\"inLanguage\":\"es\",\"datePublished\":\"2026-12-25\",\"mainEntityOfPage\":\"https://desdeellab.com/estudios/sermorelina/\",\"author\":{\"@id\":\"https://desdeellab.com/#autor\"},\"publisher\":{\"@id\":\"https://desdeellab.com/#autor\"}}"}}]
-11:["$","script","script-0",{"src":"/_next/static/chunks/3mr64vzveeoyv.js","async":true}]
-12:["$","$L21",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]
-1b:true
-9:300
-22:null
-9:C
-7:"$undefined"
-1a:"$undefined"
-13:"$undefined"
+<p class="lead" style="font-size:18px">Información verificada contra la etiqueta y los estudios originales. No es indicación médica.</p></article>b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$c"}}],["$","div",null,{"className":"legacy s-estudios","dangerouslySetInnerHTML":{"__html":"$d"}}],"$Le","$Lf",false,"$L10","$L11"],["$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$a"}}]]
+1:[["children",{"s":{"n":"slug","t":"c","k":"estudios/sermorelina","s":["cursos","estudios","fuentes","herramientas","moleculas","noticias","peptidos","privacidad","protocolos","recursos","videos"]},"h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#05080a"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sermorelina: la FDA la aprobó dos veces y después la sacó del mercado | Desde El Lab"}],["$","meta","1",{"name":"description","content":"La Sermorelina explicada en español: los primeros 29 aminoácidos de la GHRH, sus dos aprobaciones de la FDA en 1990 y 1997, el ensayo que la comparó con hormona de crecimiento en 60 niños y por qué salió del mercado. Con sus fuentes originales."}],["$","meta","2",{"name":"application-name","content":"Desde El Lab"}],["$","meta","3",{"name":"author","content":"Luis Despiau"}],["$","link","4",{"rel":"canonical","href":"https://desdeellab.com/estudios/sermorelina/"}],["$","meta","5",{"name":"format-detection","content":"telephone=no"}],["$","meta","6",{"property":"og:title","content":"Sermorelina: la FDA la aprobó dos veces y después la sacó del mercado"}],["$","meta","7",{"property":"og:description","content":"La Sermorelina explicada en español: los primeros 29 aminoácidos de la GHRH, sus dos aprobaciones de la FDA en 1990 y 1997, el ensayo que la comparó con hormona de crecimiento en 60 niños y por qué salió del mercado. Con sus fuentes originales."}],["$","meta","8",{"property":"og:url","content":"https://desdeellab.com/estudios/sermorelina/"}],["$","meta","9",{"property":"og:image","content":"https://desdeellab.com/og.jpg"}],["$","meta","10",{"property":"og:type","content":"article"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Sermorelina: la FDA la aprobó dos veces y después la sacó del mercado"}],["$","meta","13",{"name":"twitter:description","content":"La Sermorelina explicada en español: los primeros 29 aminoácidos de la GHRH, sus dos aprobaciones de la FDA en 1990 y 1997, el ensayo que la comparó con hormona de crecimiento en 60 niños y por qué salió del mercado. Con sus fuentes originales."}],["$","meta","14",{"name":"twitter:image","content":"https://desdeellab.com/og.jpg"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.2n82dck3fyu5x.svg","sizes":"any","type":"image/svg+xml"}],["$","link","16",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0in1rpbh296xa.png","sizes":"180x180","type":"image/png"}],["$","$L1a","17",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$a"}},"u":"$@1c","b":"vnEAwgjALTx_ZMdt1iqq_"}
+1d:"/_next/static/chunks/0akmifgt-2yx6.js"
+1e:I[22020,["$3","$4","$5","$1d"],"default"]
+1f:I[22016,["$3","$4","$5","$1d"],""]
+20:I[96199,["$3","$4","$5","$1d"],"default"]
+21:I[43400,["$3","$4","$5","$1d"],"default"]
+22:I[97367,["$3","$4","$5"],"OutletBoundary"]
+e:["$","$L1e",null,{"scripts":[],"course":false}]
+f:["$","div",null,{"className":"wrap max-w-[860px] pb-4","children":["$","div",null,{"className":"flex flex-wrap items-center gap-2 border-t border-line pt-6","children":[["$","span",null,{"className":"kicker mr-1","children":"Más sobre"}],[["$","$L1f","sermorelina",{"href":"/peptidos/sermorelina/","className":"chip","children":"Sermorelina"}]]]}]}]
+10:["$","section",null,{"className":"sec hairline relative isolate overflow-hidden","children":[["$","div",null,{"aria-hidden":"true","className":"absolute inset-0 -z-10","children":[["$","div",null,{"className":"grid-dots absolute inset-0"}],["$","div",null,{"className":"pool absolute left-1/2 top-[18%] h-[520px] w-[900px] -translate-x-1/2"}]]}],["$","$L20",null,{"className":"wrap flex flex-col items-center text-center","children":[["$","p",null,{"className":"tag tag-lime","children":[["$","span",null,{"className":"dot-live"}],"Curso básico · Pronto"]}],["$","h2",null,{"className":"h-display mt-6 max-w-[16ch] text-[clamp(38px,6vw,76px)]","children":"¿Quieres entenderlo todo en orden?"}],["$","p",null,{"className":"lead mt-5 max-w-[50ch]","children":"Cada explicación contesta una duda. El curso básico lo ordena de principio a fin. Deja tu email y te aviso el día que abra."}],["$","$L21",null,{"origen":"estudios-final","className":"mt-9 w-full max-w-[540px] text-left"}]]}]]}]
+11:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Sermorelina\",\"description\":\"La Sermorelina explicada en español: los primeros 29 aminoácidos de la GHRH, sus dos aprobaciones de la FDA en 1990 y 1997, el ensayo que la comparó con hormona de crecimiento en 60 niños y por qué salió del mercado. Con sus fuentes originales.\",\"inLanguage\":\"es\",\"datePublished\":\"2026-12-25\",\"mainEntityOfPage\":\"https://desdeellab.com/estudios/sermorelina/\",\"author\":{\"@id\":\"https://desdeellab.com/#autor\"},\"publisher\":{\"@id\":\"https://desdeellab.com/#autor\"}}"}}]
+12:["$","script","script-0",{"src":"/_next/static/chunks/0akmifgt-2yx6.js","async":true}]
+13:["$","$L22",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+1c:true
+a:300
+23:null
+a:C
+8:"$undefined"
+1b:"$undefined"
+14:"$undefined"
