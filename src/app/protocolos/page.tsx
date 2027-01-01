@@ -114,7 +114,7 @@ export default function Page() {
             <SectionHead
               kicker="Todavía sin protocolo"
               title="Los que no tienen una dosis aprobada."
-              lead="Una dosis de etiqueta sale de ensayos con miles de personas, con médico y con laboratorios. Estos no han llegado ahí. Por eso te digo en qué punto está cada uno, y no cuánto ponerte."
+              lead="Una dosis de etiqueta sale de ensayos en personas, con médico y con laboratorios, y la FDA la revisa antes de aprobarla. Estos no han llegado ahí. Por eso te digo en qué punto está cada uno, y no cuánto ponerte."
             />
           </Reveal>
           <ul className="mt-10 grid gap-3 md:grid-cols-2">
