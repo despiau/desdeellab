@@ -8,7 +8,7 @@ function medirVideo(el){var q={},n=location.pathname.split('/').filter(Boolean).
  el.addEventListener('play',function(){if(!q.i){q.i=1;medir('video_start',d(0));}});
  el.addEventListener('timeupdate',function(){var c=el.duration?100*el.currentTime/el.duration:0;[25,50,75].forEach(function(k){if(c>=k&&!q[k]){q[k]=1;medir('video_progress',d(k));}});});
  el.addEventListener('ended',function(){if(!q.f){q.f=1;medir('video_complete',d(100));}});}
-function load(){if(ready)return ready;ready=new Promise(function(ok,no){if(window.supabase){ok();return;}var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';s.onload=ok;s.onerror=no;document.head.appendChild(s);}).then(function(){sb=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});return sb;});return ready;}
+function load(){if(ready)return ready;ready=new Promise(function(ok,no){if(window.supabase){ok();return;}var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';s.onload=ok;s.onerror=no;document.head.appendChild(s);}).then(function(){sb=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});return sb;}).catch(function(e){ready=null;throw e;});return ready;}
 function here(){return location.pathname+location.search;}
 function cuenta(modo){return '/cursos/cuenta/?'+(modo?'m='+modo+'&':'')+'next='+encodeURIComponent(here());}
 function nav(ses){window.DEL.ses=!!ses;try{window.dispatchEvent(new CustomEvent('del:session',{detail:{in:!!ses}}));}catch(e){}}

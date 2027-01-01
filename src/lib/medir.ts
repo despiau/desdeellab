@@ -52,9 +52,12 @@ const EUROPA = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL P
  * Arranque de Analytics, escrito en la página para que corra antes que lo demás.
  * - Publicidad apagada siempre: ni señales de Google ni anuncios personalizados.
  * - La dirección que se manda va limpia: solo los parámetros de campaña y el tema, nunca el resto (ahí puede ir un enlace de acceso).
+ * - Si la dirección trae un email o una clave, se borra de la barra antes de contar nada, y la página anterior se manda sin parámetros.
  * - Dentro de la app de Instagram, Facebook o TikTok no llega de dónde viene la visita: se anota aquí por el navegador.
  */
 export const GA_INICIO = `(function(w,d,l){
+if(/[?&](clave|email)=/.test(l.search)){try{history.replaceState(null,'',l.pathname+(/\\/cuenta\\/$/.test(l.pathname)?'?m=crear':''))}catch(e){}}
+var ref=d.referrer||'';if(ref.indexOf(l.origin)===0)ref=ref.split('?')[0].split('#')[0];
 var ls=function(k){try{return localStorage.getItem(k)}catch(e){return null}},real=l.hostname==='desdeellab.com',ult='';
 if(!real&&!ls('del_ga_prueba'))return;
 function dir(primera){var k=[],camp=0,u=navigator.userAgent;new URLSearchParams(l.search).forEach(function(v,n){if(/^(utm_[a-z_]+|gclid|gbraid|wbraid|dclid|cat)$/.test(n)&&v.indexOf('@')<0){k.push(n+'='+encodeURIComponent(v));if(n!=='cat')camp=1;}});
@@ -63,7 +66,7 @@ return l.origin+l.pathname+(k.length?'?'+k.join('&'):'');}
 w.DEL_ga=function(){if(w.gtag)return;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};
 var no=function(a,r){var c={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:a};if(r)c.region=r;return c;};
 gtag('consent','default',no('granted'));if(ls('del_ga')!=='si')gtag('consent','default',no('denied',${JSON.stringify(EUROPA)}));
-ult=dir(1);gtag('js',new Date());gtag('set','ads_data_redaction',true);gtag('set',{page_location:ult,page_title:d.title});
+ult=dir(1);gtag('js',new Date());gtag('set','ads_data_redaction',true);gtag('set',{page_location:ult,page_title:d.title,page_referrer:ref});
 gtag('config','${GA_ID}',{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});gtag('event','page_view');
 if(real){var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';d.head.appendChild(s);}};
 w.DEL_pagina=function(){if(!w.gtag)return;var n=dir(0);if(n===ult)return;gtag('set',{page_location:n,page_title:d.title,page_referrer:ult});ult=n;gtag('event','page_view');};
