@@ -52,7 +52,7 @@ export default function Home() {
               <ShinyText text="Curso básico de péptidos · Pronto" color="#c6f24e" shineColor="#ffffff" speed={3.2} />
             </p>
             <h1 className="h-display mt-6 text-[clamp(46px,7.6vw,96px)]">
-              <BlurIn text="Entiende los péptidos" />
+              <BlurIn text="Entiende los péptidos" />{' '}
               <BlurIn text="de verdad." delay={210} className="text-lime" />
             </h1>
             <p className="lead mt-6 max-w-[54ch] animate-rise [animation-delay:120ms]">

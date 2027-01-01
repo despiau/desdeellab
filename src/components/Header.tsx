@@ -116,7 +116,12 @@ export default function Header() {
                 className="rounded-full px-3.5 py-2 text-[15px] font-medium text-soft transition-colors hover:bg-white/[0.07] hover:text-ink aria-[current=page]:bg-white/[0.09] aria-[current=page]:text-ink"
               >
                 {n.label}
-                {n.href === '/cursos/' && <span className="ml-1.5 align-middle font-mono text-[10px] uppercase tracking-[0.1em] text-lime">Pronto</span>}
+                {n.href === '/cursos/' && (
+                  <>
+                    {' '}
+                    <span className="ml-0.5 align-middle font-mono text-[10px] uppercase tracking-[0.1em] text-lime">Pronto</span>
+                  </>
+                )}
               </Link>
             ))}
           </nav>
@@ -161,7 +166,12 @@ export default function Header() {
               >
                 <span>
                   {n.label}
-                  {n.href === '/cursos/' && <span className="ml-2.5 align-middle font-mono text-[11px] font-medium uppercase tracking-[0.1em] text-lime">Pronto</span>}
+                  {n.href === '/cursos/' && (
+                    <>
+                      {' '}
+                      <span className="ml-1.5 align-middle font-mono text-[11px] font-medium uppercase tracking-[0.1em] text-lime">Pronto</span>
+                    </>
+                  )}
                 </span>
                 <span className="text-mute">
                   <Icon icon={I.arrowRight} size={20} />

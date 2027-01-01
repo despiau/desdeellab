@@ -114,7 +114,7 @@ export default function CoursePage() {
               <ShinyText text="Curso 1 de 3 · Pronto" color="#c6f24e" shineColor="#ffffff" speed={3.2} />
             </p>
             <h1 className="h-display mt-6 text-[clamp(40px,5.2vw,68px)]">
-              <BlurIn text="El curso básico de péptidos." />
+              <BlurIn text="El curso básico de péptidos." />{' '}
               <BlurIn text="Cada dato con su estudio." delay={350} className="text-lime" />
             </h1>
             <p className="lead mt-6 max-w-[54ch] animate-rise [animation-delay:120ms]">
@@ -467,7 +467,7 @@ export default function CoursePage() {
       <section className="sec hairline">
         <div className="wrap grid gap-x-14 gap-y-10 lg:grid-cols-[0.8fr_1.2fr]">
           <Reveal>
-            <SectionHead kicker="Preguntas" title="Lo que casi todo el mundo pregunta." />
+            <SectionHead kicker="Preguntas" title="Preguntas frecuentes." />
           </Reveal>
           <Reveal delay={80} className="space-y-2.5">
             {FAQ.map(f => (
