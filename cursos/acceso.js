@@ -1,6 +1,6 @@
 /* Desde El Lab · acceso a los cursos: cuentas (Supabase Auth), videos de preview protegidos y lista de avisos */
 (function(){
-var SB_URL='__SB_URL__',SB_KEY='__SB_KEY__',BUCKET='curso';
+var SB_URL='https://opavafcgbedfyxgyzwzs.supabase.co',SB_KEY='sb_publishable_o4h-EpxO6OwGrQRip6i2kQ_Oey6c7t-',BUCKET='curso';
 var sb=null,ready=null;
 function load(){if(ready)return ready;ready=new Promise(function(ok,no){if(window.supabase){ok();return;}var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';s.onload=ok;s.onerror=no;document.head.appendChild(s);}).then(function(){sb=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});return sb;});return ready;}
 function here(){return location.pathname+location.search;}
