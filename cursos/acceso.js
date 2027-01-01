@@ -10,7 +10,7 @@ function nav(ses){var n=document.querySelector('header nav');if(!n)return;var a=
 function gate(ses){var walls=document.querySelectorAll('[data-wall]'),gs=document.querySelectorAll('[data-gated]'),vs=document.querySelectorAll('[data-video]');
  walls.forEach(function(w){w.hidden=!!ses;w.querySelectorAll('a[data-go]').forEach(function(a){a.href=cuenta(a.dataset.go);});});
  gs.forEach(function(g){g.hidden=!ses;});
- vs.forEach(function(v){if(!ses){v.innerHTML='<a class="lockv" href="'+cuenta('crear')+'" style="background-image:linear-gradient(180deg,rgba(5,7,9,.35),rgba(5,7,9,.86)),url('+v.dataset.poster+')"><span class="lkic">&#128274;</span><b>Preview gratis</b><span>Crea tu cuenta para verlo</span></a>';return;}
+ vs.forEach(function(v){if(!ses){v.innerHTML='<a class="lockv" href="'+cuenta('crear')+'" style="background-image:linear-gradient(180deg,rgba(18,2,4,.3),rgba(18,2,4,.9)),url('+v.dataset.poster+')"><svg class="lkic" viewBox="0 0 12 14" aria-hidden="true"><path fill-rule="evenodd" d="M3 6V4a3 3 0 0 1 6 0v2h1v8H2V6zm1.5 0h3V4a1.5 1.5 0 0 0-3 0z"/></svg><b>Preview gratis</b><span>Crea tu cuenta para verlo</span></a>';return;}
   if(v.dataset.on)return;v.dataset.on=1;v.innerHTML='<div class="ph">CARGANDO EL VIDEO</div>';
   sb.storage.from(BUCKET).createSignedUrl(v.dataset.video,60*60*4).then(function(r){if(r.error||!r.data){v.innerHTML='<div class="ph">NO SE PUDO CARGAR EL VIDEO. RECARGA LA PÁGINA.</div>';v.dataset.on='';return;}
    var el=document.createElement('video');el.controls=true;el.playsInline=true;el.preload='metadata';el.poster=v.dataset.poster;el.src=r.data.signedUrl;el.setAttribute('controlsList','nodownload');v.innerHTML='';v.appendChild(el);});});}
