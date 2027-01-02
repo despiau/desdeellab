@@ -4,6 +4,7 @@ import sys, os, json, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from snap import serve, route
 from playwright.sync_api import sync_playwright
+N_VIDEOS = len(json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'src', 'data', 'videos.lite.json'), encoding='utf-8')))  # los de la biblioteca: crece con cada reel
 
 srv = serve(); BASE = f'http://127.0.0.1:{srv.server_port}'
 res = []
@@ -170,13 +171,13 @@ with sync_playwright() as p:
     ctx, pg, posts, errs = new(b, cookie='x')
     pg.goto(BASE + '/videos/', wait_until='load'); pg.wait_for_timeout(900)
     total = pg.locator('main a.vcard').count()
-    ok('muestra los 113 videos', total == 113, str(total))
+    ok(f'muestra los {N_VIDEOS} videos', total == N_VIDEOS, str(total))
     pg.click('main button.chip:has-text("Hormonas")'); pg.wait_for_timeout(500)
     ok('filtrar por categoría cambia la URL y la lista', 'cat=hormonas' in pg.url and pg.locator('main a.vcard').count() == 9, pg.url + ' ' + str(pg.locator('main a.vcard').count()))
     pg.click('main button.chip:has-text("Testosterona")'); pg.wait_for_timeout(500)
     ok('filtrar por tema dentro de la categoría', 'tema=testosterona' in pg.url and 0 < pg.locator('main a.vcard').count() < 9, pg.url)
     pg.click('main button:has-text("Quitar filtros")'); pg.wait_for_timeout(500)
-    ok('"Quitar filtros" vuelve a todo', pg.locator('main a.vcard').count() == 113 and 'cat=' not in pg.url)
+    ok('"Quitar filtros" vuelve a todo', pg.locator('main a.vcard').count() == N_VIDEOS and 'cat=' not in pg.url)
     pg.fill('main input[type=search]', 'bpc'); pg.wait_for_timeout(700)
     nb = pg.locator('main a.vcard').count()
     ok('buscar "bpc" filtra y queda en la URL', 0 < nb < 20 and 'q=bpc' in pg.url, f'{nb} {pg.url}')
