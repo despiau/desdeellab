@@ -62,6 +62,7 @@ ig = json.load(open(os.path.join(WEB, 'data', 'ig_raw.json')))
 EXCLUDE = {6, 113, 114, 117, 118, 122, 126, 127, 128, 133, 134, 135, 136, 137}
 DUP_EXTRA = {56: 41, 131: 132}
 TITLE = {
+ 138: 'Viene el libro y el curso: un paseo por desdeellab.com', 139: '¿Se puede tomar cerveza con retatrutida?',
  0: 'Panel hormonal y testosterona: qué se mide y cómo leerlo', 1: 'Laboratorios para GLP-1 y retatrutida: qué pedir antes de subir la dosis',
  2: 'CBL-514: la inyección en estudio para grasa localizada', 3: 'Por qué la retatrutida sube el pulso', 4: 'Por qué un péptido no viene en pastilla',
  5: 'Eloralintida contra cagrilintida: qué cambia', 7: 'Ipamorelina: qué se estudió de verdad en humanos', 8: 'Los 5 mejores ejercicios para la longevidad',
@@ -88,6 +89,7 @@ TITLE = {
  129: '¿Cuántos de los que hablan de péptidos trabajan en la industria?', 130: 'Metabolic Blend: 5-Amino-1MQ, NAD+ y MOTS-c', 132: 'Empiezo con FLGR242 y documento el proceso',
 }
 FIX = {  # indice -> (categoria, serie, temas)
+ 138: ('Canal', 'Anuncio', []), 139: ('Bajar de peso', 'Explicación', ['Retatrutida', 'GLP-1', 'Semaglutida']),
  96: ('Recuperación y músculo', 'Explicación', ['BPC-157', 'TB-500']), 97: ('Cómo se usan', 'Explicación', ['Reconstitución']),
  98: ('Cómo se usan', 'Explicación', ['Reconstitución', 'Dosis y unidades']), 105: ('Calidad y regulación', 'Otro', ['Fabricación y calidad']),
  13: ('Longevidad y mitocondria', 'Entrevista', []), 19: ('Canal', 'Otro', []), 35: ('Canal', 'Anuncio', []), 1: ('Cómo se usan', 'Explicación', ['Laboratorios', 'Retatrutida', 'GLP-1']),
@@ -102,6 +104,7 @@ FIX = {  # indice -> (categoria, serie, temas)
  116: ('Bajar de peso', 'Entrevista', ['Tesamorelina']), 111: ('Hormonas', 'Entrevista', ['Testosterona']), 119: ('Canal', 'Entrevista', []), 121: ('Canal', 'Entrevista', []),
 }
 PAGE = {  # indice -> pagina del sitio con la explicacion o las fuentes
+ 139: '/estudios/alcohol-glp1/',
  0: '/estudios/panel-hormonal/', 1: '/estudios/laboratorios-glp1/', 2: '/estudios/cbl-514/', 3: '/estudios/retatrutida-pulso/', 4: '/cursos/basico/1-3/',
  5: '/estudios/eloralintida/', 7: '/estudios/ipamorelina/', 8: '/estudios/ejercicios-longevidad/', 9: '/noticias/2026-12-25-politica-final-peptidos-propuesta-fda-canada-cirugia/',
  11: '/estudios/folistatina/', 12: '/estudios/cagrilintida/', 14: '/estudios/timosina-alfa-1/', 16: '/estudios/melanocortinas/', 17: '/estudios/tirzepatida/',
